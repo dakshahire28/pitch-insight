@@ -1,0 +1,19 @@
+{
+  "is_synthetic": true,
+  "seed": 42,
+  "players_rows": 972,
+  "unique_players": 324,
+  "teams_rows": 54,
+  "unique_teams": 18,
+  "matches_rows": 438,
+  "seasons": [
+    "2022/23",
+    "2023/24",
+    "2024/25"
+  ],
+  "competitions": [
+    "Apex Premier League",
+    "Continental Division"
+  ],
+  "validation_warnings": []
+}

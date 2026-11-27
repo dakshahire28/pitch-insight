@@ -1,0 +1,973 @@
+player_id,player_name,team_id,team,competition,season,position,age,nationality,matches_played,starts,minutes_played,goals,assists,shots,shots_on_target,xg,xa,passes_completed,passes_attempted,key_passes,progressive_passes,progressive_passes_completed,long_passes,crosses,tackles,tackles_won,interceptions,recoveries,blocks,clearances,aerial_duels,aerial_duels_won,saves,shots_faced,clean_sheets,goals_conceded,yellow_cards,red_cards,rating
+1,Noah Lindqvist,T01,Northbridge FC,Apex Premier League,2022/23,GK,24,Nigeria,16,16,1440,0,0,0,0,0.0,0.0,408,521,2,30,22,158,0,1,0,1,29,0,10,4,2,35,55,5,20,0,0,7.0
+2,Noah Sharma,T01,Northbridge FC,Apex Premier League,2022/23,GK,19,Germany,5,4,386,0,0,0,0,0.0,0.0,82,123,2,2,1,36,0,0,0,0,6,0,0,0,0,10,16,2,6,0,0,6.3
+3,Theo Lindqvist,T01,Northbridge FC,Apex Premier League,2022/23,DEF,29,Japan,16,13,1136,0,0,10,1,0.74,0.26,606,752,8,56,38,62,17,31,22,18,69,11,40,43,30,0,0,5,0,3,0,6.9
+4,Nikhil Reyes,T01,Northbridge FC,Apex Premier League,2022/23,DEF,23,Netherlands,15,15,1224,0,1,11,2,1.11,1.38,767,857,12,78,59,63,14,22,16,17,74,8,41,45,28,0,0,5,0,3,0,7.2
+5,Victor Kovac,T01,Northbridge FC,Apex Premier League,2022/23,DEF,30,Portugal,16,16,1359,5,1,18,9,1.17,1.13,815,993,8,87,66,86,23,29,22,28,93,11,53,54,33,0,0,6,0,6,1,7.6
+6,Arjun Dubois,T01,Northbridge FC,Apex Premier League,2022/23,DEF,26,Spain,16,14,1193,0,0,10,3,0.93,0.69,675,801,5,57,36,62,20,37,23,17,63,10,37,41,25,0,0,5,0,6,1,7.0
+7,Nikhil Almeida,T01,Northbridge FC,Apex Premier League,2022/23,DEF,27,Brazil,12,7,660,0,1,5,3,0.44,0.9,334,390,5,32,25,29,7,15,8,10,29,5,17,30,20,0,0,3,0,1,1,6.6
+8,Soren Patel,T01,Northbridge FC,Apex Premier League,2022/23,DEF,32,Spain,14,9,867,1,0,3,1,0.22,0.4,508,574,5,27,16,38,14,12,7,25,45,12,37,34,21,0,0,4,0,1,0,7.3
+9,Marco Lindqvist,T01,Northbridge FC,Apex Premier League,2022/23,MID,20,India,17,16,1299,0,3,31,7,2.56,3.86,861,1055,37,124,108,49,23,25,15,18,78,1,16,31,15,0,0,0,0,1,0,6.5
+10,Felix Garcia,T01,Northbridge FC,Apex Premier League,2022/23,MID,20,Italy,15,15,1295,3,3,19,11,1.56,2.29,932,1058,27,113,75,52,24,30,16,15,92,7,11,19,12,0,0,0,0,3,0,6.8
+11,Kieran Vargas,T01,Northbridge FC,Apex Premier League,2022/23,MID,32,Argentina,17,15,1318,3,2,23,10,2.74,2.96,854,1005,26,108,66,51,35,32,18,18,102,4,8,31,9,0,0,0,0,0,0,6.6
+12,Kieran Costa,T01,Northbridge FC,Apex Premier League,2022/23,MID,25,Spain,15,12,1107,5,3,24,13,2.21,3.54,765,894,42,111,71,52,23,16,11,15,77,3,14,21,7,0,0,0,0,1,0,7.4
+13,Arjun Rossi,T01,Northbridge FC,Apex Premier League,2022/23,MID,25,Japan,10,5,506,1,0,6,3,0.61,0.17,307,366,6,25,15,14,10,11,5,4,31,2,4,8,3,0,0,0,0,1,0,6.1
+14,Jonas Kovac,T01,Northbridge FC,Apex Premier League,2022/23,MID,24,Morocco,10,5,513,0,2,14,6,1.63,1.68,309,347,10,30,22,12,9,8,6,7,31,2,7,10,5,0,0,0,0,1,0,6.8
+15,Victor Almeida,T01,Northbridge FC,Apex Premier League,2022/23,FWD,30,Portugal,16,14,1225,9,4,53,26,10.39,4.1,327,437,25,46,26,20,27,10,6,4,32,2,3,26,12,0,0,0,0,0,0,7.5
+16,Bastian Novak,T01,Northbridge FC,Apex Premier League,2022/23,FWD,28,Germany,16,16,1357,6,4,48,24,8.93,5.06,389,467,33,58,35,23,18,9,6,4,32,1,4,39,26,0,0,0,0,1,0,7.5
+17,Dante Tanaka,T01,Northbridge FC,Apex Premier League,2022/23,FWD,18,Belgium,12,9,808,0,1,22,11,3.87,1.33,209,272,10,22,16,9,14,6,4,4,29,1,2,15,5,0,0,0,0,0,0,6.2
+18,Victor Kovac 2,T01,Northbridge FC,Apex Premier League,2022/23,FWD,28,Netherlands,12,7,658,1,1,13,3,1.85,1.45,156,199,11,16,10,5,13,2,2,7,21,2,2,12,5,0,0,0,0,2,0,6.4
+19,Jonas Reyes,T02,Riverside United,Apex Premier League,2022/23,GK,26,Netherlands,18,18,1620,0,0,0,0,0.0,0.0,456,565,1,25,16,198,0,3,2,1,40,0,7,11,7,43,62,3,19,2,0,7.4
+20,Omar Rossi,T02,Riverside United,Apex Premier League,2022/23,GK,28,Portugal,9,8,742,0,0,0,0,0.0,0.0,174,257,1,10,5,75,0,0,0,1,11,0,2,2,1,11,18,0,7,0,0,5.9
+21,Nikhil Khan,T02,Riverside United,Apex Premier League,2022/23,DEF,29,Spain,16,15,1277,1,1,8,5,0.79,1.26,744,896,12,94,63,78,18,25,16,20,66,15,49,49,33,0,0,2,0,3,0,6.8
+22,Jonas Khan,T02,Riverside United,Apex Premier League,2022/23,DEF,26,Spain,16,15,1346,0,0,13,4,1.05,0.8,907,1044,13,86,54,52,22,40,22,27,67,12,53,46,33,0,0,2,0,5,0,7.1
+23,Aarav Silva,T02,Riverside United,Apex Premier League,2022/23,DEF,24,Argentina,18,18,1423,0,5,9,1,0.91,5.63,903,1047,10,95,51,68,16,37,24,23,99,17,62,49,32,0,0,3,0,8,0,7.4
+24,Leon Fischer,T02,Riverside United,Apex Premier League,2022/23,DEF,30,Morocco,16,15,1299,1,0,11,6,0.91,0.32,760,906,8,55,31,80,11,32,21,31,75,10,33,40,32,0,0,2,0,3,1,6.9
+25,Dante Garcia,T02,Riverside United,Apex Premier League,2022/23,DEF,22,Belgium,13,7,700,0,0,5,2,0.31,0.38,413,483,1,24,16,38,10,18,9,17,42,8,18,24,19,0,0,1,0,0,0,6.5
+26,Arjun Kovac,T02,Riverside United,Apex Premier League,2022/23,DEF,26,Spain,10,4,528,0,0,1,0,0.07,0.33,297,353,0,19,16,29,4,9,4,9,27,5,22,10,5,0,0,1,0,3,0,6.3
+27,Henrik Kovac,T02,Riverside United,Apex Premier League,2022/23,MID,24,Portugal,16,15,1301,2,1,24,11,2.08,1.73,846,1023,47,139,99,58,34,25,19,21,80,8,6,28,15,0,0,0,0,0,0,6.7
+28,Ethan Okafor,T02,Riverside United,Apex Premier League,2022/23,MID,18,Argentina,18,16,1262,1,2,20,8,1.79,2.39,910,1022,41,103,75,59,23,27,17,15,89,7,12,16,9,0,0,0,0,5,0,6.8
+29,Victor Vargas,T02,Riverside United,Apex Premier League,2022/23,MID,24,Japan,17,17,1486,2,2,39,15,3.7,3.12,981,1155,35,138,101,62,38,34,19,16,106,5,14,29,13,0,0,0,0,2,0,6.5
+30,Kieran Moreau,T02,Riverside United,Apex Premier League,2022/23,MID,20,Morocco,17,16,1318,1,1,24,7,2.58,1.62,978,1075,33,123,97,52,45,24,16,22,104,9,16,37,22,0,0,0,0,6,0,6.8
+31,Felix Reyes,T02,Riverside United,Apex Premier League,2022/23,MID,23,France,11,4,508,0,0,3,0,0.35,0.15,361,396,5,33,24,13,8,6,4,3,31,3,5,14,10,0,0,0,0,0,0,6.1
+32,Marco Mendes,T02,Riverside United,Apex Premier League,2022/23,MID,23,Nigeria,11,4,466,0,1,3,1,0.33,1.02,301,339,4,16,13,18,10,13,8,0,45,3,5,10,3,0,0,0,0,1,0,6.2
+33,Hugo Rossi,T02,Riverside United,Apex Premier League,2022/23,FWD,32,Argentina,18,17,1420,6,2,50,29,6.57,1.96,452,570,32,58,45,27,25,11,6,2,40,3,5,38,19,0,0,0,0,0,0,7.3
+34,Felix Sharma,T02,Riverside United,Apex Premier League,2022/23,FWD,21,Portugal,18,18,1433,6,2,62,32,8.76,2.72,439,569,30,74,46,9,27,9,8,4,36,3,3,45,22,0,0,0,0,1,0,7.2
+35,Omar Lindqvist,T02,Riverside United,Apex Premier League,2022/23,FWD,28,Germany,12,9,853,2,0,12,6,1.31,0.24,209,273,15,20,13,4,18,7,3,1,27,3,5,17,12,0,0,0,0,0,0,6.5
+36,Theo Santos,T02,Riverside United,Apex Premier League,2022/23,FWD,19,Spain,9,4,429,0,0,13,3,2.27,0.26,121,154,7,10,6,8,8,4,3,2,16,1,0,13,6,0,0,0,0,0,1,6.0
+37,Kai Reyes,T03,Redmont FC,Apex Premier League,2022/23,GK,21,Japan,11,11,990,0,0,0,0,0.0,0.0,287,365,1,28,19,90,0,0,0,1,14,0,6,7,6,37,51,8,14,1,0,7.9
+38,Dante Ferrari,T03,Redmont FC,Apex Premier League,2022/23,GK,20,Italy,6,5,480,0,0,0,0,0.0,0.0,111,158,1,4,3,54,0,0,0,0,7,0,1,3,2,11,18,0,7,0,0,5.9
+39,Mateo Lindqvist,T03,Redmont FC,Apex Premier League,2022/23,DEF,28,Netherlands,17,14,1235,2,0,11,5,0.79,0.43,773,894,10,85,62,63,18,29,17,23,73,11,44,31,18,0,0,6,0,5,0,7.3
+40,Ethan Mendes,T03,Redmont FC,Apex Premier League,2022/23,DEF,26,France,15,15,1162,0,1,8,4,0.76,1.55,660,779,7,59,41,59,11,28,17,26,40,7,43,34,22,0,0,6,0,3,0,7.3
+41,Aarav Muller,T03,Redmont FC,Apex Premier League,2022/23,DEF,24,India,16,15,1343,0,0,17,1,1.17,0.61,798,972,15,66,47,71,19,21,13,22,78,8,40,55,27,0,0,7,0,3,0,6.9
+42,Julian Andersen,T03,Redmont FC,Apex Premier League,2022/23,DEF,22,France,17,16,1370,0,0,11,6,0.87,0.54,812,944,4,90,55,68,15,35,24,22,101,9,40,38,23,0,0,7,0,7,0,7.2
+43,Marco Muller,T03,Redmont FC,Apex Premier League,2022/23,DEF,26,France,11,6,648,0,0,1,0,0.06,0.41,338,430,5,21,13,38,9,19,13,14,33,5,21,17,5,0,0,3,0,2,0,6.6
+44,Leon Nakamura,T03,Redmont FC,Apex Premier League,2022/23,DEF,26,Morocco,10,8,734,0,0,2,0,0.11,0.17,406,480,1,21,12,38,8,12,9,13,41,7,31,28,20,0,0,4,0,1,0,6.9
+45,Aarav Ferrari,T03,Redmont FC,Apex Premier League,2022/23,MID,18,Brazil,18,17,1474,2,3,33,14,3.06,4.04,994,1136,39,87,58,70,34,21,17,16,63,6,12,36,17,0,0,0,0,7,0,6.7
+46,Ivan Andersen,T03,Redmont FC,Apex Premier League,2022/23,MID,29,Netherlands,15,14,1122,3,4,32,12,4.17,3.63,808,942,23,126,76,37,38,26,17,18,76,4,14,21,11,0,0,0,0,4,0,7.0
+47,Leon Andersen,T03,Redmont FC,Apex Premier League,2022/23,MID,25,Japan,17,16,1419,2,2,29,13,3.6,3.35,1022,1168,39,145,110,57,45,29,18,20,106,6,15,23,9,0,0,0,0,5,0,6.8
+48,Elias Ferrari,T03,Redmont FC,Apex Premier League,2022/23,MID,25,Italy,17,17,1327,4,5,36,13,4.64,4.28,967,1104,38,134,84,61,26,28,16,29,91,5,12,34,18,0,0,0,0,3,0,7.3
+49,Yuki Patel,T03,Redmont FC,Apex Premier League,2022/23,MID,25,Italy,11,5,590,0,0,5,1,0.57,0.23,399,439,12,31,21,27,16,15,8,12,37,6,2,13,4,0,0,0,0,1,0,6.5
+50,Leon Silva,T03,Redmont FC,Apex Premier League,2022/23,MID,30,Argentina,10,5,544,1,1,10,5,1.01,1.32,344,394,9,24,20,25,12,7,4,8,40,3,4,8,3,0,0,0,0,0,0,6.6
+51,Jonas Rossi,T03,Redmont FC,Apex Premier League,2022/23,FWD,26,Brazil,18,17,1428,7,1,40,22,6.0,1.94,393,510,21,45,30,22,33,10,10,9,34,1,2,41,21,0,0,0,0,1,0,7.1
+52,Rohan Kovac,T03,Redmont FC,Apex Premier League,2022/23,FWD,22,Spain,17,17,1366,7,4,60,30,7.68,5.54,411,502,23,53,33,18,22,10,5,3,25,5,8,42,21,0,0,0,0,2,0,7.4
+53,Soren Vargas,T03,Redmont FC,Apex Premier League,2022/23,FWD,29,Morocco,11,6,680,3,1,20,11,2.95,1.29,182,239,10,30,17,10,11,6,4,2,19,0,4,20,9,0,0,0,0,1,0,6.7
+54,Aarav Nakamura,T03,Redmont FC,Apex Premier League,2022/23,FWD,21,Morocco,9,5,559,1,2,11,5,1.49,1.54,153,196,5,13,10,3,6,4,3,3,14,0,3,16,6,0,0,0,0,1,0,6.4
+55,Elias Khan,T04,Lakeshore Wanderers,Apex Premier League,2022/23,GK,23,Italy,15,15,1350,0,0,0,0,0.0,0.0,318,409,1,33,22,146,0,1,1,0,38,1,8,14,10,54,78,5,24,1,0,7.4
+56,Arjun Bianchi,T04,Lakeshore Wanderers,Apex Premier League,2022/23,GK,22,Morocco,6,6,540,0,0,0,0,0.0,0.0,124,178,0,11,9,54,0,1,0,2,12,0,5,2,2,17,24,2,7,0,0,6.9
+57,Rohan Novak,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,25,Nigeria,16,15,1302,3,0,14,5,1.4,0.31,716,850,9,51,34,83,24,42,25,34,76,14,35,47,22,0,0,6,0,0,0,7.6
+58,Henrik Diallo,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,20,France,17,16,1255,1,0,5,4,0.5,0.55,674,738,3,54,44,58,13,36,26,38,68,10,47,42,29,0,0,5,0,2,0,7.9
+59,Leon Reyes,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,32,Morocco,16,15,1308,0,2,9,2,0.85,3.08,705,824,12,73,60,64,18,36,21,29,75,11,47,48,32,0,0,6,0,1,0,7.5
+60,Noah Vargas,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,31,Belgium,15,14,1151,1,0,13,7,1.25,0.77,649,709,7,53,34,60,21,28,16,24,68,21,37,40,22,0,0,5,0,3,0,7.4
+61,Kai Moreau,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,22,Netherlands,12,6,668,0,0,1,0,0.09,0.25,315,385,2,23,13,29,11,19,10,22,47,3,24,11,6,0,0,3,0,3,0,6.9
+62,Hugo Kovac,T04,Lakeshore Wanderers,Apex Premier League,2022/23,DEF,23,Portugal,11,4,466,0,0,1,1,0.07,0.15,222,262,1,15,11,23,12,16,10,10,28,3,25,19,12,0,0,2,0,2,0,7.0
+63,Theo Vargas,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,21,Argentina,16,15,1244,1,1,13,4,1.57,1.96,740,824,21,90,66,53,29,28,15,13,78,8,19,23,11,0,0,0,0,2,0,6.5
+64,Yuki Dubois,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,19,England,16,14,1281,2,4,32,12,4.17,4.83,826,941,33,105,77,48,26,15,7,21,81,7,7,35,15,0,0,0,0,3,0,6.8
+65,Bastian Okafor,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,20,India,15,14,1137,6,1,43,19,4.3,1.63,736,806,33,103,67,50,34,31,22,15,76,7,13,22,14,0,0,0,0,1,0,7.5
+66,Soren Petrov,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,20,England,17,17,1334,6,4,28,20,2.34,5.01,814,971,20,89,60,63,35,34,21,20,82,9,10,28,16,0,0,0,0,3,0,7.0
+67,Henrik Lindqvist,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,32,Brazil,8,4,459,0,1,9,1,0.72,0.96,236,284,6,24,13,20,12,13,6,3,28,1,5,7,2,0,0,0,0,2,1,6.1
+68,Arjun Okafor,T04,Lakeshore Wanderers,Apex Premier League,2022/23,MID,18,Morocco,13,9,787,1,2,15,6,1.18,1.62,524,591,13,69,43,41,12,16,13,13,68,1,4,13,5,0,0,0,0,2,0,6.8
+69,Leon Rossi,T04,Lakeshore Wanderers,Apex Premier League,2022/23,FWD,28,England,15,15,1308,2,2,33,19,5.67,3.0,319,427,14,32,20,8,34,13,8,8,27,0,8,46,18,0,0,0,0,0,0,6.6
+70,Leon Moreau,T04,Lakeshore Wanderers,Apex Premier League,2022/23,FWD,28,Croatia,16,14,1215,1,1,35,17,4.66,1.17,292,371,17,30,21,18,25,15,6,7,32,2,4,28,9,0,0,0,0,1,0,6.5
+71,Ivan Tanaka,T04,Lakeshore Wanderers,Apex Premier League,2022/23,FWD,30,Belgium,13,10,829,4,2,27,14,4.13,1.89,203,255,14,20,14,10,20,6,4,3,20,3,2,21,12,0,0,0,0,2,0,7.0
+72,Noah Vargas 2,T04,Lakeshore Wanderers,Apex Premier League,2022/23,FWD,19,Belgium,15,7,829,1,0,16,10,2.06,0.5,199,245,6,20,15,12,10,9,6,6,22,3,3,26,11,0,0,0,0,0,0,6.2
+73,Henrik Novak,T05,Sunhill Athletic,Apex Premier League,2022/23,GK,25,Spain,14,14,1260,0,0,0,0,0.0,0.0,345,430,1,36,23,129,0,1,1,1,28,1,7,9,7,50,68,2,18,0,0,7.4
+74,Ethan Diallo,T05,Sunhill Athletic,Apex Premier League,2022/23,GK,22,Netherlands,3,3,270,0,0,0,0,0.0,0.0,47,70,0,3,2,29,0,0,0,0,2,0,5,4,1,5,8,3,3,0,0,6.9
+75,Felix Silva,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,26,Italy,16,15,1268,1,0,6,1,0.45,0.55,722,838,11,64,49,63,15,45,31,24,75,12,44,54,33,0,0,4,0,2,0,7.4
+76,Nikhil Muller,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,20,Japan,17,15,1375,1,1,16,8,1.12,2.02,785,909,11,72,47,77,22,48,34,25,80,14,54,50,28,0,0,4,0,3,0,7.5
+77,Mateo Weber,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,26,France,17,15,1241,2,0,5,3,0.39,0.39,583,758,6,63,46,68,18,30,17,22,77,12,57,51,31,0,0,4,0,1,0,6.8
+78,Theo Bianchi,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,25,Portugal,14,12,1070,1,0,7,2,0.65,0.48,581,687,8,46,32,50,18,30,19,19,68,17,38,44,23,0,0,3,0,3,0,7.0
+79,Nikhil Silva,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,19,Nigeria,11,8,789,0,1,2,0,0.19,1.2,385,455,6,20,15,43,16,25,11,12,50,11,41,22,13,0,0,2,0,0,0,6.9
+80,Omar Bianchi,T05,Sunhill Athletic,Apex Premier League,2022/23,DEF,21,Portugal,11,3,417,0,0,1,1,0.08,0.23,194,240,1,22,17,20,8,10,6,6,23,4,14,14,8,0,0,1,0,1,0,6.1
+81,Theo Ferrari,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,31,Croatia,17,16,1391,2,2,43,23,5.67,2.04,969,1101,56,147,108,57,27,32,22,16,75,6,14,25,13,0,0,0,0,2,0,7.0
+82,Leon Fischer 2,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,23,Spain,15,14,1102,2,3,35,17,3.17,3.61,773,872,25,106,82,49,19,26,18,18,78,5,7,21,10,0,0,0,0,3,0,7.0
+83,Kai Kovac,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,31,Morocco,17,17,1404,0,4,23,13,2.61,4.33,846,1009,31,95,62,60,35,43,28,14,103,7,16,33,18,0,0,0,0,3,0,6.6
+84,Tariq Dubois,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,21,Brazil,18,17,1442,1,1,24,5,2.32,1.48,838,990,23,103,69,61,40,33,20,22,93,3,18,25,7,0,0,0,0,6,0,6.3
+85,Nikhil Bianchi,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,19,Morocco,11,6,619,0,1,9,0,0.64,1.34,365,420,11,26,14,23,13,16,10,6,55,2,12,8,5,0,0,0,0,2,0,6.5
+86,Felix Ferrari,T05,Sunhill Athletic,Apex Premier League,2022/23,MID,20,Argentina,9,4,486,0,0,14,4,1.52,0.23,309,353,15,30,20,21,11,14,8,7,27,1,3,11,5,0,0,0,0,2,0,6.5
+87,Ethan Novak,T05,Sunhill Athletic,Apex Premier League,2022/23,FWD,20,Croatia,15,15,1165,5,1,51,26,6.61,1.35,315,398,13,45,27,11,25,9,7,8,25,5,5,26,14,0,0,0,0,1,0,6.9
+88,Diego Okafor,T05,Sunhill Athletic,Apex Premier League,2022/23,FWD,22,France,16,14,1103,3,0,42,19,5.49,0.38,321,375,18,32,19,12,16,2,2,2,35,5,2,29,13,0,0,0,0,1,0,6.8
+89,Arjun Rossi 2,T05,Sunhill Athletic,Apex Premier League,2022/23,FWD,18,Italy,13,7,629,1,1,14,7,1.55,1.27,161,206,10,10,7,9,14,6,5,3,18,1,5,16,5,0,0,0,0,0,0,6.4
+90,Julian Okafor,T05,Sunhill Athletic,Apex Premier League,2022/23,FWD,18,Belgium,8,5,467,1,0,11,4,1.88,0.11,124,167,16,21,15,3,9,5,4,2,10,0,3,12,5,0,0,0,0,0,0,6.5
+91,Tariq Sharma,T06,Crestwood Town,Apex Premier League,2022/23,GK,23,Belgium,16,15,1365,0,0,0,0,0.0,0.0,335,447,1,28,15,153,1,2,2,2,33,3,10,2,2,72,96,4,24,0,0,7.5
+92,Henrik Moreau,T06,Crestwood Town,Apex Premier League,2022/23,GK,31,India,8,8,720,0,0,0,0,0.0,0.0,151,211,0,10,7,91,0,0,0,0,20,0,2,3,3,14,21,1,7,1,0,6.5
+93,Jonas Garcia,T06,Crestwood Town,Apex Premier League,2022/23,DEF,20,Netherlands,16,13,1087,0,0,18,11,1.2,0.66,659,768,11,84,52,54,15,24,19,19,63,14,34,33,22,0,0,3,0,3,0,6.8
+94,Rafael Dubois,T06,Crestwood Town,Apex Premier League,2022/23,DEF,26,Nigeria,17,14,1226,0,1,11,4,1.01,1.3,663,797,15,69,44,53,18,33,23,19,88,15,53,43,30,0,0,4,0,4,0,7.1
+95,Leon Garcia,T06,Crestwood Town,Apex Premier League,2022/23,DEF,23,England,15,15,1149,0,0,11,2,0.81,0.6,608,717,8,68,35,56,15,24,17,20,65,14,40,54,37,0,0,4,0,1,0,6.9
+96,Bastian Muller,T06,Crestwood Town,Apex Premier League,2022/23,DEF,30,Spain,14,14,1207,1,0,13,8,0.98,0.64,653,778,11,58,44,64,20,28,17,20,82,8,56,47,25,0,0,4,0,2,0,7.1
+97,Ivan Nakamura,T06,Crestwood Town,Apex Premier League,2022/23,DEF,19,Japan,11,7,636,1,0,5,2,0.48,0.42,288,378,3,18,11,37,8,18,11,11,31,7,29,16,10,0,0,2,0,2,0,6.5
+98,Dante Nakamura,T06,Crestwood Town,Apex Premier League,2022/23,DEF,32,Germany,10,5,491,0,0,2,0,0.16,0.29,221,275,1,11,7,25,7,15,10,16,26,8,25,13,7,0,0,2,0,3,0,7.1
+99,Diego Lindqvist,T06,Crestwood Town,Apex Premier League,2022/23,MID,27,Nigeria,18,17,1486,0,3,33,12,3.73,3.79,868,1004,29,124,92,65,55,30,17,17,103,9,18,33,17,0,0,0,0,4,0,6.4
+100,Theo Rossi,T06,Crestwood Town,Apex Premier League,2022/23,MID,26,Belgium,14,13,1086,3,1,26,9,2.3,1.29,648,754,26,92,66,32,29,28,20,19,69,4,8,24,14,0,0,0,0,3,0,6.9
+101,Henrik Petrov,T06,Crestwood Town,Apex Premier League,2022/23,MID,24,Belgium,16,16,1293,2,3,17,7,1.53,3.91,819,970,25,114,81,52,31,27,16,32,100,9,15,26,17,0,0,0,0,2,0,6.8
+102,Marco Mendes 2,T06,Crestwood Town,Apex Premier League,2022/23,MID,21,Germany,16,15,1244,1,2,27,12,3.0,1.79,755,884,22,75,49,53,33,30,18,13,87,9,19,25,10,0,0,0,0,4,0,6.5
+103,Arjun Andersen,T06,Crestwood Town,Apex Premier League,2022/23,MID,24,France,10,6,634,1,4,11,7,1.13,4.39,371,438,15,32,23,27,23,12,5,11,34,3,9,11,7,0,0,0,0,1,0,7.1
+104,Hugo Costa,T06,Crestwood Town,Apex Premier League,2022/23,MID,23,Netherlands,13,6,603,1,1,14,6,1.03,1.48,338,370,6,30,24,23,11,12,9,9,35,1,10,8,4,0,0,0,0,0,0,6.7
+105,Arjun Costa,T06,Crestwood Town,Apex Premier League,2022/23,FWD,28,France,17,16,1403,6,4,54,27,7.94,4.81,377,466,29,46,30,10,35,14,9,5,42,2,6,31,15,0,0,0,0,1,0,7.4
+106,Victor Diallo,T06,Crestwood Town,Apex Premier League,2022/23,FWD,31,Japan,17,16,1363,7,2,80,41,10.24,2.22,346,419,30,67,39,19,26,9,6,3,46,2,9,28,16,0,0,0,0,2,0,7.4
+107,Victor Patel,T06,Crestwood Town,Apex Premier League,2022/23,FWD,26,Portugal,14,4,659,6,0,26,15,4.74,0.26,139,170,9,15,11,7,12,5,4,3,13,0,2,20,5,0,0,0,0,2,0,7.2
+108,Felix Kovac,T06,Crestwood Town,Apex Premier League,2022/23,FWD,30,Germany,7,5,470,2,1,17,10,2.69,1.42,118,160,8,8,5,5,5,4,3,2,10,2,2,9,4,0,0,0,0,0,1,6.6
+109,Theo Mendes,T07,Stonegate City,Apex Premier League,2022/23,GK,22,Spain,14,14,1260,0,0,0,0,0.0,0.0,309,416,0,25,14,116,1,1,0,1,29,1,10,5,5,60,75,2,15,3,0,7.6
+110,Lucas Tanaka,T07,Stonegate City,Apex Premier League,2022/23,GK,28,Italy,7,6,557,0,0,0,0,0.0,0.0,112,169,0,3,2,60,0,0,0,0,6,0,1,2,1,26,34,0,8,0,0,6.7
+111,Yuki Mendes,T07,Stonegate City,Apex Premier League,2022/23,DEF,19,Nigeria,17,16,1334,0,1,15,6,1.41,1.21,741,863,17,68,40,70,10,34,23,32,84,15,53,39,26,0,0,2,0,2,0,7.2
+112,Diego Muller,T07,Stonegate City,Apex Premier League,2022/23,DEF,32,Netherlands,18,17,1311,3,0,8,6,0.69,0.32,655,743,7,81,60,73,22,34,20,28,67,13,50,48,29,0,0,2,0,1,0,7.3
+113,Yuki Diallo,T07,Stonegate City,Apex Premier League,2022/23,DEF,30,France,17,16,1277,0,0,15,5,1.38,0.7,759,852,4,82,61,62,16,28,19,23,67,12,34,56,34,0,0,2,0,3,0,6.9
+114,Arjun Lindqvist,T07,Stonegate City,Apex Premier League,2022/23,DEF,29,Morocco,15,14,1264,0,0,9,3,0.84,0.48,649,730,8,65,38,56,18,37,23,21,76,19,50,49,36,0,0,2,0,6,1,7.1
+115,Noah Santos,T07,Stonegate City,Apex Premier League,2022/23,DEF,26,Japan,10,7,684,1,0,4,1,0.23,0.21,319,379,2,21,13,40,22,28,14,14,37,12,30,20,12,0,0,1,0,2,0,6.9
+116,Tariq Mendes,T07,Stonegate City,Apex Premier League,2022/23,DEF,20,France,8,4,379,0,0,1,1,0.09,0.13,201,229,1,14,12,15,7,16,10,8,16,3,11,13,7,0,0,0,0,1,0,6.6
+117,Mateo Ferrari,T07,Stonegate City,Apex Premier League,2022/23,MID,24,Netherlands,15,12,1101,3,1,23,5,2.55,1.32,689,769,25,94,64,52,14,26,15,13,80,5,14,28,16,0,0,0,0,2,0,6.9
+118,Soren Lindqvist,T07,Stonegate City,Apex Premier League,2022/23,MID,29,Croatia,17,14,1188,2,3,30,12,3.14,3.07,910,996,36,121,97,42,39,36,25,21,85,5,6,28,13,0,0,0,0,1,0,7.3
+119,Omar Ferrari,T07,Stonegate City,Apex Premier League,2022/23,MID,31,France,17,16,1310,2,3,24,11,2.64,4.63,893,976,41,97,79,38,34,29,17,29,75,9,12,24,10,0,0,0,0,2,0,7.2
+120,Victor Rossi,T07,Stonegate City,Apex Premier League,2022/23,MID,19,Japan,17,16,1298,2,2,35,18,3.78,2.5,832,928,36,100,67,50,30,34,16,15,67,6,19,31,19,0,0,0,0,4,0,6.9
+121,Soren Fischer,T07,Stonegate City,Apex Premier League,2022/23,MID,29,Croatia,11,5,589,1,2,14,6,1.31,2.0,352,402,11,40,27,30,9,15,6,15,31,4,7,8,3,0,0,0,0,1,0,7.0
+122,Soren Patel 2,T07,Stonegate City,Apex Premier League,2022/23,MID,31,India,7,4,373,0,1,7,4,0.8,1.27,227,271,8,15,12,15,9,7,4,6,24,2,3,9,5,0,0,0,0,1,0,6.5
+123,Rohan Santos,T07,Stonegate City,Apex Premier League,2022/23,FWD,23,India,18,16,1295,7,0,62,28,10.63,0.76,318,423,20,51,30,15,20,15,8,8,46,3,4,28,9,0,0,0,0,2,0,7.0
+124,Ethan Okafor 2,T07,Stonegate City,Apex Premier League,2022/23,FWD,20,Morocco,16,14,1107,0,3,48,19,8.58,2.43,303,382,14,44,29,16,24,6,3,6,38,0,7,30,15,0,0,0,0,1,0,6.5
+125,Jonas Reyes 2,T07,Stonegate City,Apex Premier League,2022/23,FWD,23,India,11,9,815,0,0,26,12,3.56,0.2,196,255,13,26,17,10,13,6,5,3,13,0,9,25,11,0,0,0,0,2,0,6.1
+126,Julian Khan,T07,Stonegate City,Apex Premier League,2022/23,FWD,32,Morocco,12,5,530,0,0,11,7,1.96,0.18,133,172,9,20,15,13,12,5,2,3,14,1,1,9,5,0,0,0,0,0,0,6.0
+127,Aarav Andersen,T08,Valley Albion,Apex Premier League,2022/23,GK,23,France,10,10,900,0,0,0,0,0.0,0.0,214,273,0,22,14,107,0,2,1,1,16,0,5,5,2,56,72,2,16,0,0,7.6
+128,Mateo Vargas,T08,Valley Albion,Apex Premier League,2022/23,GK,32,Belgium,8,7,655,0,0,0,0,0.0,0.0,132,174,3,7,4,58,0,1,1,0,16,0,5,4,2,18,30,2,12,1,0,6.3
+129,Leon Almeida,T08,Valley Albion,Apex Premier League,2022/23,DEF,27,Croatia,18,17,1496,0,2,9,3,0.82,1.98,779,921,6,45,36,86,26,32,19,33,74,20,46,50,27,0,0,4,0,2,0,7.1
+130,Felix Ferrari 2,T08,Valley Albion,Apex Premier League,2022/23,DEF,28,England,16,14,1287,0,0,6,1,0.54,0.71,732,817,9,67,46,68,16,35,24,24,68,19,46,37,21,0,0,3,0,1,0,7.2
+131,Noah Reyes,T08,Valley Albion,Apex Premier League,2022/23,DEF,30,Japan,18,18,1574,2,0,7,3,0.45,0.63,805,913,10,66,40,90,28,49,32,40,83,18,54,49,36,0,0,4,0,3,0,7.6
+132,Henrik Reyes,T08,Valley Albion,Apex Premier League,2022/23,DEF,24,Brazil,15,14,1237,0,1,15,4,1.36,1.41,717,843,5,70,50,58,19,22,10,14,50,13,49,37,20,0,0,3,0,5,0,6.7
+133,Tariq Nakamura,T08,Valley Albion,Apex Premier League,2022/23,DEF,29,India,13,5,653,0,0,3,0,0.27,0.16,303,386,2,15,9,30,12,15,9,16,46,8,25,21,14,0,0,2,0,0,0,6.4
+134,Samuel Weber,T08,Valley Albion,Apex Premier League,2022/23,DEF,31,England,11,7,720,0,0,9,3,0.55,0.38,340,429,2,25,17,39,8,25,16,12,37,9,24,33,19,0,0,2,0,2,0,6.5
+135,Victor Almeida 2,T08,Valley Albion,Apex Premier League,2022/23,MID,19,England,16,15,1193,2,4,29,11,3.48,5.05,753,835,16,83,58,56,30,32,20,15,65,3,13,24,12,0,0,0,0,4,0,6.9
+136,Aarav Muller 2,T08,Valley Albion,Apex Premier League,2022/23,MID,31,Japan,18,16,1473,3,5,30,20,3.28,4.15,968,1055,34,138,97,66,38,37,29,16,96,10,17,36,22,0,0,0,0,5,0,7.2
+137,Omar Dubois,T08,Valley Albion,Apex Premier League,2022/23,MID,20,Portugal,17,16,1249,2,1,28,9,2.4,1.46,840,911,26,110,71,44,30,34,23,24,69,7,15,31,17,0,0,0,0,2,0,7.0
+138,Dante Tanaka 2,T08,Valley Albion,Apex Premier League,2022/23,MID,31,England,18,15,1272,3,4,27,6,2.24,4.37,820,943,28,100,65,48,32,27,12,17,88,9,12,27,13,0,0,0,0,3,0,6.9
+139,Kieran Garcia,T08,Valley Albion,Apex Premier League,2022/23,MID,18,England,14,11,1051,4,1,19,8,1.98,1.41,643,736,18,70,51,41,24,25,21,13,87,8,12,16,6,0,0,0,0,1,0,6.9
+140,Dante Ferrari 2,T08,Valley Albion,Apex Premier League,2022/23,MID,30,Morocco,11,6,646,0,4,8,3,0.75,3.08,340,416,8,25,20,14,14,18,8,6,49,5,6,14,7,0,0,0,0,2,0,6.5
+141,Leon Almeida 2,T08,Valley Albion,Apex Premier League,2022/23,FWD,18,Germany,14,12,1067,6,2,48,24,6.07,2.17,251,315,18,39,24,1,19,6,4,6,31,2,8,22,14,0,0,0,0,3,0,7.2
+142,Henrik Nakamura,T08,Valley Albion,Apex Premier League,2022/23,FWD,29,Spain,17,15,1358,10,1,65,28,10.33,1.66,383,469,23,48,30,11,28,9,6,7,36,2,4,31,15,0,0,0,0,6,0,7.5
+143,Dante Almeida,T08,Valley Albion,Apex Premier League,2022/23,FWD,18,Portugal,10,5,495,3,1,9,4,1.12,0.92,116,150,3,10,7,4,8,10,5,5,16,0,5,8,5,0,0,0,0,3,0,6.7
+144,Kai Rossi,T08,Valley Albion,Apex Premier League,2022/23,FWD,25,Japan,12,8,751,2,0,27,11,3.64,0.38,168,216,10,23,15,8,12,6,5,4,19,0,1,16,6,0,0,0,0,0,0,6.4
+145,Jonas Mendes,T09,Harbor City,Apex Premier League,2022/23,GK,30,Spain,17,17,1530,0,0,0,0,0.0,0.0,320,436,1,21,15,159,0,1,1,1,28,1,16,9,6,74,97,6,23,1,0,7.7
+146,Dante Vargas,T09,Harbor City,Apex Premier League,2022/23,GK,20,England,7,7,630,0,0,0,0,0.0,0.0,121,162,1,6,4,72,1,1,0,0,6,1,7,3,2,32,43,1,11,0,0,7.1
+147,Noah Sharma 2,T09,Harbor City,Apex Premier League,2022/23,DEF,32,Netherlands,18,17,1350,0,1,3,0,0.25,1.09,632,758,10,48,31,80,23,38,24,32,78,18,49,48,28,0,0,6,0,3,0,7.4
+148,Tariq Garcia,T09,Harbor City,Apex Premier League,2022/23,DEF,27,Spain,18,16,1420,2,1,18,6,1.84,1.89,703,835,9,81,49,83,22,34,25,30,61,22,53,56,29,0,0,6,0,3,0,7.5
+149,Rafael Petrov,T09,Harbor City,Apex Premier League,2022/23,DEF,28,Portugal,14,13,1155,0,1,19,6,1.35,1.66,684,764,8,56,37,60,16,39,27,33,58,15,55,40,25,0,0,5,0,1,0,8.0
+150,Samuel Muller,T09,Harbor City,Apex Premier League,2022/23,DEF,20,India,16,16,1424,1,0,9,2,0.71,0.64,631,838,9,61,38,93,12,33,14,25,75,12,51,60,38,0,0,6,0,5,0,6.7
+151,Diego Reyes,T09,Harbor City,Apex Premier League,2022/23,DEF,29,Italy,10,6,568,0,0,5,0,0.3,0.18,270,307,6,14,10,33,7,13,8,11,40,4,24,25,15,0,0,2,0,0,0,6.8
+152,Bastian Ferrari,T09,Harbor City,Apex Premier League,2022/23,DEF,20,Portugal,7,5,474,0,0,4,1,0.37,0.25,238,277,3,14,8,30,5,16,10,14,19,6,16,21,9,0,0,2,0,1,0,7.1
+153,Jonas Novak,T09,Harbor City,Apex Premier League,2022/23,MID,26,Portugal,15,13,1094,1,2,22,6,2.04,2.98,661,776,24,96,68,40,21,23,17,21,76,6,12,24,12,0,0,0,0,0,0,6.7
+154,Omar Kovac,T09,Harbor City,Apex Premier League,2022/23,MID,32,Portugal,18,17,1480,0,2,32,15,2.84,1.99,906,1029,34,115,76,62,30,34,22,24,113,8,17,32,21,0,0,0,0,6,0,6.6
+155,Arjun Moreau,T09,Harbor City,Apex Premier League,2022/23,MID,24,Japan,18,16,1369,4,3,36,15,4.4,4.59,859,962,41,128,89,47,35,39,26,26,109,8,17,32,17,0,0,0,0,3,0,7.3
+156,Kai Rossi 2,T09,Harbor City,Apex Premier League,2022/23,MID,20,Morocco,16,14,1134,6,2,32,14,2.81,2.17,722,803,22,78,50,42,30,27,16,17,64,4,10,17,9,0,0,0,0,2,0,7.3
+157,Noah Novak,T09,Harbor City,Apex Premier League,2022/23,MID,24,Nigeria,11,9,752,0,1,9,6,0.79,1.42,433,498,12,46,30,28,14,17,9,9,49,4,4,10,5,0,0,0,0,3,0,6.3
+158,Ivan Mendes,T09,Harbor City,Apex Premier League,2022/23,MID,24,Morocco,11,7,689,2,0,12,7,1.04,0.26,379,460,9,32,23,20,17,18,9,4,51,7,4,10,6,0,0,0,0,0,0,6.2
+159,Nikhil Dubois,T09,Harbor City,Apex Premier League,2022/23,FWD,26,Morocco,15,15,1157,1,1,40,15,6.51,1.52,292,376,18,27,21,19,23,8,4,6,31,1,6,40,15,0,0,0,0,2,0,6.5
+160,Kieran Garcia 2,T09,Harbor City,Apex Premier League,2022/23,FWD,24,Brazil,15,13,1109,6,4,59,36,8.09,3.95,293,372,27,51,29,9,29,5,3,5,21,4,6,30,13,0,0,0,0,2,0,7.4
+161,Elias Dubois,T09,Harbor City,Apex Premier League,2022/23,FWD,26,Spain,11,5,553,2,1,25,15,4.24,1.31,119,153,8,22,15,4,11,5,3,4,12,0,2,11,7,0,0,0,0,0,0,6.6
+162,Diego Sharma,T09,Harbor City,Apex Premier League,2022/23,FWD,27,Italy,13,7,696,0,0,24,11,4.09,0.31,180,212,5,5,3,7,10,8,5,5,18,1,3,13,5,0,0,0,0,0,0,6.1
+163,Aarav Novak,T10,Ironvale Rovers,Apex Premier League,2022/23,GK,29,Germany,13,13,1170,0,0,0,0,0.0,0.0,253,336,1,27,14,124,1,0,0,2,27,0,13,3,3,67,91,1,24,0,0,7.2
+164,Julian Reyes,T10,Ironvale Rovers,Apex Premier League,2022/23,GK,27,Netherlands,4,4,360,0,0,0,0,0.0,0.0,90,120,0,7,5,34,0,0,0,1,7,0,1,1,1,20,28,0,8,0,0,6.6
+165,Yuki Moreau,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,29,Belgium,17,16,1288,1,0,11,5,0.83,0.51,680,815,11,72,53,73,24,27,19,19,64,10,46,50,26,0,0,1,0,2,0,6.6
+166,Kai Nakamura,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,25,Belgium,18,18,1450,0,1,8,3,0.63,1.75,741,859,8,78,50,69,19,35,21,32,103,11,60,44,28,0,0,1,0,2,0,7.1
+167,Leon Bianchi,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,22,Germany,17,17,1446,1,0,8,3,0.56,0.61,709,838,5,47,30,87,27,45,24,34,92,12,56,43,27,0,0,1,0,4,0,7.1
+168,Samuel Andersen,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,19,England,15,15,1333,0,0,14,4,0.89,0.85,731,874,8,84,49,78,15,39,28,27,82,15,56,41,28,0,0,1,0,3,0,7.0
+169,Bastian Almeida,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,18,Belgium,9,6,606,0,0,3,2,0.28,0.26,268,331,3,17,9,32,8,26,12,6,37,7,24,18,13,0,0,0,0,0,0,6.1
+170,Jonas Patel,T10,Ironvale Rovers,Apex Premier League,2022/23,DEF,20,Netherlands,13,8,830,0,0,4,0,0.31,0.35,439,495,3,33,21,36,12,22,14,11,55,9,38,27,17,0,0,1,0,4,0,6.8
+171,Lucas Vargas,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,18,Croatia,17,17,1476,1,0,14,4,1.43,0.84,786,906,23,68,55,54,30,41,19,32,109,4,19,23,14,0,0,0,0,1,1,6.4
+172,Soren Almeida,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,23,Portugal,16,16,1267,0,1,33,15,3.34,2.05,773,891,35,111,69,57,30,33,25,25,78,5,10,24,9,0,0,0,0,4,0,6.7
+173,Omar Ferrari 2,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,19,Japan,16,15,1268,0,3,17,7,1.83,4.19,662,807,21,44,34,40,25,27,18,14,81,7,9,23,15,0,0,0,0,2,0,6.2
+174,Tariq Diallo,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,32,Spain,15,13,1192,3,3,25,10,2.72,4.35,737,862,23,97,63,34,21,33,24,19,75,2,9,21,12,0,0,0,0,1,0,6.9
+175,Ivan Novak,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,28,India,10,1,231,0,1,1,0,0.08,1.21,118,142,3,7,5,13,11,7,4,3,12,2,2,8,4,0,0,0,0,0,1,6.5
+176,Theo Costa,T10,Ironvale Rovers,Apex Premier League,2022/23,MID,27,Croatia,13,7,692,0,1,7,2,0.8,1.17,365,432,9,37,26,20,17,10,5,13,53,5,4,11,5,0,0,0,0,4,0,6.2
+177,Marco Tanaka,T10,Ironvale Rovers,Apex Premier League,2022/23,FWD,25,India,16,16,1396,4,3,60,30,10.71,3.91,353,421,32,53,35,15,29,10,5,5,39,2,6,41,21,0,0,0,0,1,0,7.3
+178,Soren Okafor,T10,Ironvale Rovers,Apex Premier League,2022/23,FWD,30,Portugal,16,14,1290,9,3,63,41,12.49,3.68,372,464,26,62,49,14,23,12,10,6,42,2,9,30,15,0,0,0,0,3,0,7.6
+179,Yuki Khan,T10,Ironvale Rovers,Apex Premier League,2022/23,FWD,30,Germany,10,6,598,1,0,19,8,3.21,0.34,138,178,11,15,10,10,16,2,1,5,20,2,4,16,6,0,0,0,0,0,0,6.3
+180,Rohan Rossi,T10,Ironvale Rovers,Apex Premier League,2022/23,FWD,24,Netherlands,11,7,663,2,0,15,8,2.27,0.35,151,180,14,11,7,13,18,9,6,4,18,0,1,13,5,0,0,0,0,1,0,6.7
+181,Ethan Muller,T11,Vanguard Sporting,Continental Division,2022/23,GK,29,Belgium,11,11,990,0,0,0,0,0.0,0.0,248,335,1,14,8,107,1,0,0,2,15,1,8,4,4,42,56,5,14,2,0,7.6
+182,Felix Andersen,T11,Vanguard Sporting,Continental Division,2022/23,GK,20,Croatia,7,6,563,0,0,0,0,0.0,0.0,128,175,0,7,5,61,0,0,0,0,15,0,3,3,3,26,37,1,11,1,0,6.7
+183,Omar Nakamura,T11,Vanguard Sporting,Continental Division,2022/23,DEF,18,Morocco,13,12,993,2,1,5,3,0.41,1.78,595,697,10,50,34,44,9,21,13,18,56,10,31,29,17,0,0,5,0,1,0,7.2
+184,Julian Novak,T11,Vanguard Sporting,Continental Division,2022/23,DEF,25,France,13,13,1086,0,1,13,4,1.14,1.76,697,809,8,102,57,61,5,18,10,17,65,9,33,40,21,0,0,5,0,3,0,7.0
+185,Soren Andersen,T11,Vanguard Sporting,Continental Division,2022/23,DEF,19,England,13,13,1052,1,1,10,3,0.94,1.04,624,719,6,50,31,52,19,24,13,14,51,12,26,27,13,0,0,5,0,2,0,7.0
+186,Nikhil Almeida 2,T11,Vanguard Sporting,Continental Division,2022/23,DEF,27,Belgium,13,13,1002,0,1,6,1,0.54,1.4,637,753,7,50,27,58,17,15,8,13,52,11,39,42,26,0,0,5,0,4,0,6.9
+187,Ivan Kovac,T11,Vanguard Sporting,Continental Division,2022/23,DEF,29,India,8,3,405,0,1,2,0,0.17,1.36,255,301,4,25,16,23,11,11,8,13,24,1,6,18,10,0,0,2,0,0,0,7.0
+188,Soren Costa,T11,Vanguard Sporting,Continental Division,2022/23,DEF,26,India,6,5,433,0,0,1,0,0.09,0.25,261,313,1,18,14,23,4,8,4,12,21,9,28,13,9,0,0,2,0,1,0,7.1
+189,Kieran Almeida,T11,Vanguard Sporting,Continental Division,2022/23,MID,25,Brazil,14,13,1094,4,3,27,10,2.97,3.69,795,895,34,96,64,51,28,23,12,16,75,7,8,21,11,0,0,0,0,0,0,7.3
+190,Marco Almeida,T11,Vanguard Sporting,Continental Division,2022/23,MID,25,Argentina,14,13,1185,2,5,17,7,1.47,5.51,899,1056,34,108,73,61,26,20,11,9,69,8,7,21,11,0,0,0,0,3,0,6.8
+191,Ethan Ferrari,T11,Vanguard Sporting,Continental Division,2022/23,MID,30,Spain,14,13,1047,3,2,20,9,2.23,1.73,720,880,24,84,73,56,28,15,8,11,69,11,9,21,8,0,0,0,0,2,0,6.6
+192,Diego Andersen,T11,Vanguard Sporting,Continental Division,2022/23,MID,25,Belgium,14,11,969,1,0,13,4,1.44,0.34,716,818,24,86,64,39,29,18,11,8,66,2,5,27,16,0,0,0,0,0,0,6.4
+193,Mateo Fischer,T11,Vanguard Sporting,Continental Division,2022/23,MID,31,Morocco,8,3,378,1,0,5,3,0.46,0.16,272,310,10,13,10,13,4,9,6,4,18,0,6,5,3,0,0,0,0,0,0,6.8
+194,Samuel Okafor,T11,Vanguard Sporting,Continental Division,2022/23,MID,23,England,8,1,241,0,1,8,4,0.76,1.28,146,173,4,19,16,7,7,5,4,2,22,1,2,5,2,0,0,0,0,1,0,6.5
+195,Omar Silva,T11,Vanguard Sporting,Continental Division,2022/23,FWD,31,Nigeria,13,13,1080,8,3,50,25,8.92,2.99,331,405,19,50,34,11,25,7,4,9,23,3,3,24,11,0,0,0,0,0,0,7.5
+196,Ivan Novak 2,T11,Vanguard Sporting,Continental Division,2022/23,FWD,26,France,11,10,866,4,1,47,22,6.11,1.35,269,343,15,41,24,13,17,6,2,1,28,1,3,20,14,0,0,0,0,3,0,6.9
+197,Ivan Santos,T11,Vanguard Sporting,Continental Division,2022/23,FWD,28,France,10,4,530,1,1,9,7,1.37,1.0,155,194,2,21,14,6,13,3,2,2,18,3,1,12,2,0,0,0,0,0,0,6.2
+198,Soren Weber,T11,Vanguard Sporting,Continental Division,2022/23,FWD,27,Belgium,10,5,537,1,1,18,8,3.25,0.99,127,171,9,18,11,6,10,2,2,0,19,2,2,8,4,0,0,0,0,0,0,6.3
+199,Henrik Lindqvist 2,T12,Westport Rangers,Continental Division,2022/23,GK,31,Nigeria,13,13,1170,0,0,0,0,0.0,0.0,231,303,1,18,13,145,0,1,1,3,16,0,9,8,6,39,62,2,23,1,0,6.6
+200,Leon Diallo,T12,Westport Rangers,Continental Division,2022/23,GK,29,Nigeria,4,3,292,0,0,0,0,0.0,0.0,54,77,0,3,2,26,0,0,0,1,7,0,1,3,2,2,3,0,1,0,0,6.1
+201,Noah Rossi,T12,Westport Rangers,Continental Division,2022/23,DEF,28,Netherlands,12,11,973,1,0,12,7,0.86,0.36,576,669,5,37,19,51,20,21,11,16,54,12,45,28,19,0,0,2,0,5,0,6.9
+202,Rohan Khan,T12,Westport Rangers,Continental Division,2022/23,DEF,27,Morocco,11,10,790,1,0,5,1,0.43,0.48,490,559,12,48,38,42,18,18,10,10,60,8,37,21,15,0,0,1,0,3,0,6.7
+203,Kai Weber,T12,Westport Rangers,Continental Division,2022/23,DEF,22,France,13,13,1124,1,0,10,2,0.77,0.36,707,786,14,81,55,65,24,26,16,19,55,20,46,37,23,0,0,2,0,2,0,7.1
+204,Henrik Vargas,T12,Westport Rangers,Continental Division,2022/23,DEF,23,Nigeria,14,12,1016,1,1,6,1,0.5,1.51,556,651,6,53,35,48,20,27,15,22,56,12,39,31,13,0,0,2,0,0,0,7.0
+205,Leon Garcia 2,T12,Westport Rangers,Continental Division,2022/23,DEF,29,Netherlands,9,6,518,0,0,6,0,0.4,0.18,274,323,1,18,10,23,5,17,15,7,26,3,16,14,10,0,0,1,0,1,0,6.6
+206,Bastian Weber,T12,Westport Rangers,Continental Division,2022/23,DEF,24,Belgium,8,4,420,0,0,3,0,0.2,0.17,199,235,2,13,9,23,7,10,10,10,26,11,14,15,10,0,0,1,0,1,0,6.7
+207,Omar Fischer,T12,Westport Rangers,Continental Division,2022/23,MID,29,Spain,14,11,902,3,1,26,11,2.13,1.42,585,688,17,87,63,28,30,25,19,11,58,4,11,18,8,0,0,0,0,4,0,6.8
+208,Rafael Khan,T12,Westport Rangers,Continental Division,2022/23,MID,30,Italy,12,12,970,0,2,23,10,2.55,1.69,645,743,23,95,69,38,19,25,17,14,58,4,8,20,12,0,0,0,0,1,1,6.6
+209,Arjun Almeida,T12,Westport Rangers,Continental Division,2022/23,MID,18,Germany,12,11,958,3,4,13,8,1.41,5.52,579,652,20,64,43,32,24,37,20,14,70,7,12,17,6,0,0,0,0,3,0,7.3
+210,Yuki Garcia,T12,Westport Rangers,Continental Division,2022/23,MID,19,Argentina,11,10,885,3,2,26,8,2.98,2.93,597,704,24,75,53,45,31,24,16,11,62,3,8,18,10,0,0,0,0,3,0,7.0
+211,Theo Sharma,T12,Westport Rangers,Continental Division,2022/23,MID,29,Nigeria,8,3,353,1,0,4,2,0.4,0.09,216,255,1,19,15,15,8,4,3,5,20,2,5,9,2,0,0,0,0,1,0,6.2
+212,Theo Vargas 2,T12,Westport Rangers,Continental Division,2022/23,MID,30,Argentina,8,4,404,1,0,8,3,0.86,0.14,224,265,4,25,20,26,9,8,4,14,23,2,4,16,8,0,0,0,0,0,0,6.6
+213,Kieran Dubois,T12,Westport Rangers,Continental Division,2022/23,FWD,27,Spain,12,12,1013,1,0,34,20,4.4,0.35,217,279,16,38,24,11,11,6,3,3,24,0,5,28,10,0,0,0,0,4,0,6.4
+214,Arjun Silva,T12,Westport Rangers,Continental Division,2022/23,FWD,25,Morocco,13,12,981,2,3,45,20,5.93,4.52,276,343,17,41,27,11,25,8,6,3,21,0,2,25,13,0,0,0,0,0,0,6.9
+215,Tariq Silva,T12,Westport Rangers,Continental Division,2022/23,FWD,24,India,8,6,568,2,2,10,6,1.2,1.56,139,181,4,19,13,7,7,4,0,4,11,0,3,12,0,0,0,0,0,1,0,6.6
+216,Aarav Kovac,T12,Westport Rangers,Continental Division,2022/23,FWD,21,Germany,9,7,609,0,0,13,5,1.97,0.2,133,184,6,15,11,9,9,4,2,1,12,1,2,13,4,0,0,0,0,4,0,5.8
+217,Tariq Patel,T13,Kestrel Athletic,Continental Division,2022/23,GK,30,India,13,13,1170,0,0,0,0,0.0,0.0,317,405,0,18,12,123,1,1,1,2,24,0,9,10,8,47,61,3,14,0,0,7.7
+218,Soren Ferrari,T13,Kestrel Athletic,Continental Division,2022/23,GK,23,Portugal,8,8,720,0,0,0,0,0.0,0.0,146,206,0,12,8,70,0,0,0,1,12,1,5,3,1,11,16,1,5,2,0,6.6
+219,Jonas Petrov,T13,Kestrel Athletic,Continental Division,2022/23,DEF,20,Belgium,12,9,789,0,0,12,4,1.08,0.26,472,567,5,55,39,43,10,17,13,16,46,7,19,22,11,0,0,3,0,1,0,6.6
+220,Marco Patel,T13,Kestrel Athletic,Continental Division,2022/23,DEF,28,Portugal,13,11,950,1,2,11,4,0.79,2.64,546,624,4,64,43,62,16,26,14,15,42,6,39,42,28,0,0,3,0,2,0,7.2
+221,Jonas Weber,T13,Kestrel Athletic,Continental Division,2022/23,DEF,22,Nigeria,14,14,1155,0,0,7,1,0.69,0.27,684,817,12,67,41,50,19,22,14,19,71,10,37,59,33,0,0,4,0,2,0,6.8
+222,Jonas Rossi 2,T13,Kestrel Athletic,Continental Division,2022/23,DEF,26,Spain,13,13,1098,0,0,6,2,0.5,0.6,615,721,9,41,23,61,14,31,16,21,74,7,37,29,18,0,0,3,0,2,0,6.9
+223,Lucas Costa,T13,Kestrel Athletic,Continental Division,2022/23,DEF,31,Netherlands,7,4,410,1,0,3,2,0.2,0.19,247,268,3,27,16,27,13,11,4,9,23,3,14,14,8,0,0,1,0,1,0,6.9
+224,Hugo Rossi 2,T13,Kestrel Athletic,Continental Division,2022/23,DEF,23,Spain,7,4,408,2,0,2,2,0.12,0.19,207,243,1,12,9,25,7,11,6,15,24,0,18,12,9,0,0,1,0,2,0,7.5
+225,Hugo Tanaka,T13,Kestrel Athletic,Continental Division,2022/23,MID,18,Italy,14,12,1078,1,2,18,10,1.63,2.21,733,837,19,70,53,44,27,22,12,9,82,5,12,24,11,0,0,0,0,2,0,6.5
+226,Yuki Mendes 2,T13,Kestrel Athletic,Continental Division,2022/23,MID,23,Croatia,14,12,1115,0,2,19,6,2.12,2.76,810,895,24,74,55,43,32,19,9,15,72,5,7,27,15,0,0,0,0,3,0,6.5
+227,Bastian Diallo,T13,Kestrel Athletic,Continental Division,2022/23,MID,29,Morocco,13,11,1007,1,1,25,9,2.55,1.54,729,794,14,77,48,53,31,18,9,19,56,7,8,25,10,0,0,0,0,0,0,6.6
+228,Henrik Santos,T13,Kestrel Athletic,Continental Division,2022/23,MID,31,Argentina,11,8,736,0,1,11,4,1.11,1.42,451,534,11,61,39,30,12,25,17,14,51,1,8,4,3,0,0,0,0,0,0,6.5
+229,Jonas Patel 2,T13,Kestrel Athletic,Continental Division,2022/23,MID,31,Croatia,10,4,449,1,1,6,3,0.53,1.43,239,301,6,29,20,18,12,13,11,3,26,1,7,8,5,0,0,0,0,1,0,6.5
+230,Henrik Vargas 2,T13,Kestrel Athletic,Continental Division,2022/23,MID,26,Germany,7,5,462,1,2,9,4,0.92,2.24,261,306,9,40,31,17,17,9,5,6,38,4,6,9,4,0,0,0,0,1,0,6.9
+231,Mateo Novak,T13,Kestrel Athletic,Continental Division,2022/23,FWD,21,Belgium,12,12,927,5,2,49,26,7.18,2.63,283,341,32,33,21,9,19,6,3,6,35,1,2,28,11,0,0,0,0,0,0,7.5
+232,Julian Okafor 2,T13,Kestrel Athletic,Continental Division,2022/23,FWD,31,Argentina,14,12,1089,5,1,41,21,7.98,1.5,350,419,21,50,35,14,24,8,4,5,26,3,3,27,13,0,0,0,0,0,0,7.1
+233,Lucas Khan,T13,Kestrel Athletic,Continental Division,2022/23,FWD,29,Germany,7,4,421,1,1,18,8,2.02,0.96,136,180,6,10,7,2,15,2,1,1,9,1,0,6,2,0,0,0,0,0,0,6.4
+234,Rohan Reyes,T13,Kestrel Athletic,Continental Division,2022/23,FWD,25,Belgium,8,3,357,2,0,18,10,2.28,0.14,90,114,4,10,7,8,4,0,0,1,15,1,3,4,3,0,0,0,0,1,0,6.5
+235,Diego Kovac,T14,Highland Stars,Continental Division,2022/23,GK,30,Germany,11,11,990,0,0,0,0,0.0,0.0,226,290,1,19,15,97,0,0,0,2,21,1,8,7,6,28,41,5,13,1,0,7.3
+236,Leon Bianchi 2,T14,Highland Stars,Continental Division,2022/23,GK,20,Netherlands,5,4,379,0,0,0,0,0.0,0.0,82,109,0,2,1,30,0,0,0,1,7,0,2,2,0,13,18,1,5,0,0,6.9
+237,Ethan Muller 2,T14,Highland Stars,Continental Division,2022/23,DEF,27,Portugal,14,13,1139,2,1,8,5,0.59,1.41,583,694,3,57,37,65,14,27,13,18,58,14,49,47,24,0,0,5,0,3,1,7.2
+238,Victor Moreau,T14,Highland Stars,Continental Division,2022/23,DEF,24,Morocco,9,9,713,0,1,9,4,0.59,1.3,402,502,4,37,21,32,9,19,12,14,36,12,32,25,17,0,0,3,0,5,0,7.0
+239,Yuki Diallo 2,T14,Highland Stars,Continental Division,2022/23,DEF,19,India,12,12,1034,0,1,14,4,1.23,1.23,516,638,7,39,29,56,19,34,20,28,61,10,52,35,22,0,0,5,0,2,0,7.5
+240,Lucas Dubois,T14,Highland Stars,Continental Division,2022/23,DEF,18,Italy,13,12,1032,0,1,7,2,0.67,1.45,535,627,4,57,34,55,15,33,17,10,50,9,44,43,24,0,0,5,0,2,0,7.1
+241,Omar Moreau,T14,Highland Stars,Continental Division,2022/23,DEF,22,India,9,1,274,0,0,0,0,0.0,0.17,127,163,2,11,6,10,3,8,3,2,15,1,13,9,6,0,0,1,0,0,0,5.8
+242,Nikhil Rossi,T14,Highland Stars,Continental Division,2022/23,DEF,23,Nigeria,7,1,189,0,0,3,1,0.19,0.05,127,138,1,5,4,9,3,8,4,0,12,4,11,7,2,0,0,1,0,0,0,6.6
+243,Bastian Sharma,T14,Highland Stars,Continental Division,2022/23,MID,21,Portugal,13,13,1044,3,2,17,8,2.02,2.28,751,810,27,100,77,47,24,22,15,16,71,12,12,15,7,0,0,0,0,3,0,7.2
+244,Felix Fischer,T14,Highland Stars,Continental Division,2022/23,MID,24,Germany,12,11,915,2,1,26,8,2.17,1.7,582,677,20,76,48,31,23,22,15,25,73,0,10,19,9,0,0,0,0,3,0,6.9
+245,Leon Rossi 2,T14,Highland Stars,Continental Division,2022/23,MID,30,Portugal,10,10,791,1,3,12,5,1.47,3.99,530,581,14,79,63,45,17,22,14,17,70,5,7,14,9,0,0,0,0,1,0,7.1
+246,Kai Moreau 2,T14,Highland Stars,Continental Division,2022/23,MID,25,Brazil,13,11,936,1,2,9,4,1.03,2.84,613,674,8,48,30,41,22,21,14,14,58,4,12,17,7,0,0,0,0,5,1,6.6
+247,Ivan Reyes,T14,Highland Stars,Continental Division,2022/23,MID,29,Italy,9,4,425,0,0,2,2,0.21,0.24,261,296,3,17,11,16,11,5,2,3,25,1,1,9,5,0,0,0,0,0,0,5.8
+248,Tariq Santos,T14,Highland Stars,Continental Division,2022/23,MID,22,Germany,10,1,253,0,0,2,0,0.14,0.07,146,161,5,10,8,10,9,6,1,2,14,1,1,7,5,0,0,0,0,0,0,6.2
+249,Kieran Andersen,T14,Highland Stars,Continental Division,2022/23,FWD,28,Belgium,12,10,888,4,1,53,33,10.62,1.16,279,331,13,40,25,12,17,4,2,0,25,1,4,15,6,0,0,0,0,1,0,6.9
+250,Theo Patel,T14,Highland Stars,Continental Division,2022/23,FWD,31,Germany,14,14,1211,5,0,35,21,5.29,0.67,285,372,14,41,29,14,25,2,2,3,25,2,5,32,14,0,0,0,0,2,0,6.7
+251,Felix Reyes 2,T14,Highland Stars,Continental Division,2022/23,FWD,28,Belgium,10,8,722,1,2,17,9,2.23,2.8,203,241,11,9,7,7,12,3,1,2,19,2,4,14,11,0,0,0,0,0,0,6.7
+252,Aarav Garcia,T14,Highland Stars,Continental Division,2022/23,FWD,20,Brazil,7,3,333,3,0,7,6,1.12,0.21,94,124,4,12,8,4,8,1,0,1,11,0,4,9,4,0,0,0,0,0,0,6.8
+253,Noah Silva,T15,Oakridge FC,Continental Division,2022/23,GK,20,Croatia,13,13,1170,0,0,0,0,0.0,0.0,278,368,3,15,10,127,0,1,1,3,30,1,10,6,4,34,48,1,14,3,0,7.0
+254,Elias Rossi,T15,Oakridge FC,Continental Division,2022/23,GK,27,Japan,9,8,736,0,0,0,0,0.0,0.0,138,198,0,4,2,82,0,1,0,1,15,1,6,1,1,17,22,1,5,1,0,7.1
+255,Noah Khan,T15,Oakridge FC,Continental Division,2022/23,DEF,26,Germany,11,10,789,0,0,6,2,0.51,0.35,384,466,3,24,14,56,18,19,12,14,57,7,35,27,18,0,0,1,0,4,0,6.5
+256,Felix Silva 2,T15,Oakridge FC,Continental Division,2022/23,DEF,30,Brazil,13,11,925,0,0,6,2,0.63,0.23,538,589,9,57,31,43,10,24,14,20,42,15,27,38,23,0,0,1,0,2,0,6.9
+257,Arjun Okafor 2,T15,Oakridge FC,Continental Division,2022/23,DEF,29,Croatia,13,11,971,0,0,10,3,0.62,0.51,464,574,6,42,31,58,12,30,15,25,46,13,30,35,21,0,0,2,0,0,0,6.7
+258,Leon Santos,T15,Oakridge FC,Continental Division,2022/23,DEF,31,Germany,12,12,1038,1,0,9,4,0.81,0.51,551,640,9,52,38,47,9,33,21,24,58,8,43,34,20,0,0,2,0,4,0,7.2
+259,Henrik Ferrari,T15,Oakridge FC,Continental Division,2022/23,DEF,32,Croatia,10,6,553,0,0,3,0,0.25,0.33,292,340,4,27,16,27,9,10,8,12,24,3,27,11,7,0,0,1,0,0,0,6.7
+260,Theo Bianchi 2,T15,Oakridge FC,Continental Division,2022/23,DEF,22,France,11,6,650,0,1,7,2,0.41,1.71,307,368,2,29,20,36,7,19,14,10,37,5,31,27,14,0,0,1,0,2,0,6.8
+261,Kai Ferrari,T15,Oakridge FC,Continental Division,2022/23,MID,21,Brazil,13,13,1116,2,1,27,12,2.56,1.59,675,787,24,97,69,47,27,24,16,22,78,8,11,14,7,0,0,0,0,2,0,6.7
+262,Rohan Novak 2,T15,Oakridge FC,Continental Division,2022/23,MID,19,Belgium,12,11,862,1,3,17,7,1.59,3.32,525,620,16,70,53,30,19,23,17,15,65,4,8,12,8,0,0,0,0,1,0,6.8
+263,Theo Patel 2,T15,Oakridge FC,Continental Division,2022/23,MID,18,Argentina,13,12,983,0,0,18,8,1.86,0.56,629,715,23,87,59,43,21,21,16,21,72,5,10,19,9,0,0,0,0,3,0,6.6
+264,Rohan Vargas,T15,Oakridge FC,Continental Division,2022/23,MID,28,Belgium,13,12,1029,3,3,23,8,2.82,2.89,633,774,37,106,71,42,24,26,18,19,62,2,14,21,8,0,0,0,0,4,0,7.2
+265,Dante Novak,T15,Oakridge FC,Continental Division,2022/23,MID,31,Spain,10,6,600,1,1,10,4,1.05,0.91,395,429,15,36,30,27,16,15,13,8,36,4,6,4,3,0,0,0,0,0,0,7.1
+266,Omar Rossi 2,T15,Oakridge FC,Continental Division,2022/23,MID,20,India,10,2,311,1,0,1,1,0.07,0.14,182,200,5,10,7,17,3,12,9,6,22,1,3,1,0,0,0,0,0,2,0,7.1
+267,Lucas Okafor,T15,Oakridge FC,Continental Division,2022/23,FWD,25,India,12,11,1001,5,1,29,13,5.04,1.86,253,318,12,30,21,16,21,13,8,4,33,1,5,19,8,0,0,0,0,2,0,6.9
+268,Omar Silva 2,T15,Oakridge FC,Continental Division,2022/23,FWD,18,Croatia,13,13,995,3,3,58,29,11.7,3.91,256,339,16,53,35,9,20,15,8,5,20,1,6,29,14,0,0,0,0,3,0,6.8
+269,Diego Ferrari,T15,Oakridge FC,Continental Division,2022/23,FWD,19,Argentina,6,1,192,0,0,3,0,0.55,0.13,48,62,2,6,4,6,6,0,0,1,9,0,0,4,0,0,0,0,0,0,0,5.7
+270,Noah Petrov,T15,Oakridge FC,Continental Division,2022/23,FWD,26,Portugal,5,3,267,0,0,3,1,0.49,0.08,62,82,3,5,3,5,4,1,1,0,3,0,1,12,6,0,0,0,0,0,0,5.7
+271,Julian Santos,T16,Bayside United,Continental Division,2022/23,GK,18,Japan,13,13,1170,0,0,0,0,0.0,0.0,257,348,0,21,14,116,0,0,0,1,26,0,7,7,5,34,50,3,16,0,0,7.0
+272,Kai Novak,T16,Bayside United,Continental Division,2022/23,GK,27,Argentina,3,3,270,0,0,0,0,0.0,0.0,56,79,0,2,1,31,0,1,1,0,4,0,1,1,0,14,18,0,4,1,0,6.8
+273,Julian Silva,T16,Bayside United,Continental Division,2022/23,DEF,26,England,12,12,950,0,0,12,0,0.84,0.43,567,645,6,54,41,48,18,18,9,14,47,7,38,37,22,0,0,2,0,2,0,6.7
+274,Nikhil Petrov,T16,Bayside United,Continental Division,2022/23,DEF,21,Belgium,12,12,1068,0,1,7,3,0.68,1.57,518,619,12,50,32,58,15,30,17,23,59,8,45,47,33,0,0,3,0,6,0,7.1
+275,Julian Khan 2,T16,Bayside United,Continental Division,2022/23,DEF,23,Netherlands,14,13,1155,0,0,11,4,1.04,0.31,653,767,4,53,37,56,18,36,22,28,67,10,42,35,15,0,0,3,0,3,0,7.2
+276,Tariq Vargas,T16,Bayside United,Continental Division,2022/23,DEF,26,India,14,13,1092,1,0,7,5,0.45,0.65,646,710,10,46,31,48,19,26,14,22,81,8,50,54,32,0,0,3,0,1,0,7.3
+277,Soren Weber 2,T16,Bayside United,Continental Division,2022/23,DEF,24,France,14,9,831,1,0,6,3,0.42,0.31,393,481,7,37,21,48,4,23,13,17,35,6,35,25,12,0,0,2,0,1,0,6.8
+278,Yuki Silva,T16,Bayside United,Continental Division,2022/23,DEF,29,England,12,5,571,0,1,3,1,0.2,1.36,285,342,2,33,25,32,7,6,6,11,33,4,19,22,16,0,0,1,0,3,1,6.4
+279,Ivan Fischer,T16,Bayside United,Continental Division,2022/23,MID,19,Morocco,13,13,1127,3,1,19,8,2.23,1.63,743,827,25,102,78,49,24,24,16,15,72,8,6,25,14,0,0,0,0,2,0,6.8
+280,Rohan Fischer,T16,Bayside United,Continental Division,2022/23,MID,28,France,13,13,1035,3,4,24,9,1.88,4.68,632,723,25,105,77,49,21,22,15,19,75,7,14,24,10,0,0,0,0,2,0,7.3
+281,Hugo Diallo,T16,Bayside United,Continental Division,2022/23,MID,20,Germany,12,12,1023,1,1,19,9,2.03,1.41,736,809,33,83,55,37,26,19,10,18,81,7,13,19,8,0,0,0,0,2,0,6.9
+282,Kieran Petrov,T16,Bayside United,Continental Division,2022/23,MID,31,Morocco,13,11,881,1,2,20,10,1.66,1.87,540,646,17,57,46,32,24,16,8,8,67,3,4,21,9,0,0,0,0,1,0,6.4
+283,Hugo Andersen,T16,Bayside United,Continental Division,2022/23,MID,29,Croatia,8,2,300,0,0,3,1,0.27,0.17,193,221,3,13,10,19,8,8,6,8,12,1,2,3,2,0,0,0,0,1,0,6.4
+284,Rohan Costa,T16,Bayside United,Continental Division,2022/23,MID,25,Portugal,10,6,624,1,2,16,11,1.41,1.76,413,450,6,40,29,22,10,18,14,12,45,4,8,23,11,0,0,0,0,0,0,7.1
+285,Rohan Vargas 2,T16,Bayside United,Continental Division,2022/23,FWD,29,Italy,14,13,1153,9,2,36,20,7.17,2.68,337,417,17,68,50,12,25,12,8,3,38,2,4,35,12,0,0,0,0,1,0,7.4
+286,Arjun Muller,T16,Bayside United,Continental Division,2022/23,FWD,31,India,11,10,869,2,1,39,21,7.1,1.57,236,295,15,44,28,18,17,7,4,3,33,3,2,26,9,0,0,0,0,2,0,6.6
+287,Nikhil Bianchi 2,T16,Bayside United,Continental Division,2022/23,FWD,19,Netherlands,7,4,359,1,2,10,4,1.28,2.78,87,105,3,13,8,5,2,3,2,3,11,2,2,7,4,0,0,0,0,0,0,6.7
+288,Ivan Vargas,T16,Bayside United,Continental Division,2022/23,FWD,18,Portugal,11,6,592,2,1,16,6,2.02,1.28,147,181,13,28,16,7,10,9,8,5,22,1,1,15,13,0,0,0,0,1,0,6.8
+289,Henrik Costa,T17,Cobalt Rovers,Continental Division,2022/23,GK,28,Belgium,14,14,1260,0,0,0,0,0.0,0.0,275,353,1,24,17,150,0,0,0,0,33,1,10,10,8,34,54,3,20,0,0,6.8
+290,Aarav Fischer,T17,Cobalt Rovers,Continental Division,2022/23,GK,22,Nigeria,6,6,540,0,1,0,0,0.0,1.02,144,177,1,12,7,63,1,1,1,2,9,3,5,3,1,18,23,0,5,0,0,7.3
+291,Diego Ferrari 2,T17,Cobalt Rovers,Continental Division,2022/23,DEF,24,Argentina,13,13,1147,0,0,11,4,1.06,0.71,682,798,11,72,50,54,10,36,27,17,58,11,45,42,22,0,0,3,0,4,0,7.1
+292,Diego Diallo,T17,Cobalt Rovers,Continental Division,2022/23,DEF,25,Netherlands,13,12,1054,0,1,8,0,0.79,1.49,581,672,4,55,33,66,19,32,19,20,70,8,43,39,23,0,0,3,0,4,0,7.2
+293,Hugo Costa 2,T17,Cobalt Rovers,Continental Division,2022/23,DEF,23,Argentina,14,14,1187,1,0,17,3,1.72,0.77,592,682,7,67,39,62,17,38,23,24,79,12,52,42,28,0,0,3,0,3,0,7.3
+294,Ethan Okafor 3,T17,Cobalt Rovers,Continental Division,2022/23,DEF,28,Brazil,13,13,1029,1,1,10,6,0.79,1.64,540,640,6,40,27,61,18,30,20,20,57,14,41,30,20,0,0,2,0,2,0,7.1
+295,Mateo Diallo,T17,Cobalt Rovers,Continental Division,2022/23,DEF,21,Japan,13,7,742,0,0,3,2,0.21,0.35,331,400,1,23,16,37,14,19,12,20,40,13,28,21,16,0,0,2,0,3,0,6.8
+296,Felix Lindqvist,T17,Cobalt Rovers,Continental Division,2022/23,DEF,31,Italy,9,4,464,0,0,3,0,0.22,0.15,228,275,4,14,9,30,8,12,9,6,22,5,17,10,6,0,0,1,0,0,0,6.3
+297,Felix Tanaka,T17,Cobalt Rovers,Continental Division,2022/23,MID,20,Morocco,14,14,1161,3,2,27,11,3.21,2.23,674,779,30,71,43,46,36,25,18,18,85,2,15,32,14,0,0,0,0,2,0,7.0
+298,Lucas Andersen,T17,Cobalt Rovers,Continental Division,2022/23,MID,21,Portugal,12,10,878,5,2,15,6,1.66,2.54,569,653,12,80,57,31,18,17,11,13,55,4,12,13,7,0,0,0,0,1,0,7.2
+299,Mateo Andersen,T17,Cobalt Rovers,Continental Division,2022/23,MID,32,Spain,13,12,1021,0,2,22,10,2.06,2.88,603,714,21,91,62,41,25,37,21,11,68,3,12,17,10,0,0,0,0,0,0,6.5
+300,Marco Andersen,T17,Cobalt Rovers,Continental Division,2022/23,MID,19,Croatia,14,14,1125,1,3,25,12,2.31,4.23,724,845,29,87,59,51,28,26,16,21,71,10,16,28,13,0,0,0,0,3,0,6.9
+301,Elias Novak,T17,Cobalt Rovers,Continental Division,2022/23,MID,29,Brazil,9,4,486,0,0,3,2,0.32,0.12,250,301,11,20,14,22,9,10,5,7,26,2,4,17,10,0,0,0,0,0,0,6.2
+302,Victor Nakamura,T17,Cobalt Rovers,Continental Division,2022/23,MID,32,Spain,7,3,367,0,0,3,2,0.33,0.12,183,229,3,16,11,10,11,9,6,6,27,1,6,9,4,0,0,0,0,2,0,6.0
+303,Hugo Diallo 2,T17,Cobalt Rovers,Continental Division,2022/23,FWD,19,Italy,13,12,1007,2,3,38,20,7.19,4.29,270,351,18,43,28,12,24,8,7,2,18,0,4,19,9,0,0,0,0,0,0,6.8
+304,Yuki Novak,T17,Cobalt Rovers,Continental Division,2022/23,FWD,26,Germany,14,11,1048,4,0,27,12,4.57,0.39,231,321,12,29,19,16,25,9,5,4,27,4,7,26,9,0,0,0,0,1,0,6.5
+305,Dante Almeida 2,T17,Cobalt Rovers,Continental Division,2022/23,FWD,27,India,10,5,566,2,0,10,5,1.56,0.32,108,150,6,13,8,8,11,4,3,2,10,2,3,10,5,0,0,0,0,0,0,6.2
+306,Tariq Okafor,T17,Cobalt Rovers,Continental Division,2022/23,FWD,21,Spain,11,3,492,2,0,10,4,1.2,0.3,107,157,5,11,6,8,14,5,4,2,15,3,2,7,5,0,0,0,0,0,0,6.1
+307,Kai Almeida,T18,Millbrook Town,Continental Division,2022/23,GK,26,Argentina,14,14,1260,0,0,0,0,0.0,0.0,272,359,0,15,11,141,0,0,0,2,24,2,7,9,5,28,38,0,10,0,0,7.1
+308,Theo Novak,T18,Millbrook Town,Continental Division,2022/23,GK,23,Belgium,6,5,474,0,0,0,0,0.0,0.0,92,121,0,8,5,56,1,1,1,2,7,1,2,2,2,10,15,3,5,1,0,7.0
+309,Kai Lindqvist,T18,Millbrook Town,Continental Division,2022/23,DEF,29,England,13,11,973,1,0,9,3,0.84,0.45,550,621,3,60,41,50,14,23,12,16,57,12,45,47,37,0,0,2,0,2,0,7.0
+310,Aarav Diallo,T18,Millbrook Town,Continental Division,2022/23,DEF,19,Portugal,14,12,970,0,0,5,2,0.45,0.25,457,564,3,37,21,37,17,25,16,20,52,12,53,43,26,0,0,2,0,2,0,6.9
+311,Soren Muller,T18,Millbrook Town,Continental Division,2022/23,DEF,21,Argentina,13,10,892,0,0,4,0,0.38,0.45,423,482,8,45,28,45,11,32,21,16,65,8,43,37,24,0,0,2,0,1,0,7.2
+312,Aarav Tanaka,T18,Millbrook Town,Continental Division,2022/23,DEF,24,Nigeria,12,11,989,0,1,10,4,0.87,1.87,521,608,6,67,47,59,22,35,18,23,65,15,46,32,22,0,0,2,0,6,0,7.2
+313,Julian Dubois,T18,Millbrook Town,Continental Division,2022/23,DEF,28,Croatia,9,2,310,0,0,1,0,0.07,0.18,167,198,0,9,5,11,6,9,9,5,21,8,3,14,10,0,0,1,0,2,0,6.3
+314,Diego Petrov,T18,Millbrook Town,Continental Division,2022/23,DEF,23,India,12,4,589,0,0,2,0,0.15,0.3,287,338,1,29,20,25,8,21,12,16,29,3,21,16,13,0,0,1,0,4,0,6.8
+315,Soren Dubois,T18,Millbrook Town,Continental Division,2022/23,MID,21,Brazil,13,13,1024,0,1,18,4,1.86,1.16,590,692,26,59,36,45,30,31,17,18,46,10,8,15,10,0,0,0,0,2,1,6.5
+316,Lucas Diallo,T18,Millbrook Town,Continental Division,2022/23,MID,31,Spain,14,14,1064,2,1,21,8,2.06,1.4,558,665,19,71,51,37,30,19,10,15,73,10,15,24,13,0,0,0,0,3,0,6.5
+317,Ethan Moreau,T18,Millbrook Town,Continental Division,2022/23,MID,25,Brazil,12,11,933,0,1,17,5,1.69,1.31,514,579,25,57,39,34,19,25,13,12,66,4,6,16,9,0,0,0,0,3,0,6.6
+318,Samuel Khan,T18,Millbrook Town,Continental Division,2022/23,MID,24,Belgium,13,12,1067,4,2,19,11,2.41,1.84,664,732,20,81,52,35,30,23,15,20,67,10,8,14,7,0,0,0,0,2,0,7.1
+319,Hugo Rossi 3,T18,Millbrook Town,Continental Division,2022/23,MID,32,France,8,3,415,0,0,11,2,1.06,0.25,238,279,6,20,15,13,10,5,3,9,33,1,4,10,6,0,0,0,0,0,0,6.2
+320,Nikhil Diallo,T18,Millbrook Town,Continental Division,2022/23,MID,20,France,9,5,557,0,2,13,3,1.6,2.3,345,373,6,37,26,19,16,11,6,8,33,6,5,11,3,0,0,0,0,1,0,6.7
+321,Yuki Tanaka,T18,Millbrook Town,Continental Division,2022/23,FWD,21,France,12,12,1042,1,0,45,12,8.48,0.63,264,347,18,40,26,11,22,11,7,5,29,0,1,23,10,0,0,0,0,1,0,6.4
+322,Samuel Rossi,T18,Millbrook Town,Continental Division,2022/23,FWD,31,France,13,13,1081,2,0,48,20,7.04,0.35,265,330,18,57,32,16,18,13,11,7,33,2,5,28,13,0,0,0,0,1,0,6.6
+323,Kieran Mendes,T18,Millbrook Town,Continental Division,2022/23,FWD,24,Spain,8,6,528,1,0,17,9,1.93,0.23,122,152,8,6,5,7,10,5,1,2,19,2,1,14,9,0,0,0,0,2,0,6.3
+324,Tariq Moreau,T18,Millbrook Town,Continental Division,2022/23,FWD,20,Nigeria,8,3,353,0,0,7,3,0.92,0.16,70,93,6,4,3,5,2,3,1,3,7,1,1,15,7,0,0,0,0,0,0,5.9
+1,Noah Lindqvist,T01,Northbridge FC,Apex Premier League,2023/24,GK,25,Nigeria,15,15,1350,0,0,0,0,0.0,0.0,340,468,1,32,20,142,0,1,1,1,32,2,7,6,6,31,46,2,15,1,0,6.8
+2,Noah Sharma,T01,Northbridge FC,Apex Premier League,2023/24,GK,20,Germany,6,5,480,0,0,0,0,0.0,0.0,119,155,0,2,2,49,0,0,0,0,11,1,4,1,1,16,22,0,6,2,0,6.8
+3,Theo Lindqvist,T01,Northbridge FC,Apex Premier League,2023/24,DEF,30,Japan,18,17,1515,0,0,10,2,0.84,0.46,898,1064,7,79,50,89,25,48,34,25,92,22,61,51,25,0,0,2,0,5,0,7.1
+5,Victor Kovac,T01,Northbridge FC,Apex Premier League,2023/24,DEF,31,Portugal,16,16,1415,1,0,13,5,0.94,0.39,870,1024,17,103,72,82,35,40,23,20,69,10,52,57,39,0,0,2,0,4,0,6.9
+6,Arjun Dubois,T01,Northbridge FC,Apex Premier League,2023/24,DEF,27,Spain,16,16,1327,0,0,10,4,0.67,0.62,751,898,10,55,36,64,25,37,15,24,81,12,46,39,24,0,0,2,0,7,0,6.7
+7,Nikhil Almeida,T01,Northbridge FC,Apex Premier League,2023/24,DEF,28,Brazil,14,6,747,0,0,2,0,0.13,0.27,441,516,2,35,25,38,3,19,11,14,41,3,25,31,21,0,0,1,0,2,0,6.5
+9,Marco Lindqvist,T01,Northbridge FC,Apex Premier League,2023/24,MID,21,India,16,13,1181,1,2,18,7,1.5,2.55,896,971,33,125,93,47,28,33,20,16,69,2,15,22,12,0,0,0,0,4,0,7.0
+10,Felix Garcia,T01,Northbridge FC,Apex Premier League,2023/24,MID,21,Italy,16,15,1344,0,5,31,11,3.24,3.73,944,1107,46,121,88,54,29,30,18,30,89,14,10,25,13,0,0,0,0,2,0,7.0
+12,Kieran Costa,T01,Northbridge FC,Apex Premier League,2023/24,MID,26,Spain,15,13,1101,2,1,38,13,4.02,1.58,785,911,35,112,87,41,27,13,8,19,69,7,9,27,15,0,0,0,0,3,1,6.8
+13,Arjun Rossi,T01,Northbridge FC,Apex Premier League,2023/24,MID,26,Japan,12,7,731,0,0,6,4,0.5,0.34,462,535,10,44,24,32,12,15,7,12,55,1,11,19,13,0,0,0,0,3,0,6.2
+14,Jonas Kovac,T01,Northbridge FC,Apex Premier League,2023/24,MID,25,Morocco,10,2,339,0,1,2,1,0.22,1.04,215,251,5,23,17,13,14,6,5,2,19,3,3,4,1,0,0,0,0,1,0,6.3
+15,Victor Almeida,T01,Northbridge FC,Apex Premier League,2023/24,FWD,31,Portugal,17,17,1509,5,3,71,34,11.03,3.82,435,563,34,66,47,15,24,10,6,9,35,2,10,37,18,0,0,0,0,1,0,7.2
+16,Bastian Novak,T01,Northbridge FC,Apex Premier League,2023/24,FWD,29,Germany,16,14,1161,9,1,42,22,8.31,1.46,361,429,21,45,26,13,27,10,4,5,34,3,4,19,10,0,0,0,0,3,0,7.5
+17,Dante Tanaka,T01,Northbridge FC,Apex Premier League,2023/24,FWD,19,Belgium,10,4,513,1,0,11,5,1.88,0.17,149,190,5,13,9,11,10,0,0,2,12,0,0,14,4,0,0,0,0,1,0,6.1
+18,Victor Kovac 2,T01,Northbridge FC,Apex Premier League,2023/24,FWD,29,Netherlands,13,5,627,0,0,19,9,3.37,0.31,155,195,8,16,11,7,12,7,6,3,14,1,3,22,9,0,0,0,0,0,0,6.0
+97,Ivan Nakamura,T01,Northbridge FC,Apex Premier League,2023/24,DEF,20,Japan,11,7,656,0,0,6,3,0.57,0.34,378,453,1,22,18,32,8,15,11,10,27,4,25,23,12,0,0,1,0,2,0,6.4
+19,Jonas Reyes,T02,Riverside United,Apex Premier League,2023/24,GK,27,Netherlands,15,15,1350,0,0,0,0,0.0,0.0,356,462,2,29,19,129,0,0,0,0,27,0,11,3,2,83,107,10,24,1,0,8.2
+21,Nikhil Khan,T02,Riverside United,Apex Premier League,2023/24,DEF,30,Spain,17,15,1329,1,0,13,4,1.29,0.8,834,952,13,80,55,71,15,30,18,35,73,15,45,49,33,0,0,8,0,2,0,7.7
+22,Jonas Khan,T02,Riverside United,Apex Premier League,2023/24,DEF,27,Spain,16,16,1240,1,1,13,6,1.02,2.02,725,879,10,87,62,66,17,28,22,19,85,14,43,46,24,0,0,8,0,2,0,7.3
+23,Aarav Silva,T02,Riverside United,Apex Premier League,2023/24,DEF,25,Argentina,17,14,1198,1,2,15,5,1.31,2.2,737,857,8,85,56,72,22,33,23,18,75,16,49,47,28,0,0,7,0,1,0,7.6
+24,Leon Fischer,T02,Riverside United,Apex Premier League,2023/24,DEF,31,Morocco,18,16,1367,0,1,11,3,1.0,1.46,725,920,5,70,52,69,23,37,19,19,75,9,46,52,26,0,0,8,0,4,0,6.9
+25,Dante Garcia,T02,Riverside United,Apex Premier League,2023/24,DEF,23,Belgium,8,5,477,0,1,3,0,0.28,1.18,302,358,2,26,18,24,11,13,7,5,18,5,17,18,11,0,0,3,0,0,0,6.8
+26,Arjun Kovac,T02,Riverside United,Apex Premier League,2023/24,DEF,27,Spain,14,9,850,0,1,3,1,0.24,1.57,484,576,7,30,21,34,9,16,11,11,45,8,17,29,17,0,0,5,0,3,0,6.6
+27,Henrik Kovac,T02,Riverside United,Apex Premier League,2023/24,MID,25,Portugal,17,14,1209,3,4,32,15,3.5,4.12,878,1000,28,117,79,42,36,22,14,12,83,9,13,24,7,0,0,0,0,6,0,7.0
+28,Ethan Okafor,T02,Riverside United,Apex Premier League,2023/24,MID,19,Argentina,18,18,1409,4,2,27,12,3.17,2.74,912,1077,33,119,88,45,34,33,18,24,117,6,12,18,10,0,0,0,0,2,0,6.8
+29,Victor Vargas,T02,Riverside United,Apex Premier League,2023/24,MID,25,Japan,17,14,1176,4,2,20,9,1.75,2.98,832,994,26,86,54,44,24,18,10,19,79,6,12,16,8,0,0,0,0,1,0,6.8
+30,Kieran Moreau,T02,Riverside United,Apex Premier League,2023/24,MID,21,Morocco,16,14,1302,2,4,34,13,2.98,5.45,937,1054,36,107,60,37,30,21,12,13,92,5,7,28,10,0,0,0,0,3,0,6.9
+31,Felix Reyes,T02,Riverside United,Apex Premier League,2023/24,MID,24,France,14,5,567,1,1,6,3,0.66,1.39,366,432,13,35,29,26,16,13,9,7,31,1,5,9,4,0,0,0,0,0,0,6.7
+32,Marco Mendes,T02,Riverside United,Apex Premier League,2023/24,MID,24,Nigeria,11,4,513,0,0,5,1,0.41,0.18,300,357,8,16,12,16,14,8,3,7,29,1,3,14,7,0,0,0,0,0,0,6.0
+33,Hugo Rossi,T02,Riverside United,Apex Premier League,2023/24,FWD,33,Argentina,16,15,1322,7,3,53,28,9.31,2.96,419,510,27,52,38,24,19,18,9,10,33,2,5,26,12,0,0,0,0,3,0,7.4
+34,Felix Sharma,T02,Riverside United,Apex Premier League,2023/24,FWD,22,Portugal,17,15,1202,5,4,55,32,7.44,5.78,398,491,34,61,42,15,24,13,11,5,30,6,4,27,10,0,0,0,0,3,0,7.4
+35,Omar Lindqvist,T02,Riverside United,Apex Premier League,2023/24,FWD,29,Germany,13,10,943,5,1,22,12,3.88,1.58,217,282,8,16,9,8,24,6,4,4,21,1,4,24,10,0,0,0,0,2,0,6.8
+36,Theo Santos,T02,Riverside United,Apex Premier League,2023/24,FWD,20,Spain,8,4,438,1,0,12,6,1.73,0.11,113,147,7,9,5,9,15,2,2,1,13,0,1,10,5,0,0,0,0,0,0,6.2
+37,Kai Reyes,T03,Redmont FC,Apex Premier League,2023/24,GK,22,Japan,16,16,1440,0,0,0,0,0.0,0.0,392,507,2,32,20,151,0,3,1,0,39,1,13,7,5,45,65,6,20,1,0,7.4
+39,Mateo Lindqvist,T03,Redmont FC,Apex Premier League,2023/24,DEF,29,Netherlands,15,13,1107,0,0,10,2,0.85,0.69,666,806,9,55,38,48,18,20,12,10,60,10,39,42,23,0,0,4,0,4,0,6.5
+40,Ethan Mendes,T03,Redmont FC,Apex Premier League,2023/24,DEF,27,France,16,16,1248,0,0,12,5,1.18,0.67,789,930,7,71,54,51,16,36,26,24,81,11,47,36,23,0,0,5,0,4,0,7.3
+41,Aarav Muller,T03,Redmont FC,Apex Premier League,2023/24,DEF,25,India,16,15,1174,0,0,6,2,0.38,0.66,788,837,10,58,35,78,12,27,21,19,73,13,44,40,24,0,0,4,0,5,0,7.4
+42,Julian Andersen,T03,Redmont FC,Apex Premier League,2023/24,DEF,23,France,17,16,1318,0,1,16,4,1.64,1.86,799,942,10,90,63,68,23,40,27,27,69,13,45,40,27,0,0,5,0,5,0,7.3
+43,Marco Muller,T03,Redmont FC,Apex Premier League,2023/24,DEF,27,France,13,7,735,0,0,4,1,0.32,0.39,408,492,1,30,18,46,9,13,10,14,29,12,21,23,12,0,0,3,0,3,0,6.5
+44,Leon Nakamura,T03,Redmont FC,Apex Premier League,2023/24,DEF,27,Morocco,11,4,502,0,0,4,1,0.36,0.24,239,282,4,18,11,23,8,15,10,12,29,4,12,16,9,0,0,2,0,1,0,6.7
+45,Aarav Ferrari,T03,Redmont FC,Apex Premier League,2023/24,MID,19,Brazil,17,16,1417,1,0,17,1,1.28,0.87,954,1074,29,111,83,62,32,29,17,16,90,8,19,31,17,0,0,0,0,4,0,6.4
+46,Ivan Andersen,T03,Redmont FC,Apex Premier League,2023/24,MID,30,Netherlands,18,17,1395,2,0,29,11,3.54,0.8,1040,1192,31,143,91,47,32,24,15,19,95,6,12,27,10,0,0,0,0,2,0,6.5
+47,Leon Andersen,T03,Redmont FC,Apex Premier League,2023/24,MID,26,Japan,17,16,1354,1,1,31,11,2.87,1.21,888,1070,33,120,90,51,30,27,19,13,88,6,10,24,11,0,0,0,0,3,0,6.3
+48,Elias Ferrari,T03,Redmont FC,Apex Premier League,2023/24,MID,26,Italy,16,15,1318,1,1,19,9,2.24,1.34,873,1037,36,105,78,53,30,40,18,15,85,4,17,24,10,0,0,0,0,3,0,6.5
+49,Yuki Patel,T03,Redmont FC,Apex Premier League,2023/24,MID,26,Italy,10,3,371,0,0,4,2,0.44,0.19,274,322,8,21,14,14,6,11,7,8,26,2,0,9,5,0,0,0,0,0,0,6.4
+50,Leon Silva,T03,Redmont FC,Apex Premier League,2023/24,MID,31,Argentina,14,8,841,1,0,9,5,0.73,0.29,533,632,11,65,47,28,17,25,18,8,76,4,3,20,12,0,0,0,0,5,0,6.2
+51,Jonas Rossi,T03,Redmont FC,Apex Premier League,2023/24,FWD,27,Brazil,17,17,1346,3,0,43,20,6.63,0.54,324,437,24,26,15,21,18,8,7,5,30,2,6,36,18,0,0,0,0,1,0,6.6
+52,Rohan Kovac,T03,Redmont FC,Apex Premier League,2023/24,FWD,23,Spain,17,15,1208,4,3,53,25,6.84,3.65,333,417,21,52,29,8,28,6,5,5,29,3,5,26,8,0,0,0,0,0,0,7.1
+54,Aarav Nakamura,T03,Redmont FC,Apex Premier League,2023/24,FWD,22,Morocco,12,4,462,0,1,9,5,1.25,1.03,108,150,3,12,8,2,5,3,1,3,19,2,2,5,3,0,0,0,0,0,0,5.9
+118,Soren Lindqvist,T03,Redmont FC,Apex Premier League,2023/24,MID,30,Croatia,16,16,1293,1,3,26,12,3.49,3.24,974,1078,40,159,117,75,37,24,17,20,78,7,16,32,23,0,0,0,0,5,0,7.0
+55,Elias Khan,T04,Lakeshore Wanderers,Apex Premier League,2023/24,GK,24,Italy,16,16,1440,0,0,0,0,0.0,0.0,336,457,1,28,17,134,0,1,1,1,29,2,16,8,5,24,39,2,15,0,0,6.5
+56,Arjun Bianchi,T04,Lakeshore Wanderers,Apex Premier League,2023/24,GK,23,Morocco,7,7,630,0,0,0,0,0.0,0.0,175,218,0,15,9,64,0,1,1,1,14,0,3,2,2,20,28,3,8,0,0,7.4
+57,Rohan Novak,T04,Lakeshore Wanderers,Apex Premier League,2023/24,DEF,26,Nigeria,16,15,1288,0,1,7,2,0.49,2.01,732,888,9,64,49,53,14,24,18,14,99,15,47,56,38,0,0,4,0,1,0,6.8
+58,Henrik Diallo,T04,Lakeshore Wanderers,Apex Premier League,2023/24,DEF,21,France,18,18,1416,0,1,15,7,1.44,1.46,869,1025,7,72,46,87,23,33,20,22,95,18,45,53,38,0,0,4,0,4,0,6.9
+59,Leon Reyes,T04,Lakeshore Wanderers,Apex Premier League,2023/24,DEF,33,Morocco,17,16,1237,1,1,11,1,1.1,2.02,700,871,8,74,48,60,19,30,17,24,70,10,39,47,25,0,0,4,0,5,1,6.8
+60,Noah Vargas,T04,Lakeshore Wanderers,Apex Premier League,2023/24,DEF,32,Belgium,17,15,1300,1,2,12,6,0.8,3.0,827,929,9,84,57,65,25,33,20,12,66,17,45,55,39,0,0,4,0,3,0,7.1
+61,Kai Moreau,T04,Lakeshore Wanderers,Apex Premier League,2023/24,DEF,23,Netherlands,12,6,631,0,0,1,0,0.08,0.21,368,427,2,28,18,29,11,12,7,9,43,2,24,22,11,0,0,2,0,0,0,6.5
+63,Theo Vargas,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,22,Argentina,16,15,1162,1,2,12,5,1.38,2.28,800,970,37,78,62,48,31,29,18,14,73,5,9,25,10,0,0,0,0,5,0,6.6
+64,Yuki Dubois,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,20,England,18,18,1434,4,6,36,17,3.07,6.6,1096,1230,46,168,124,57,44,31,19,17,107,12,9,35,19,0,0,0,0,1,0,7.3
+65,Bastian Okafor,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,21,India,17,17,1300,3,2,36,16,4.07,3.1,921,1079,39,134,88,51,26,29,22,15,96,5,9,37,22,0,0,0,0,4,0,6.9
+66,Soren Petrov,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,21,England,16,14,1119,1,2,22,11,1.92,2.91,772,839,25,64,47,54,26,22,13,12,70,7,8,21,10,0,0,0,0,2,0,6.7
+67,Henrik Lindqvist,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,33,Brazil,10,6,568,0,1,7,3,0.73,1.43,425,476,7,31,22,25,8,16,12,11,52,5,6,8,6,0,0,0,0,2,0,6.6
+68,Arjun Okafor,T04,Lakeshore Wanderers,Apex Premier League,2023/24,MID,19,Morocco,12,6,591,3,1,9,5,1.05,1.27,461,496,9,46,32,25,16,8,6,8,43,0,5,13,6,0,0,0,0,1,0,7.2
+69,Leon Rossi,T04,Lakeshore Wanderers,Apex Premier League,2023/24,FWD,29,England,18,17,1472,5,0,36,17,5.27,0.71,419,509,22,44,26,16,20,13,6,13,34,2,4,33,7,0,0,0,0,0,0,7.0
+70,Leon Moreau,T04,Lakeshore Wanderers,Apex Premier League,2023/24,FWD,29,Croatia,15,13,1055,8,1,24,15,3.18,1.67,275,362,14,42,29,16,23,7,5,4,30,2,3,26,12,0,0,0,0,2,0,7.2
+71,Ivan Tanaka,T04,Lakeshore Wanderers,Apex Premier League,2023/24,FWD,31,Belgium,11,4,433,0,0,24,15,4.47,0.11,125,155,5,9,5,5,8,0,0,3,9,0,1,13,9,0,0,0,0,1,0,5.9
+72,Noah Vargas 2,T04,Lakeshore Wanderers,Apex Premier League,2023/24,FWD,20,Belgium,9,3,359,0,0,8,3,1.32,0.13,82,107,3,9,6,5,8,1,1,0,9,1,3,12,6,0,0,0,0,0,0,5.8
+73,Henrik Novak,T05,Sunhill Athletic,Apex Premier League,2023/24,GK,26,Spain,17,17,1530,0,0,0,0,0.0,0.0,342,478,0,28,17,140,0,0,0,4,37,1,8,9,8,25,42,4,17,3,0,6.5
+74,Ethan Diallo,T05,Sunhill Athletic,Apex Premier League,2023/24,GK,23,Netherlands,3,3,270,0,0,0,0,0.0,0.0,56,75,0,1,1,21,0,1,0,1,7,0,0,2,2,6,9,0,3,0,0,6.3
+75,Felix Silva,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,27,Italy,16,14,1293,1,0,6,4,0.39,0.67,700,793,6,71,50,58,20,34,25,29,80,12,63,64,38,0,0,3,0,1,0,7.5
+76,Nikhil Muller,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,21,Japan,16,14,1165,0,1,6,4,0.61,2.0,645,718,11,62,37,74,19,32,23,17,57,13,42,33,26,0,0,3,0,0,0,7.2
+77,Mateo Weber,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,27,France,16,14,1256,2,0,10,4,0.76,0.82,631,753,12,64,36,57,23,32,18,26,75,17,48,37,21,0,0,3,0,7,0,7.1
+78,Theo Bianchi,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,26,Portugal,15,14,1147,0,0,10,0,0.76,0.74,581,682,6,43,29,60,30,31,21,24,76,13,45,38,24,0,0,3,0,3,0,7.1
+79,Nikhil Silva,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,20,Nigeria,12,2,323,0,0,0,0,0.0,0.1,151,186,1,9,6,21,5,8,6,6,17,8,9,10,2,0,0,1,0,0,0,6.2
+80,Omar Bianchi,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,22,Portugal,11,7,660,0,0,3,1,0.23,0.15,317,370,0,21,14,34,12,11,5,9,41,11,21,19,13,0,0,2,0,0,0,6.3
+82,Leon Fischer 2,T05,Sunhill Athletic,Apex Premier League,2023/24,MID,24,Spain,18,17,1403,1,3,36,16,3.66,4.1,940,1018,42,138,90,50,31,25,18,21,100,7,16,24,8,0,0,0,0,5,0,7.0
+83,Kai Kovac,T05,Sunhill Athletic,Apex Premier League,2023/24,MID,32,Morocco,18,17,1401,1,3,21,7,1.81,3.77,915,1057,24,79,61,37,33,35,23,15,111,4,11,24,10,0,0,0,0,4,0,6.5
+84,Tariq Dubois,T05,Sunhill Athletic,Apex Premier League,2023/24,MID,22,Brazil,16,14,1290,3,3,22,12,2.37,3.24,761,876,22,77,52,56,28,38,22,24,77,9,17,22,11,0,0,0,0,6,0,6.9
+85,Nikhil Bianchi,T05,Sunhill Athletic,Apex Premier League,2023/24,MID,20,Morocco,9,6,588,0,0,9,3,0.72,0.19,341,394,9,21,15,20,13,14,8,9,41,3,7,9,4,0,0,0,0,3,0,6.2
+87,Ethan Novak,T05,Sunhill Athletic,Apex Premier League,2023/24,FWD,21,Croatia,16,14,1122,7,2,63,37,8.55,1.68,304,378,22,48,34,15,21,8,3,8,23,0,6,20,10,0,0,0,0,1,0,7.3
+88,Diego Okafor,T05,Sunhill Athletic,Apex Premier League,2023/24,FWD,23,France,15,14,1212,4,2,49,29,8.2,2.2,312,383,18,34,21,22,29,9,6,6,29,1,3,36,12,0,0,0,0,2,0,7.0
+89,Arjun Rossi 2,T05,Sunhill Athletic,Apex Premier League,2023/24,FWD,19,Italy,14,7,661,2,4,14,7,1.94,4.15,138,179,6,19,14,9,8,6,3,3,13,1,3,21,4,0,0,0,0,0,0,6.8
+90,Julian Okafor,T05,Sunhill Athletic,Apex Premier League,2023/24,FWD,19,Belgium,13,4,553,2,1,17,8,3.1,1.11,159,193,3,16,11,13,12,10,5,2,22,0,5,17,9,0,0,0,0,0,0,6.5
+111,Yuki Mendes,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,20,Nigeria,17,14,1111,1,0,5,1,0.48,0.61,624,735,9,69,40,59,20,28,20,25,71,11,42,31,19,0,0,3,0,2,0,7.1
+132,Henrik Reyes,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,25,Brazil,14,11,891,0,1,6,1,0.44,1.53,483,568,2,42,26,45,13,29,19,16,56,13,36,29,18,0,0,2,0,0,0,7.0
+166,Kai Nakamura,T05,Sunhill Athletic,Apex Premier League,2023/24,DEF,26,Belgium,17,14,1223,2,0,14,6,1.21,0.65,635,745,8,62,40,71,11,23,14,24,68,13,39,37,22,0,0,3,0,10,0,6.9
+86,Felix Ferrari,T06,Crestwood Town,Apex Premier League,2023/24,MID,21,Argentina,9,6,544,1,1,12,8,0.92,1.09,357,390,8,32,24,26,10,20,12,3,36,2,3,4,2,0,0,0,0,1,0,6.8
+91,Tariq Sharma,T06,Crestwood Town,Apex Premier League,2023/24,GK,24,Belgium,18,18,1620,0,1,0,0,0.0,0.91,313,445,1,26,16,175,0,1,1,3,33,3,5,13,8,60,82,3,22,1,0,7.3
+92,Henrik Moreau,T06,Crestwood Town,Apex Premier League,2023/24,GK,32,India,6,5,468,0,0,0,0,0.0,0.0,94,134,0,8,5,48,0,0,0,3,10,0,5,2,1,13,19,1,6,0,0,6.5
+93,Jonas Garcia,T06,Crestwood Town,Apex Premier League,2023/24,DEF,21,Netherlands,17,15,1341,0,0,13,3,1.06,0.47,788,908,20,93,65,90,19,38,23,30,73,17,48,59,34,0,0,3,0,3,0,7.2
+94,Rafael Dubois,T06,Crestwood Town,Apex Premier League,2023/24,DEF,27,Nigeria,18,16,1443,0,0,15,3,0.98,0.48,787,908,12,83,52,79,18,35,26,31,81,13,61,49,27,0,0,4,0,4,0,7.3
+95,Leon Garcia,T06,Crestwood Town,Apex Premier League,2023/24,DEF,24,England,18,18,1492,0,3,15,5,1.14,2.8,787,913,16,90,64,76,20,32,19,23,98,14,57,50,30,0,0,4,0,5,0,7.2
+96,Bastian Muller,T06,Crestwood Town,Apex Premier League,2023/24,DEF,31,Spain,17,14,1322,0,0,8,1,0.72,0.73,690,836,10,71,34,59,14,31,22,24,78,16,46,52,30,0,0,3,0,5,0,6.8
+98,Dante Nakamura,T06,Crestwood Town,Apex Premier League,2023/24,DEF,33,Germany,7,4,367,0,0,1,0,0.08,0.13,172,214,1,11,9,19,10,11,5,6,20,8,15,10,7,0,0,1,0,1,0,6.2
+99,Diego Lindqvist,T06,Crestwood Town,Apex Premier League,2023/24,MID,28,Nigeria,17,17,1465,2,0,30,10,3.54,0.7,942,1089,28,105,86,57,35,36,19,23,98,7,13,21,11,0,0,0,0,2,0,6.4
+100,Theo Rossi,T06,Crestwood Town,Apex Premier League,2023/24,MID,27,Belgium,17,14,1138,1,1,20,6,1.98,1.52,766,877,33,89,54,45,28,17,13,28,63,4,20,17,10,0,0,0,0,2,0,6.9
+101,Henrik Petrov,T06,Crestwood Town,Apex Premier League,2023/24,MID,25,Belgium,18,16,1400,2,0,25,9,2.09,0.43,861,1045,28,116,92,58,27,31,18,19,85,4,7,27,15,0,0,0,0,2,0,6.3
+102,Marco Mendes 2,T06,Crestwood Town,Apex Premier League,2023/24,MID,22,Germany,17,15,1245,2,4,28,8,2.83,4.09,780,892,29,86,68,54,24,31,17,10,92,1,18,23,10,0,0,0,0,5,0,6.9
+103,Arjun Andersen,T06,Crestwood Town,Apex Premier League,2023/24,MID,25,France,10,6,601,1,0,12,6,0.94,0.21,356,428,8,42,32,30,17,21,15,9,37,2,5,10,6,0,0,0,0,0,0,6.4
+105,Arjun Costa,T06,Crestwood Town,Apex Premier League,2023/24,FWD,29,France,16,14,1158,5,4,62,30,9.86,3.94,302,380,20,42,26,11,22,13,9,7,31,4,7,31,15,0,0,0,0,1,0,7.2
+106,Victor Diallo,T06,Crestwood Town,Apex Premier League,2023/24,FWD,32,Japan,18,18,1423,5,3,76,37,14.91,3.08,374,514,25,72,52,13,23,11,10,5,52,5,5,39,17,0,0,0,0,1,0,7.0
+107,Victor Patel,T06,Crestwood Town,Apex Premier League,2023/24,FWD,27,Portugal,15,9,854,5,2,23,14,3.97,1.56,195,250,21,29,18,4,14,5,4,8,19,3,2,21,10,0,0,0,0,1,0,7.2
+108,Felix Kovac,T06,Crestwood Town,Apex Premier League,2023/24,FWD,31,Germany,14,10,856,2,0,21,8,2.32,0.29,192,251,13,20,13,10,19,8,5,5,21,2,2,25,12,0,0,0,0,1,0,6.4
+148,Tariq Garcia,T06,Crestwood Town,Apex Premier League,2023/24,DEF,28,Spain,17,16,1352,1,0,13,2,1.2,0.71,793,838,11,80,52,65,21,37,19,24,68,16,43,49,33,0,0,3,0,3,0,7.3
+284,Rohan Costa,T06,Crestwood Town,Apex Premier League,2023/24,MID,26,Portugal,11,7,695,0,0,20,7,1.57,0.29,397,474,14,43,30,27,18,21,16,5,44,3,4,15,8,0,0,0,0,1,0,6.2
+62,Hugo Kovac,T07,Stonegate City,Apex Premier League,2023/24,DEF,24,Portugal,13,8,756,0,0,6,1,0.42,0.42,399,465,5,27,17,47,15,20,13,14,53,5,34,18,11,0,0,3,0,3,0,6.9
+104,Hugo Costa,T07,Stonegate City,Apex Premier League,2023/24,MID,24,Netherlands,13,6,653,0,1,7,1,0.55,1.04,371,411,7,30,22,30,17,16,11,11,27,10,5,16,10,0,0,0,0,0,0,6.5
+109,Theo Mendes,T07,Stonegate City,Apex Premier League,2023/24,GK,23,Spain,15,15,1350,0,0,0,0,0.0,0.0,307,415,0,32,21,154,0,1,0,3,28,1,7,4,4,50,72,5,22,1,0,7.2
+110,Lucas Tanaka,T07,Stonegate City,Apex Premier League,2023/24,GK,29,Italy,4,3,300,0,0,0,0,0.0,0.0,67,91,0,3,2,25,0,0,0,1,6,0,5,1,0,10,15,1,5,0,0,6.5
+112,Diego Muller,T07,Stonegate City,Apex Premier League,2023/24,DEF,33,Netherlands,18,16,1308,0,1,9,1,0.55,1.71,704,835,8,68,41,66,21,28,18,37,84,12,64,52,25,0,0,5,0,5,0,7.5
+113,Yuki Diallo,T07,Stonegate City,Apex Premier League,2023/24,DEF,31,France,16,14,1135,1,1,14,2,0.98,1.05,646,807,9,90,65,73,12,15,13,12,51,14,44,41,24,0,0,4,0,5,0,6.6
+114,Arjun Lindqvist,T07,Stonegate City,Apex Premier League,2023/24,DEF,30,Morocco,15,15,1322,1,0,11,3,0.7,0.31,726,872,9,60,40,59,29,39,21,21,70,18,36,32,19,0,0,5,0,2,0,7.0
+115,Noah Santos,T07,Stonegate City,Apex Premier League,2023/24,DEF,27,Japan,13,10,874,0,0,6,1,0.48,0.52,438,529,2,24,16,39,15,25,14,15,43,8,27,28,21,0,0,3,0,3,1,6.6
+116,Tariq Mendes,T07,Stonegate City,Apex Premier League,2023/24,DEF,21,France,9,5,494,0,0,5,1,0.44,0.33,236,287,4,20,11,24,8,14,6,7,33,2,16,17,9,0,0,2,0,1,0,6.3
+119,Omar Ferrari,T07,Stonegate City,Apex Premier League,2023/24,MID,32,France,17,17,1410,3,2,33,15,3.67,2.48,931,1093,41,135,76,57,29,23,17,17,83,4,18,29,14,0,0,0,0,5,0,6.8
+120,Victor Rossi,T07,Stonegate City,Apex Premier League,2023/24,MID,20,Japan,16,14,1150,2,2,29,13,2.5,2.54,784,862,24,108,80,55,40,21,13,13,68,5,11,27,10,0,0,0,0,1,0,6.8
+121,Soren Fischer,T07,Stonegate City,Apex Premier League,2023/24,MID,30,Croatia,11,7,668,1,5,13,5,1.33,6.39,409,483,12,52,40,29,12,13,9,15,53,5,4,16,9,0,0,0,0,2,0,7.2
+122,Soren Patel 2,T07,Stonegate City,Apex Premier League,2023/24,MID,32,India,9,4,467,0,0,9,2,0.83,0.17,271,302,11,27,18,27,10,10,4,4,33,1,5,10,8,0,0,0,0,0,0,6.3
+123,Rohan Santos,T07,Stonegate City,Apex Premier League,2023/24,FWD,24,India,18,15,1385,8,6,47,27,8.38,7.91,360,463,24,49,31,24,34,7,5,6,38,4,13,31,14,0,0,0,0,2,0,7.5
+124,Ethan Okafor 2,T07,Stonegate City,Apex Premier League,2023/24,FWD,21,Morocco,17,17,1473,9,4,80,36,14.59,5.68,403,501,36,54,33,13,28,7,5,5,40,2,0,30,12,0,0,0,0,2,0,7.7
+125,Jonas Reyes 2,T07,Stonegate City,Apex Premier League,2023/24,FWD,24,India,15,8,837,6,2,40,24,6.15,1.68,253,296,13,26,18,24,22,6,3,5,21,3,2,20,11,0,0,0,0,0,0,7.4
+126,Julian Khan,T07,Stonegate City,Apex Premier League,2023/24,FWD,33,Morocco,11,6,569,1,0,22,9,3.1,0.27,116,157,5,16,10,4,18,4,2,2,15,1,2,19,12,0,0,0,0,2,0,6.0
+4,Nikhil Reyes,T08,Valley Albion,Apex Premier League,2023/24,DEF,24,Netherlands,18,16,1258,1,0,8,2,0.55,0.51,640,697,5,68,51,61,19,41,30,25,54,18,53,39,23,0,0,5,0,6,0,7.7
+128,Mateo Vargas,T08,Valley Albion,Apex Premier League,2023/24,GK,33,Belgium,6,5,477,0,0,0,0,0.0,0.0,73,103,1,6,4,46,0,1,0,0,9,0,3,1,1,55,76,6,21,2,0,7.8
+129,Leon Almeida,T08,Valley Albion,Apex Premier League,2023/24,DEF,28,Croatia,17,17,1474,0,0,8,1,0.72,0.46,663,823,6,43,19,102,21,33,13,29,97,16,48,52,35,0,0,5,0,7,0,6.8
+130,Felix Ferrari 2,T08,Valley Albion,Apex Premier League,2023/24,DEF,29,England,16,16,1373,1,1,17,10,1.66,1.01,661,817,6,70,43,74,18,24,16,28,96,14,56,54,33,0,0,5,0,2,0,7.1
+131,Noah Reyes,T08,Valley Albion,Apex Premier League,2023/24,DEF,31,Japan,17,16,1248,0,1,10,3,0.61,1.55,618,725,4,60,38,68,28,42,28,27,69,24,62,51,34,0,0,5,0,1,0,7.6
+133,Tariq Nakamura,T08,Valley Albion,Apex Premier League,2023/24,DEF,30,India,13,8,742,0,0,4,1,0.35,0.48,318,388,2,11,7,24,7,22,13,22,30,10,28,21,10,0,0,3,0,2,0,7.0
+135,Victor Almeida 2,T08,Valley Albion,Apex Premier League,2023/24,MID,20,England,16,15,1282,1,0,22,7,1.98,0.64,723,831,31,85,54,56,30,32,18,19,84,8,15,22,13,0,0,0,0,2,0,6.5
+137,Omar Dubois,T08,Valley Albion,Apex Premier League,2023/24,MID,21,Portugal,16,15,1256,2,2,34,14,2.71,2.82,751,817,38,117,83,55,37,32,16,23,91,7,16,19,11,0,0,0,0,7,0,7.1
+138,Dante Tanaka 2,T08,Valley Albion,Apex Premier League,2023/24,MID,32,England,17,16,1343,1,5,27,11,2.5,5.13,784,901,31,106,83,37,32,43,26,22,107,8,17,21,10,0,0,0,0,1,0,7.0
+139,Kieran Garcia,T08,Valley Albion,Apex Premier League,2023/24,MID,19,England,8,5,475,0,0,6,1,0.7,0.24,266,299,0,26,18,18,14,11,7,6,30,1,6,10,7,0,0,0,0,0,0,6.0
+140,Dante Ferrari 2,T08,Valley Albion,Apex Premier League,2023/24,MID,31,Morocco,11,8,776,0,0,5,2,0.52,0.42,383,480,10,34,24,29,12,18,10,11,48,2,12,14,4,0,0,0,0,2,0,5.9
+141,Leon Almeida 2,T08,Valley Albion,Apex Premier League,2023/24,FWD,19,Germany,17,17,1401,6,3,76,35,9.97,4.1,359,443,18,45,29,18,24,15,10,5,35,3,6,31,14,0,0,0,0,1,0,7.2
+142,Henrik Nakamura,T08,Valley Albion,Apex Premier League,2023/24,FWD,30,Spain,17,16,1389,7,3,64,27,9.54,4.24,351,445,25,55,35,17,27,14,12,4,36,1,5,36,18,0,0,0,0,0,0,7.3
+143,Dante Almeida,T08,Valley Albion,Apex Premier League,2023/24,FWD,19,Portugal,14,7,732,1,0,11,6,1.28,0.27,137,188,4,10,6,7,5,10,9,5,28,1,0,19,4,0,0,0,0,2,0,6.0
+144,Kai Rossi,T08,Valley Albion,Apex Premier League,2023/24,FWD,26,Japan,9,5,487,2,1,18,9,2.97,1.42,120,150,7,14,9,4,13,2,1,2,16,2,0,10,5,0,0,0,0,0,0,6.7
+53,Soren Vargas,T09,Harbor City,Apex Premier League,2023/24,FWD,30,Morocco,9,3,408,1,1,15,10,1.88,1.37,84,106,9,10,6,3,9,2,0,0,9,0,1,10,1,0,0,0,0,0,0,6.6
+145,Jonas Mendes,T09,Harbor City,Apex Premier League,2023/24,GK,31,Spain,15,15,1350,0,0,0,0,0.0,0.0,274,373,1,17,11,139,0,1,0,3,29,1,11,5,5,38,58,3,20,2,0,6.8
+146,Dante Vargas,T09,Harbor City,Apex Premier League,2023/24,GK,21,England,9,7,688,0,0,0,0,0.0,0.0,131,185,1,13,8,75,0,0,0,0,18,0,9,5,3,15,24,2,9,1,0,6.3
+147,Noah Sharma 2,T09,Harbor City,Apex Premier League,2023/24,DEF,33,Netherlands,17,15,1347,2,1,7,3,0.54,1.45,628,729,8,51,30,66,24,42,26,24,84,17,71,47,25,0,0,4,0,1,0,7.6
+149,Rafael Petrov,T09,Harbor City,Apex Premier League,2023/24,DEF,29,Portugal,18,18,1452,0,0,12,3,0.83,0.49,713,811,14,85,59,75,20,45,30,34,79,19,74,49,27,0,0,4,0,1,0,7.6
+150,Samuel Muller,T09,Harbor City,Apex Premier League,2023/24,DEF,21,India,16,14,1177,0,0,5,0,0.32,0.77,507,647,4,41,31,56,17,31,20,28,78,10,49,32,22,0,0,4,0,2,0,6.9
+151,Diego Reyes,T09,Harbor City,Apex Premier League,2023/24,DEF,30,Italy,9,5,514,0,0,1,0,0.09,0.19,248,285,3,13,9,33,11,16,12,8,38,4,25,19,9,0,0,2,0,4,0,7.0
+152,Bastian Ferrari,T09,Harbor City,Apex Premier League,2023/24,DEF,21,Portugal,11,5,534,0,0,2,0,0.19,0.29,286,315,2,27,20,33,7,17,10,14,35,6,19,27,15,0,0,2,0,3,0,7.1
+153,Jonas Novak,T09,Harbor City,Apex Premier League,2023/24,MID,27,Portugal,17,16,1439,1,0,31,12,2.49,0.42,890,946,28,127,89,68,29,37,31,18,84,10,16,26,14,0,0,0,0,4,0,6.7
+154,Omar Kovac,T09,Harbor City,Apex Premier League,2023/24,MID,33,Portugal,18,17,1488,3,6,21,10,2.68,4.94,892,1040,33,120,82,57,39,34,25,23,115,9,7,30,17,0,0,0,0,8,0,7.0
+157,Noah Novak,T09,Harbor City,Apex Premier League,2023/24,MID,25,Nigeria,12,7,670,3,1,10,7,0.74,1.29,394,438,3,33,21,27,16,15,10,12,55,4,9,8,3,0,0,0,0,1,0,6.9
+158,Ivan Mendes,T09,Harbor City,Apex Premier League,2023/24,MID,25,Morocco,10,5,492,0,0,3,0,0.23,0.22,258,308,4,20,16,19,11,15,10,7,32,1,8,9,6,0,0,0,0,1,0,6.1
+159,Nikhil Dubois,T09,Harbor City,Apex Premier League,2023/24,FWD,27,Morocco,17,16,1242,3,2,40,20,5.87,2.83,291,365,25,27,19,14,18,8,4,6,49,3,8,41,19,0,0,0,0,0,0,6.9
+161,Elias Dubois,T09,Harbor City,Apex Premier League,2023/24,FWD,27,Spain,14,4,567,1,0,18,8,3.16,0.22,110,150,9,19,14,10,17,2,1,2,15,1,5,17,3,0,0,0,0,4,0,6.1
+162,Diego Sharma,T09,Harbor City,Apex Premier League,2023/24,FWD,28,Italy,10,6,628,3,1,19,8,2.93,1.18,158,205,6,18,12,5,10,2,1,4,18,0,1,11,7,0,0,0,0,1,0,6.6
+227,Bastian Diallo,T09,Harbor City,Apex Premier League,2023/24,MID,30,Morocco,15,15,1190,2,1,24,12,2.73,1.77,670,741,20,68,53,35,27,22,17,16,88,8,12,27,14,0,0,0,0,3,0,6.7
+127,Aarav Andersen,T10,Ironvale Rovers,Apex Premier League,2023/24,GK,24,France,13,13,1170,0,0,0,0,0.0,0.0,244,326,0,28,16,148,0,0,0,0,20,1,14,7,6,28,38,2,10,0,0,7.3
+163,Aarav Novak,T10,Ironvale Rovers,Apex Premier League,2023/24,GK,30,Germany,15,15,1350,0,0,0,0,0.0,0.0,321,385,2,18,11,137,0,1,1,0,30,0,13,10,9,49,64,0,15,1,0,7.6
+164,Julian Reyes,T10,Ironvale Rovers,Apex Premier League,2023/24,GK,28,Netherlands,4,3,295,0,0,0,0,0.0,0.0,67,90,0,6,4,35,0,1,1,1,7,0,2,0,0,8,11,1,3,0,0,6.9
+165,Yuki Moreau,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,30,Belgium,17,16,1324,2,0,17,5,1.22,0.58,613,724,10,66,41,67,16,38,21,30,82,27,66,35,22,0,0,2,0,2,0,7.3
+167,Leon Bianchi,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,23,Germany,16,16,1295,1,1,9,2,0.87,1.47,676,768,6,54,36,75,24,30,23,32,81,16,51,57,39,0,0,2,0,0,0,7.4
+168,Samuel Andersen,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,20,England,16,14,1254,0,2,9,4,0.68,2.51,621,742,3,64,49,65,14,34,18,20,56,17,40,47,30,0,0,2,0,0,0,6.8
+169,Bastian Almeida,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,19,Belgium,9,4,429,0,0,2,1,0.17,0.21,192,233,2,14,8,20,6,9,5,13,28,5,16,11,7,0,0,1,0,1,0,6.5
+170,Jonas Patel,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,21,Netherlands,11,8,699,0,1,6,1,0.48,1.19,329,388,2,31,18,45,14,18,12,15,33,7,28,21,12,0,0,1,0,1,0,6.8
+171,Lucas Vargas,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,19,Croatia,17,16,1246,2,2,30,9,2.22,2.22,741,823,15,63,44,58,39,39,28,20,80,8,16,28,13,0,0,0,0,0,0,6.8
+172,Soren Almeida,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,24,Portugal,16,14,1181,2,2,33,13,2.78,2.91,730,792,30,100,67,52,34,33,19,18,72,6,15,19,11,0,0,0,0,0,0,7.1
+173,Omar Ferrari 2,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,20,Japan,18,17,1485,0,0,18,4,1.66,0.63,694,807,19,49,30,49,36,39,26,20,105,10,18,36,14,0,0,0,0,2,0,6.2
+174,Tariq Diallo,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,33,Spain,17,16,1395,1,2,28,8,3.46,3.12,844,933,31,119,95,59,34,36,24,24,88,12,12,31,12,0,0,0,0,5,0,6.8
+175,Ivan Novak,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,29,India,11,7,730,2,2,9,5,1.03,2.76,355,415,7,29,18,37,14,21,11,11,58,3,12,17,7,0,0,0,0,0,0,6.8
+176,Theo Costa,T10,Ironvale Rovers,Apex Premier League,2023/24,MID,28,Croatia,11,5,562,1,0,11,4,1.12,0.35,276,324,10,25,18,20,15,13,9,8,38,3,6,17,10,0,0,0,0,0,0,6.5
+177,Marco Tanaka,T10,Ironvale Rovers,Apex Premier League,2023/24,FWD,26,India,18,17,1483,3,1,60,21,8.5,1.22,324,418,22,36,25,25,28,11,6,4,44,5,8,48,22,0,0,0,0,3,0,6.8
+178,Soren Okafor,T10,Ironvale Rovers,Apex Premier League,2023/24,FWD,31,Portugal,16,14,1140,3,2,50,23,6.68,1.9,286,363,36,50,33,14,28,13,6,8,32,4,3,42,19,0,0,0,0,1,0,7.1
+179,Yuki Khan,T10,Ironvale Rovers,Apex Premier League,2023/24,FWD,31,Germany,12,7,721,2,0,30,14,5.05,0.3,159,212,15,30,22,7,21,7,3,4,17,2,3,20,4,0,0,0,0,2,0,6.5
+180,Rohan Rossi,T10,Ironvale Rovers,Apex Premier League,2023/24,FWD,25,Netherlands,9,4,430,0,0,7,6,1.1,0.24,71,100,6,13,6,3,5,3,3,4,17,3,0,14,7,0,0,0,0,1,0,5.8
+293,Hugo Costa 2,T10,Ironvale Rovers,Apex Premier League,2023/24,DEF,24,Argentina,17,17,1383,1,0,6,2,0.42,0.48,691,810,8,71,43,77,20,46,34,30,72,20,57,51,32,0,0,3,0,1,0,7.4
+38,Dante Ferrari,T11,Vanguard Sporting,Continental Division,2023/24,GK,21,Italy,3,3,270,0,0,0,0,0.0,0.0,54,76,0,4,3,27,0,0,0,1,6,0,4,2,1,2,3,1,1,0,0,6.5
+81,Theo Ferrari,T11,Vanguard Sporting,Continental Division,2023/24,MID,32,Croatia,12,12,929,3,4,28,13,2.86,3.99,721,787,32,113,68,36,28,16,9,13,61,3,9,14,5,0,0,0,0,1,0,7.5
+155,Arjun Moreau,T11,Vanguard Sporting,Continental Division,2023/24,MID,25,Japan,13,13,1150,1,5,17,7,2.24,4.03,923,1007,38,139,90,42,23,23,11,9,69,5,16,23,15,0,0,0,0,4,0,7.1
+181,Ethan Muller,T11,Vanguard Sporting,Continental Division,2023/24,GK,30,Belgium,11,11,990,0,0,0,0,0.0,0.0,259,337,1,30,18,101,0,1,1,2,26,0,7,5,3,66,89,4,23,1,0,7.5
+184,Julian Novak,T11,Vanguard Sporting,Continental Division,2023/24,DEF,26,France,14,14,1139,0,0,10,7,0.98,0.73,731,815,11,88,62,66,8,25,15,21,48,20,37,35,24,0,0,5,0,3,0,7.2
+185,Soren Andersen,T11,Vanguard Sporting,Continental Division,2023/24,DEF,20,England,12,10,852,2,0,8,5,0.73,0.38,480,546,2,33,22,49,12,26,18,20,51,9,29,33,20,0,0,3,0,1,0,7.4
+186,Nikhil Almeida 2,T11,Vanguard Sporting,Continental Division,2023/24,DEF,28,Belgium,13,12,1010,3,1,16,7,1.58,1.66,601,703,10,48,27,44,19,24,22,21,73,12,49,31,21,0,0,4,0,2,0,7.7
+187,Ivan Kovac,T11,Vanguard Sporting,Continental Division,2023/24,DEF,30,India,9,4,430,0,0,3,0,0.19,0.14,255,293,3,21,12,23,6,8,5,6,19,4,8,20,11,0,0,2,0,0,0,6.3
+188,Soren Costa,T11,Vanguard Sporting,Continental Division,2023/24,DEF,27,India,9,5,503,0,0,6,1,0.5,0.13,294,359,3,22,17,15,10,12,7,7,31,5,16,17,9,0,0,2,0,2,0,6.3
+189,Kieran Almeida,T11,Vanguard Sporting,Continental Division,2023/24,MID,26,Brazil,12,12,970,2,2,32,14,3.18,1.71,724,812,23,96,71,38,22,22,15,17,63,2,7,16,8,0,0,0,0,2,0,7.0
+190,Marco Almeida,T11,Vanguard Sporting,Continental Division,2023/24,MID,26,Argentina,13,12,994,1,2,25,7,3.14,2.4,669,785,15,71,53,39,19,23,13,15,44,7,11,17,9,0,0,0,0,3,0,6.5
+191,Ethan Ferrari,T11,Vanguard Sporting,Continental Division,2023/24,MID,31,Spain,13,13,1000,0,0,15,7,1.44,0.23,745,818,22,69,39,41,27,27,16,10,71,9,14,19,8,0,0,0,0,2,0,6.5
+192,Diego Andersen,T11,Vanguard Sporting,Continental Division,2023/24,MID,26,Belgium,13,12,971,5,1,15,9,1.56,1.66,619,751,28,67,56,29,19,16,9,14,57,2,7,20,10,0,0,0,0,2,0,7.0
+193,Mateo Fischer,T11,Vanguard Sporting,Continental Division,2023/24,MID,32,Morocco,9,5,507,0,1,6,2,0.61,1.03,298,379,8,22,15,17,9,12,7,12,25,4,3,11,5,0,0,0,0,1,0,6.2
+194,Samuel Okafor,T11,Vanguard Sporting,Continental Division,2023/24,MID,24,England,9,7,671,0,0,13,9,1.23,0.2,473,568,16,30,23,18,16,12,4,9,49,2,6,11,5,0,0,0,0,1,0,6.1
+195,Omar Silva,T11,Vanguard Sporting,Continental Division,2023/24,FWD,32,Nigeria,14,12,974,4,2,34,13,4.1,2.81,269,342,24,41,26,10,21,6,3,2,28,3,4,31,18,0,0,0,0,1,0,7.1
+196,Ivan Novak 2,T11,Vanguard Sporting,Continental Division,2023/24,FWD,27,France,13,13,1064,3,2,40,23,7.51,2.58,319,384,21,41,21,11,21,2,2,5,32,1,5,27,12,0,0,0,0,2,0,7.0
+198,Soren Weber,T11,Vanguard Sporting,Continental Division,2023/24,FWD,28,Belgium,8,5,463,3,1,19,8,2.22,0.94,121,148,10,13,8,4,8,4,4,2,9,2,3,12,1,0,0,0,0,0,0,7.1
+11,Kieran Vargas,T12,Westport Rangers,Continental Division,2023/24,MID,33,Argentina,13,11,896,1,1,22,8,2.5,1.35,611,752,16,66,47,35,18,21,12,8,66,4,8,20,8,0,0,0,0,3,0,6.2
+20,Omar Rossi,T12,Westport Rangers,Continental Division,2023/24,GK,29,Portugal,5,5,450,0,0,0,0,0.0,0.0,114,156,0,11,8,48,0,0,0,0,3,0,1,1,1,8,11,1,3,0,0,6.9
+156,Kai Rossi 2,T12,Westport Rangers,Continental Division,2023/24,MID,21,Morocco,13,12,959,3,1,17,7,1.44,1.21,668,769,19,101,67,39,27,14,7,16,63,10,10,19,9,0,0,0,0,3,0,6.7
+183,Omar Nakamura,T12,Westport Rangers,Continental Division,2023/24,DEF,19,Morocco,14,14,1160,0,2,9,3,0.74,2.8,589,756,4,45,31,48,17,26,15,18,69,10,40,45,28,0,0,5,0,2,0,6.8
+197,Ivan Santos,T12,Westport Rangers,Continental Division,2023/24,FWD,29,France,11,5,508,2,0,10,6,1.66,0.23,136,181,7,13,9,7,12,4,4,2,14,0,1,9,4,0,0,0,0,2,0,6.3
+199,Henrik Lindqvist 2,T12,Westport Rangers,Continental Division,2023/24,GK,32,Nigeria,14,14,1260,0,0,0,0,0.0,0.0,284,399,1,6,4,144,1,0,0,0,24,0,6,13,10,24,33,3,9,1,0,7.2
+200,Leon Diallo,T12,Westport Rangers,Continental Division,2023/24,GK,30,Nigeria,6,5,480,0,0,0,0,0.0,0.0,108,147,0,7,4,47,0,0,0,0,13,1,5,1,1,2,3,1,1,0,0,6.5
+201,Noah Rossi,T12,Westport Rangers,Continental Division,2023/24,DEF,29,Netherlands,12,8,737,1,1,3,2,0.26,0.98,457,528,3,38,23,34,12,25,18,13,37,10,24,28,20,0,0,3,0,0,0,7.3
+202,Rohan Khan,T12,Westport Rangers,Continental Division,2023/24,DEF,28,Morocco,12,9,865,0,0,10,4,0.8,0.51,591,673,9,67,46,56,15,17,13,17,46,3,25,30,20,0,0,3,0,5,0,6.9
+203,Kai Weber,T12,Westport Rangers,Continental Division,2023/24,DEF,23,France,13,12,1025,1,1,4,2,0.43,1.55,725,797,9,65,40,65,18,30,19,23,59,9,37,41,35,0,0,4,0,1,0,7.6
+204,Henrik Vargas,T12,Westport Rangers,Continental Division,2023/24,DEF,24,Nigeria,14,13,1184,0,0,5,2,0.41,0.48,734,837,5,39,28,73,16,41,32,25,63,21,38,52,36,0,0,5,0,2,0,7.5
+205,Leon Garcia 2,T12,Westport Rangers,Continental Division,2023/24,DEF,30,Netherlands,10,3,404,0,0,3,1,0.22,0.2,233,281,4,12,7,26,12,8,6,8,26,3,22,11,4,0,0,2,0,0,0,6.7
+206,Bastian Weber,T12,Westport Rangers,Continental Division,2023/24,DEF,25,Belgium,12,7,715,0,0,4,1,0.23,0.34,390,463,4,22,17,40,6,18,9,8,41,9,25,26,19,0,0,3,0,2,0,6.5
+207,Omar Fischer,T12,Westport Rangers,Continental Division,2023/24,MID,30,Spain,13,12,966,0,1,21,5,2.53,1.03,705,810,37,115,92,42,17,25,19,16,63,4,8,21,10,0,0,0,0,2,1,6.9
+208,Rafael Khan,T12,Westport Rangers,Continental Division,2023/24,MID,31,Italy,11,11,931,0,1,24,8,1.99,1.5,682,772,26,83,57,36,24,23,13,20,82,4,8,19,9,0,0,0,0,0,0,6.7
+209,Arjun Almeida,T12,Westport Rangers,Continental Division,2023/24,MID,19,Germany,14,14,1093,1,0,17,7,1.28,0.73,752,856,26,93,77,43,33,17,11,11,72,1,5,22,10,0,0,0,0,1,0,6.4
+210,Yuki Garcia,T12,Westport Rangers,Continental Division,2023/24,MID,20,Argentina,14,13,1107,3,3,28,10,3.03,3.89,821,949,28,111,75,46,14,29,18,15,87,6,17,17,9,0,0,0,0,1,0,7.1
+211,Theo Sharma,T12,Westport Rangers,Continental Division,2023/24,MID,30,Nigeria,11,7,695,0,0,12,4,1.23,0.26,461,530,11,33,23,21,13,18,12,11,42,2,8,11,5,0,0,0,0,1,0,6.3
+212,Theo Vargas 2,T12,Westport Rangers,Continental Division,2023/24,MID,31,Argentina,9,6,536,0,0,13,5,1.04,0.28,322,390,19,27,20,19,10,10,5,12,36,1,5,13,8,0,0,0,0,0,0,6.5
+213,Kieran Dubois,T12,Westport Rangers,Continental Division,2023/24,FWD,28,Spain,12,11,989,0,1,47,17,6.27,1.47,230,341,15,38,30,12,27,4,3,3,28,1,2,23,14,0,0,0,0,2,0,6.1
+214,Arjun Silva,T12,Westport Rangers,Continental Division,2023/24,FWD,26,Morocco,12,12,1039,4,0,38,19,6.73,0.28,298,388,15,39,27,11,15,4,1,2,36,0,4,28,14,0,0,0,0,0,0,6.7
+215,Tariq Silva,T12,Westport Rangers,Continental Division,2023/24,FWD,25,India,9,5,498,0,0,8,4,1.25,0.22,123,160,5,13,8,8,7,2,0,1,16,0,0,17,3,0,0,0,0,0,0,5.9
+216,Aarav Kovac,T12,Westport Rangers,Continental Division,2023/24,FWD,22,Germany,10,6,587,0,0,9,2,0.97,0.2,168,202,9,10,7,6,5,4,2,3,10,1,3,10,6,0,0,0,0,1,0,6.2
+8,Soren Patel,T13,Kestrel Athletic,Continental Division,2023/24,DEF,33,Spain,7,4,375,0,0,0,0,0.0,0.21,195,241,2,13,10,17,5,10,9,9,20,1,16,19,12,0,0,1,0,2,0,6.7
+217,Tariq Patel,T13,Kestrel Athletic,Continental Division,2023/24,GK,31,India,12,12,1080,0,0,0,0,0.0,0.0,273,359,2,16,11,113,1,2,2,2,23,1,9,4,4,52,67,3,15,1,0,7.6
+218,Soren Ferrari,T13,Kestrel Athletic,Continental Division,2023/24,GK,24,Portugal,4,4,360,0,0,0,0,0.0,0.0,75,100,0,1,1,33,0,0,0,0,10,1,2,3,2,12,19,0,7,0,0,6.1
+219,Jonas Petrov,T13,Kestrel Athletic,Continental Division,2023/24,DEF,21,Belgium,14,13,1119,0,1,15,5,0.94,1.25,617,742,6,62,42,51,21,35,25,21,66,10,52,43,17,0,0,3,0,4,0,7.2
+220,Marco Patel,T13,Kestrel Athletic,Continental Division,2023/24,DEF,29,Portugal,11,10,839,0,1,7,1,0.56,1.06,500,562,4,39,26,35,13,22,9,10,45,7,26,28,18,0,0,2,0,1,0,6.7
+221,Jonas Weber,T13,Kestrel Athletic,Continental Division,2023/24,DEF,23,Nigeria,13,13,1107,2,1,5,4,0.33,1.75,660,724,10,61,50,51,17,27,10,25,82,15,37,40,23,0,0,3,0,2,0,7.3
+222,Jonas Rossi 2,T13,Kestrel Athletic,Continental Division,2023/24,DEF,27,Spain,13,13,1138,0,0,7,4,0.48,0.47,627,756,7,49,31,58,16,28,18,19,66,8,37,55,26,0,0,3,0,4,0,6.8
+223,Lucas Costa,T13,Kestrel Athletic,Continental Division,2023/24,DEF,32,Netherlands,9,6,564,0,0,6,3,0.46,0.17,308,367,3,29,20,20,5,19,17,11,29,9,18,21,13,0,0,1,0,2,0,6.8
+224,Hugo Rossi 2,T13,Kestrel Athletic,Continental Division,2023/24,DEF,24,Spain,8,2,307,0,0,0,0,0.0,0.15,163,188,1,8,5,17,4,7,4,5,17,3,6,14,8,0,0,1,0,1,0,6.1
+225,Hugo Tanaka,T13,Kestrel Athletic,Continental Division,2023/24,MID,19,Italy,12,12,977,2,2,16,8,1.98,2.5,644,753,19,76,55,25,20,20,13,15,67,5,9,7,2,0,0,0,0,1,0,6.7
+228,Henrik Santos,T13,Kestrel Athletic,Continental Division,2023/24,MID,32,Argentina,14,11,927,1,1,11,8,1.15,1.53,641,733,9,71,59,44,23,12,9,15,68,8,2,22,11,0,0,0,0,0,0,6.3
+229,Jonas Patel 2,T13,Kestrel Athletic,Continental Division,2023/24,MID,32,Croatia,11,7,689,0,0,5,2,0.5,0.33,388,479,14,25,17,25,19,18,10,13,40,5,8,11,6,0,0,0,0,1,0,6.2
+230,Henrik Vargas 2,T13,Kestrel Athletic,Continental Division,2023/24,MID,27,Germany,11,2,354,0,0,2,0,0.22,0.19,202,245,7,25,18,16,16,7,4,7,21,2,3,7,2,0,0,0,0,0,0,6.2
+231,Mateo Novak,T13,Kestrel Athletic,Continental Division,2023/24,FWD,22,Belgium,13,11,905,9,7,34,22,6.55,6.12,289,347,21,51,32,9,17,7,5,4,27,2,7,17,13,0,0,0,0,3,0,8.3
+232,Julian Okafor 2,T13,Kestrel Athletic,Continental Division,2023/24,FWD,32,Argentina,12,12,914,3,0,45,24,6.64,0.37,251,325,11,39,26,11,22,5,3,5,25,4,3,22,9,0,0,0,0,0,0,6.5
+233,Lucas Khan,T13,Kestrel Athletic,Continental Division,2023/24,FWD,30,Germany,7,5,460,4,2,13,10,1.53,2.02,124,152,3,14,11,5,9,5,5,3,12,1,0,11,4,0,0,0,0,0,0,7.3
+234,Rohan Reyes,T13,Kestrel Athletic,Continental Division,2023/24,FWD,26,Belgium,12,4,560,1,1,19,9,2.24,1.5,128,175,9,11,7,9,6,3,3,0,20,0,3,15,7,0,0,0,0,0,0,6.3
+235,Diego Kovac,T14,Highland Stars,Continental Division,2023/24,GK,31,Germany,13,13,1170,0,0,0,0,0.0,0.0,261,368,2,19,12,133,0,1,1,1,19,2,6,4,4,43,58,4,15,2,0,7.3
+236,Leon Bianchi 2,T14,Highland Stars,Continental Division,2023/24,GK,21,Netherlands,4,4,360,0,0,0,0,0.0,0.0,75,96,0,5,3,35,0,0,0,1,9,0,3,3,3,14,21,0,7,0,0,6.4
+237,Ethan Muller 2,T14,Highland Stars,Continental Division,2023/24,DEF,28,Portugal,12,12,912,0,0,5,1,0.45,0.35,529,610,8,33,22,54,12,26,14,14,50,10,33,32,21,0,0,3,0,3,0,6.8
+238,Victor Moreau,T14,Highland Stars,Continental Division,2023/24,DEF,25,Morocco,13,12,1030,0,0,16,1,1.35,0.68,633,689,8,69,54,51,12,28,20,22,59,9,38,35,20,0,0,3,0,2,0,7.4
+239,Yuki Diallo 2,T14,Highland Stars,Continental Division,2023/24,DEF,20,India,13,13,1121,0,1,8,1,0.69,1.55,625,724,10,70,46,67,23,40,26,22,64,16,41,50,36,0,0,4,0,4,0,7.4
+240,Lucas Dubois,T14,Highland Stars,Continental Division,2023/24,DEF,19,Italy,13,11,933,0,0,10,0,0.65,0.5,504,606,5,36,29,52,11,18,12,14,46,6,37,27,19,0,0,3,0,4,0,6.6
+241,Omar Moreau,T14,Highland Stars,Continental Division,2023/24,DEF,23,India,9,5,505,0,0,1,0,0.07,0.26,257,311,2,20,13,24,8,9,6,11,38,13,22,14,9,0,0,2,0,1,0,6.6
+242,Nikhil Rossi,T14,Highland Stars,Continental Division,2023/24,DEF,24,Nigeria,5,2,216,0,0,1,0,0.07,0.07,108,126,2,13,8,9,1,7,4,6,10,3,9,4,2,0,0,1,0,1,0,6.9
+243,Bastian Sharma,T14,Highland Stars,Continental Division,2023/24,MID,22,Portugal,14,14,1068,3,4,25,9,3.09,4.65,660,791,23,96,65,37,29,23,12,18,65,3,10,21,8,0,0,0,0,2,0,6.9
+244,Felix Fischer,T14,Highland Stars,Continental Division,2023/24,MID,25,Germany,14,13,1098,1,2,21,10,2.12,2.47,728,827,26,95,70,42,20,24,17,13,54,4,8,25,13,0,0,0,0,1,0,6.7
+245,Leon Rossi 2,T14,Highland Stars,Continental Division,2023/24,MID,31,Portugal,13,13,1049,3,2,22,12,2.65,2.24,688,768,25,92,52,45,30,32,19,15,67,7,11,19,14,0,0,0,0,4,0,7.1
+246,Kai Moreau 2,T14,Highland Stars,Continental Division,2023/24,MID,26,Brazil,12,11,935,1,2,12,6,1.12,1.78,586,689,13,55,39,39,22,15,12,13,58,7,8,21,9,0,0,0,0,0,0,6.5
+247,Ivan Reyes,T14,Highland Stars,Continental Division,2023/24,MID,30,Italy,13,5,573,1,1,4,2,0.43,1.16,315,386,9,25,16,21,20,16,8,11,33,2,5,14,9,0,0,0,0,3,0,6.5
+248,Tariq Santos,T14,Highland Stars,Continental Division,2023/24,MID,23,Germany,14,8,861,0,1,11,6,1.28,1.44,501,590,7,33,28,37,27,13,9,10,62,3,8,19,6,0,0,0,0,0,0,6.0
+249,Kieran Andersen,T14,Highland Stars,Continental Division,2023/24,FWD,29,Belgium,13,12,992,4,1,54,28,7.4,1.49,271,338,19,50,37,16,12,7,4,2,26,2,3,19,9,0,0,0,0,3,0,6.9
+250,Theo Patel,T14,Highland Stars,Continental Division,2023/24,FWD,32,Germany,12,11,941,5,1,36,18,6.15,1.41,253,314,9,27,20,14,14,7,4,1,23,3,4,24,10,0,0,0,0,1,0,6.9
+251,Felix Reyes 2,T14,Highland Stars,Continental Division,2023/24,FWD,29,Belgium,8,3,338,1,0,11,5,1.59,0.17,103,130,3,3,2,4,3,4,2,2,7,0,2,10,2,0,0,0,0,0,0,6.2
+117,Mateo Ferrari,T15,Oakridge FC,Continental Division,2023/24,MID,25,Netherlands,12,11,863,1,2,28,16,3.25,1.72,521,580,25,79,50,42,16,23,16,13,59,9,12,15,10,0,0,0,0,1,0,7.1
+253,Noah Silva,T15,Oakridge FC,Continental Division,2023/24,GK,21,Croatia,12,12,1080,0,0,0,0,0.0,0.0,232,300,1,32,21,120,0,1,0,1,28,1,8,6,4,42,54,5,12,1,0,7.9
+254,Elias Rossi,T15,Oakridge FC,Continental Division,2023/24,GK,28,Japan,5,4,383,0,0,0,0,0.0,0.0,83,109,1,7,4,40,0,1,1,0,9,1,5,2,2,18,22,2,4,0,0,7.8
+255,Noah Khan,T15,Oakridge FC,Continental Division,2023/24,DEF,27,Germany,13,12,1054,0,0,8,3,0.56,0.67,535,632,6,37,25,62,20,27,13,17,70,13,42,32,19,0,0,6,0,2,0,7.1
+256,Felix Silva 2,T15,Oakridge FC,Continental Division,2023/24,DEF,31,Brazil,13,13,1121,0,1,10,3,0.65,1.36,638,747,3,82,55,61,18,21,19,24,74,15,40,44,24,0,0,6,0,4,0,7.4
+257,Arjun Okafor 2,T15,Oakridge FC,Continental Division,2023/24,DEF,30,Croatia,13,13,993,1,0,8,5,0.62,0.38,515,630,7,46,33,52,16,30,14,19,61,5,47,36,18,0,0,6,0,5,0,7.3
+258,Leon Santos,T15,Oakridge FC,Continental Division,2023/24,DEF,32,Germany,13,12,1052,2,0,4,4,0.26,0.35,554,636,6,52,30,40,19,26,18,34,74,19,50,29,15,0,0,6,0,2,0,8.0
+259,Henrik Ferrari,T15,Oakridge FC,Continental Division,2023/24,DEF,33,Croatia,10,4,489,0,0,4,0,0.39,0.21,236,289,2,21,14,25,7,17,10,1,24,6,19,21,12,0,0,3,0,0,0,6.3
+260,Theo Bianchi 2,T15,Oakridge FC,Continental Division,2023/24,DEF,23,France,11,5,564,0,0,4,2,0.29,0.19,275,319,3,29,19,22,7,18,7,12,25,5,16,26,20,0,0,3,0,2,0,6.7
+261,Kai Ferrari,T15,Oakridge FC,Continental Division,2023/24,MID,22,Brazil,14,12,974,3,1,23,12,2.25,1.27,641,706,32,71,45,42,27,21,14,15,63,6,12,21,10,0,0,0,0,1,0,7.2
+262,Rohan Novak 2,T15,Oakridge FC,Continental Division,2023/24,MID,20,Belgium,14,13,1149,5,2,29,14,3.48,2.57,705,810,45,84,62,44,25,35,16,26,77,7,8,28,15,0,0,0,0,1,0,7.5
+263,Theo Patel 2,T15,Oakridge FC,Continental Division,2023/24,MID,19,Argentina,13,12,1018,3,4,17,4,1.36,4.58,689,755,24,78,55,42,17,22,16,9,49,7,9,23,8,0,0,0,0,2,0,7.2
+264,Rohan Vargas,T15,Oakridge FC,Continental Division,2023/24,MID,29,Belgium,12,11,899,4,4,21,8,1.97,3.17,635,714,24,100,89,36,18,15,10,15,46,5,4,16,5,0,0,0,0,2,0,7.5
+265,Dante Novak,T15,Oakridge FC,Continental Division,2023/24,MID,32,Spain,8,1,263,0,1,7,5,0.84,1.13,170,203,2,22,16,11,7,6,3,2,11,4,4,4,1,0,0,0,0,2,0,6.3
+266,Omar Rossi 2,T15,Oakridge FC,Continental Division,2023/24,MID,21,India,9,3,422,1,0,3,1,0.31,0.26,241,271,4,14,9,17,7,5,1,12,25,5,3,10,4,0,0,0,0,0,0,6.5
+268,Omar Silva 2,T15,Oakridge FC,Continental Division,2023/24,FWD,19,Croatia,13,12,1017,3,0,50,31,7.33,0.3,280,359,24,59,34,10,25,8,4,10,29,4,7,27,12,0,0,0,0,0,0,6.8
+269,Diego Ferrari,T15,Oakridge FC,Continental Division,2023/24,FWD,20,Argentina,6,1,189,0,0,13,6,2.19,0.11,40,51,2,3,2,0,4,0,0,0,4,0,2,9,4,0,0,0,0,0,0,5.7
+270,Noah Petrov,T15,Oakridge FC,Continental Division,2023/24,FWD,27,Portugal,10,6,544,0,1,11,6,1.52,1.27,107,154,4,10,6,7,12,8,6,3,12,1,0,16,6,0,0,0,0,0,0,5.8
+134,Samuel Weber,T16,Bayside United,Continental Division,2023/24,DEF,32,England,10,6,556,0,0,2,0,0.14,0.19,282,325,6,22,14,26,6,16,7,10,26,5,25,19,15,0,0,2,0,5,0,6.7
+267,Lucas Okafor,T16,Bayside United,Continental Division,2023/24,FWD,26,India,13,13,1011,1,0,36,16,4.82,0.66,239,303,15,39,29,15,17,9,6,7,22,4,3,27,12,0,0,0,0,1,0,6.4
+271,Julian Santos,T16,Bayside United,Continental Division,2023/24,GK,19,Japan,11,11,990,0,0,0,0,0.0,0.0,187,249,0,14,10,115,0,0,0,2,15,0,8,2,0,53,66,1,13,0,0,7.5
+272,Kai Novak,T16,Bayside United,Continental Division,2023/24,GK,28,Argentina,6,5,480,0,0,0,0,0.0,0.0,91,129,0,3,2,54,0,1,1,0,12,1,6,0,0,18,25,3,7,0,0,7.1
+273,Julian Silva,T16,Bayside United,Continental Division,2023/24,DEF,27,England,14,13,1070,0,0,13,5,0.97,0.41,599,694,5,48,33,55,18,36,29,20,58,16,38,50,28,0,0,3,0,2,0,7.2
+274,Nikhil Petrov,T16,Bayside United,Continental Division,2023/24,DEF,22,Belgium,14,13,1042,0,0,9,3,0.75,0.69,558,641,2,49,30,67,18,17,8,14,61,11,35,50,32,0,0,3,0,2,0,6.6
+275,Julian Khan 2,T16,Bayside United,Continental Division,2023/24,DEF,24,Netherlands,14,13,1057,1,2,10,4,0.63,2.77,542,629,9,47,33,60,13,28,22,21,53,5,39,42,26,0,0,3,0,3,0,7.4
+276,Tariq Vargas,T16,Bayside United,Continental Division,2023/24,DEF,27,India,14,14,1121,0,0,16,5,1.11,0.67,573,671,6,52,33,59,15,27,15,24,54,16,62,24,12,0,0,4,0,0,0,7.3
+277,Soren Weber 2,T16,Bayside United,Continental Division,2023/24,DEF,25,France,9,5,541,0,0,3,1,0.28,0.15,261,313,3,23,15,33,8,17,8,9,40,3,27,19,15,0,0,2,0,3,0,6.7
+278,Yuki Silva,T16,Bayside United,Continental Division,2023/24,DEF,30,England,9,2,358,0,0,1,0,0.07,0.14,161,203,3,19,11,14,5,9,6,6,19,4,18,12,5,0,0,1,0,2,0,6.3
+279,Ivan Fischer,T16,Bayside United,Continental Division,2023/24,MID,20,Morocco,12,12,1064,0,2,31,12,2.97,2.94,655,742,22,75,58,44,24,26,20,12,82,7,12,27,11,0,0,0,0,2,1,6.6
+280,Rohan Fischer,T16,Bayside United,Continental Division,2023/24,MID,29,France,12,10,862,3,2,21,8,2.45,2.79,557,631,21,60,40,38,21,19,12,17,55,3,13,14,8,0,0,0,0,3,0,7.2
+281,Hugo Diallo,T16,Bayside United,Continental Division,2023/24,MID,21,Germany,13,12,940,2,2,22,12,1.98,2.26,668,699,18,94,79,39,18,27,20,11,48,3,5,18,9,0,0,0,0,0,0,7.1
+282,Kieran Petrov,T16,Bayside United,Continental Division,2023/24,MID,32,Morocco,14,13,1045,1,0,17,6,1.69,0.61,588,682,24,70,47,43,25,25,18,16,49,6,10,18,10,0,0,0,0,4,0,6.5
+283,Hugo Andersen,T16,Bayside United,Continental Division,2023/24,MID,30,Croatia,10,5,537,0,1,15,7,1.64,1.06,316,366,3,29,25,22,12,12,6,6,38,1,3,11,1,0,0,0,0,1,0,6.1
+285,Rohan Vargas 2,T16,Bayside United,Continental Division,2023/24,FWD,30,Italy,13,12,1028,2,1,51,20,10.25,1.15,298,342,18,34,23,10,24,10,9,1,23,1,4,27,13,0,0,0,0,3,0,6.8
+286,Arjun Muller,T16,Bayside United,Continental Division,2023/24,FWD,32,India,14,14,1176,5,0,33,11,6.17,0.75,300,388,14,40,30,10,20,16,7,6,33,4,8,31,10,0,0,0,0,1,0,6.8
+287,Nikhil Bianchi 2,T16,Bayside United,Continental Division,2023/24,FWD,20,Netherlands,9,2,347,1,1,10,5,1.33,0.76,83,105,2,15,8,4,6,1,0,1,9,1,1,10,2,0,0,0,0,1,0,6.4
+288,Ivan Vargas,T16,Bayside United,Continental Division,2023/24,FWD,19,Portugal,6,1,217,0,0,10,4,1.9,0.09,62,74,6,5,4,2,3,3,2,1,8,1,1,9,5,0,0,0,0,0,0,6.2
+182,Felix Andersen,T17,Cobalt Rovers,Continental Division,2023/24,GK,21,Croatia,3,3,270,0,0,0,0,0.0,0.0,41,56,0,4,3,25,1,0,0,1,4,0,1,3,3,2,3,0,1,0,0,6.2
+252,Aarav Garcia,T17,Cobalt Rovers,Continental Division,2023/24,FWD,21,Brazil,9,4,443,0,0,4,1,0.51,0.29,101,134,7,9,5,8,12,2,1,2,9,0,1,8,3,0,0,0,0,1,0,5.9
+289,Henrik Costa,T17,Cobalt Rovers,Continental Division,2023/24,GK,29,Belgium,7,7,630,0,0,0,0,0.0,0.0,120,172,0,8,6,61,0,0,0,0,12,0,2,1,1,25,32,4,7,1,0,7.6
+290,Aarav Fischer,T17,Cobalt Rovers,Continental Division,2023/24,GK,23,Nigeria,6,5,470,0,0,0,0,0.0,0.0,92,116,0,11,8,51,0,0,0,1,13,0,8,4,4,4,6,0,2,0,0,6.5
+291,Diego Ferrari 2,T17,Cobalt Rovers,Continental Division,2023/24,DEF,25,Argentina,14,12,1054,1,2,8,4,0.8,2.32,486,575,9,55,34,45,17,35,23,16,70,15,42,30,17,0,0,3,0,3,0,7.2
+292,Diego Diallo,T17,Cobalt Rovers,Continental Division,2023/24,DEF,26,Netherlands,14,14,1116,0,0,14,4,0.9,0.37,617,690,6,59,41,56,18,38,25,25,53,12,42,27,18,0,0,4,0,2,0,7.5
+294,Ethan Okafor 3,T17,Cobalt Rovers,Continental Division,2023/24,DEF,29,Brazil,13,13,991,0,0,5,2,0.44,0.47,415,516,4,32,23,45,14,28,17,25,51,13,49,38,26,0,0,3,0,3,0,7.0
+295,Mateo Diallo,T17,Cobalt Rovers,Continental Division,2023/24,DEF,22,Japan,12,7,636,0,0,2,1,0.12,0.18,265,307,1,13,9,24,7,21,10,15,30,9,29,25,18,0,0,2,0,3,0,6.9
+296,Felix Lindqvist,T17,Cobalt Rovers,Continental Division,2023/24,DEF,32,Italy,10,7,671,0,0,6,3,0.46,0.21,281,334,0,15,9,37,12,25,15,11,31,2,27,29,15,0,0,2,0,2,0,6.8
+297,Felix Tanaka,T17,Cobalt Rovers,Continental Division,2023/24,MID,21,Morocco,13,12,1068,0,2,25,5,2.86,3.21,556,705,13,73,57,39,22,35,21,28,61,4,10,27,9,0,0,0,0,2,0,6.3
+298,Lucas Andersen,T17,Cobalt Rovers,Continental Division,2023/24,MID,22,Portugal,13,11,953,0,1,20,8,1.62,1.17,534,601,20,74,58,38,14,22,13,21,57,4,18,13,6,0,0,0,0,1,0,6.7
+299,Mateo Andersen,T17,Cobalt Rovers,Continental Division,2023/24,MID,33,Spain,14,13,1059,2,1,18,6,1.96,1.32,579,668,18,58,40,39,16,30,21,19,62,6,13,20,10,0,0,0,0,1,0,6.7
+300,Marco Andersen,T17,Cobalt Rovers,Continental Division,2023/24,MID,20,Croatia,14,11,1029,1,0,31,17,3.94,0.49,615,700,18,67,49,38,23,20,17,17,54,7,7,24,13,0,0,0,0,1,0,6.5
+301,Elias Novak,T17,Cobalt Rovers,Continental Division,2023/24,MID,30,Brazil,11,8,747,0,1,9,3,0.7,1.39,419,457,10,34,27,33,21,17,11,22,51,5,10,13,4,0,0,0,0,3,0,6.8
+302,Victor Nakamura,T17,Cobalt Rovers,Continental Division,2023/24,MID,33,Spain,7,3,338,0,0,3,2,0.31,0.14,186,214,1,12,10,14,4,4,3,11,18,3,3,10,6,0,0,0,0,1,0,6.2
+303,Hugo Diallo 2,T17,Cobalt Rovers,Continental Division,2023/24,FWD,20,Italy,12,12,924,4,0,48,25,7.93,0.56,211,256,20,35,25,11,17,7,2,4,28,2,3,30,15,0,0,0,0,2,0,6.9
+304,Yuki Novak,T17,Cobalt Rovers,Continental Division,2023/24,FWD,27,Germany,14,14,1228,3,1,28,9,3.99,1.19,275,356,9,26,19,11,22,12,10,6,36,1,2,26,9,0,0,0,0,0,0,6.6
+305,Dante Almeida 2,T17,Cobalt Rovers,Continental Division,2023/24,FWD,28,India,9,5,531,0,0,17,7,1.96,0.29,101,134,7,12,7,4,5,6,4,3,9,2,0,12,5,0,0,0,0,1,0,5.9
+306,Tariq Okafor,T17,Cobalt Rovers,Continental Division,2023/24,FWD,22,Spain,7,3,342,0,0,8,3,0.92,0.12,61,80,3,4,2,5,8,7,5,5,10,0,0,3,2,0,0,0,0,0,0,5.7
+136,Aarav Muller 2,T18,Millbrook Town,Continental Division,2023/24,MID,32,Japan,11,9,822,0,0,16,2,1.74,0.34,495,559,20,67,51,31,19,31,20,16,65,4,8,19,8,0,0,0,0,2,0,6.7
+160,Kieran Garcia 2,T18,Millbrook Town,Continental Division,2023/24,FWD,25,Brazil,13,13,1155,2,2,51,27,9.72,3.07,316,398,38,43,24,14,27,6,6,8,32,2,3,35,16,0,0,0,0,3,0,7.0
+226,Yuki Mendes 2,T18,Millbrook Town,Continental Division,2023/24,MID,24,Croatia,14,12,999,1,0,26,11,2.2,0.64,586,687,18,71,51,36,24,30,22,15,69,4,11,18,7,0,0,0,0,5,0,6.5
+307,Kai Almeida,T18,Millbrook Town,Continental Division,2023/24,GK,27,Argentina,13,13,1170,0,0,0,0,0.0,0.0,260,351,0,11,8,124,0,0,0,2,20,0,10,5,5,21,38,1,17,0,0,6.0
+308,Theo Novak,T18,Millbrook Town,Continental Division,2023/24,GK,24,Belgium,5,5,450,0,0,0,0,0.0,0.0,91,120,0,5,3,47,1,0,0,0,9,0,6,4,3,18,27,0,9,0,0,6.4
+309,Kai Lindqvist,T18,Millbrook Town,Continental Division,2023/24,DEF,30,England,13,13,1041,0,0,13,3,1.17,0.56,601,692,7,66,48,62,19,24,17,25,59,9,45,30,21,0,0,1,0,1,0,7.0
+310,Aarav Diallo,T18,Millbrook Town,Continental Division,2023/24,DEF,20,Portugal,12,12,979,0,0,10,4,0.62,0.33,492,602,10,55,42,62,11,30,23,18,58,12,39,24,17,0,0,1,0,2,0,6.7
+311,Soren Muller,T18,Millbrook Town,Continental Division,2023/24,DEF,22,Argentina,13,12,953,0,1,12,0,0.95,1.27,508,571,5,26,16,39,10,28,19,17,57,12,46,28,19,0,0,1,0,1,1,7.2
+312,Aarav Tanaka,T18,Millbrook Town,Continental Division,2023/24,DEF,25,Nigeria,14,12,954,0,0,9,4,0.82,0.21,496,573,8,46,34,67,16,33,20,18,68,6,32,30,16,0,0,1,0,3,0,6.8
+313,Julian Dubois,T18,Millbrook Town,Continental Division,2023/24,DEF,29,Croatia,9,6,533,0,0,1,0,0.08,0.34,258,295,2,37,25,27,5,13,10,15,34,4,14,22,17,0,0,0,0,0,0,6.6
+314,Diego Petrov,T18,Millbrook Town,Continental Division,2023/24,DEF,24,India,11,8,690,0,0,4,3,0.26,0.41,332,402,2,34,22,38,16,17,12,12,44,11,29,31,15,0,0,1,0,0,0,6.5
+315,Soren Dubois,T18,Millbrook Town,Continental Division,2023/24,MID,22,Brazil,13,13,1153,0,2,24,12,2.4,1.86,671,800,15,87,71,41,20,26,15,17,69,6,8,18,12,0,0,0,0,3,0,6.2
+316,Lucas Diallo,T18,Millbrook Town,Continental Division,2023/24,MID,32,Spain,13,11,900,0,2,22,5,2.55,2.76,521,633,17,66,47,33,23,21,16,15,54,4,16,20,9,0,0,0,0,4,0,6.5
+317,Ethan Moreau,T18,Millbrook Town,Continental Division,2023/24,MID,26,Brazil,14,13,1076,2,1,30,11,3.5,1.54,628,744,17,90,73,45,26,25,18,19,71,6,11,30,17,0,0,0,0,3,0,6.6
+318,Samuel Khan,T18,Millbrook Town,Continental Division,2023/24,MID,25,Belgium,14,14,1065,1,2,26,13,2.54,2.23,710,763,28,78,58,43,20,24,15,14,67,6,18,21,11,0,0,0,0,1,0,7.0
+319,Hugo Rossi 3,T18,Millbrook Town,Continental Division,2023/24,MID,33,France,9,3,450,0,0,5,0,0.45,0.24,256,294,13,28,23,18,13,10,2,4,37,3,9,8,2,0,0,0,0,0,0,6.3
+320,Nikhil Diallo,T18,Millbrook Town,Continental Division,2023/24,MID,21,France,8,5,462,2,0,3,3,0.29,0.16,255,304,9,35,29,19,7,15,9,4,26,4,5,15,5,0,0,0,0,1,0,6.7
+321,Yuki Tanaka,T18,Millbrook Town,Continental Division,2023/24,FWD,22,France,12,10,853,6,0,40,21,6.51,0.45,224,278,27,30,18,8,24,10,8,6,26,0,7,24,12,0,0,0,0,2,0,7.3
+322,Samuel Rossi,T18,Millbrook Town,Continental Division,2023/24,FWD,32,France,14,13,1086,5,3,49,26,9.24,3.98,311,384,26,40,23,18,22,7,6,8,27,2,2,28,14,0,0,0,0,2,0,7.3
+323,Kieran Mendes,T18,Millbrook Town,Continental Division,2023/24,FWD,25,Spain,11,9,787,0,0,15,5,2.13,0.31,189,240,8,23,14,6,11,8,5,7,14,2,2,24,8,0,0,0,0,0,0,6.1
+324,Tariq Moreau,T18,Millbrook Town,Continental Division,2023/24,FWD,21,Nigeria,10,6,653,0,1,14,8,1.74,1.59,142,192,6,11,8,6,16,3,3,4,16,3,3,15,6,0,0,0,0,0,0,6.0
+1,Noah Lindqvist,T01,Northbridge FC,Apex Premier League,2024/25,GK,26,Nigeria,18,18,1620,0,1,0,0,0.0,1.12,412,599,1,44,28,159,0,1,1,4,34,2,11,7,6,49,68,4,19,1,0,7.2
+2,Noah Sharma,T01,Northbridge FC,Apex Premier League,2024/25,GK,21,Germany,10,10,900,0,0,0,0,0.0,0.0,208,293,0,9,6,100,0,1,1,2,19,0,7,5,4,41,58,1,17,0,0,6.8
+3,Theo Lindqvist,T01,Northbridge FC,Apex Premier League,2024/25,DEF,31,Japan,17,16,1363,1,0,14,5,1.34,0.46,818,1017,12,79,39,70,19,25,12,20,96,17,44,45,26,0,0,4,0,3,0,6.6
+5,Victor Kovac,T01,Northbridge FC,Apex Premier League,2024/25,DEF,32,Portugal,16,15,1354,1,2,16,9,1.19,3.13,800,965,11,82,59,72,25,31,19,18,73,14,44,46,27,0,0,4,0,2,0,7.0
+6,Arjun Dubois,T01,Northbridge FC,Apex Premier League,2024/25,DEF,28,Spain,17,15,1283,0,0,6,1,0.47,0.54,776,911,14,72,39,69,27,32,22,21,75,5,49,44,28,0,0,4,0,1,0,7.0
+7,Nikhil Almeida,T01,Northbridge FC,Apex Premier League,2024/25,DEF,29,Brazil,14,7,784,0,1,5,2,0.36,1.18,441,511,7,30,21,37,12,23,14,18,46,12,25,23,14,0,0,2,0,5,0,6.9
+9,Marco Lindqvist,T01,Northbridge FC,Apex Premier League,2024/25,MID,22,India,16,15,1332,4,5,37,17,4.03,4.04,894,1102,36,145,118,51,32,25,15,17,85,9,10,27,11,0,0,0,0,5,0,6.9
+10,Felix Garcia,T01,Northbridge FC,Apex Premier League,2024/25,MID,22,Italy,16,13,1158,6,7,23,16,2.08,6.15,770,952,30,120,78,55,38,19,15,14,61,4,6,17,10,0,0,0,0,5,0,7.4
+12,Kieran Costa,T01,Northbridge FC,Apex Premier League,2024/25,MID,27,Spain,16,15,1260,5,7,35,14,4.27,5.92,936,1068,38,113,87,43,40,32,23,13,80,5,8,26,10,0,0,0,0,1,0,7.6
+13,Arjun Rossi,T01,Northbridge FC,Apex Premier League,2024/25,MID,27,Japan,12,5,551,0,0,6,4,0.51,0.15,343,429,8,32,23,19,15,14,6,6,36,5,6,10,7,0,0,0,0,2,0,5.9
+14,Jonas Kovac,T01,Northbridge FC,Apex Premier League,2024/25,MID,26,Morocco,10,8,680,0,4,12,5,1.03,3.64,438,530,11,34,24,24,22,11,6,11,52,4,6,9,4,0,0,0,0,2,0,6.6
+15,Victor Almeida,T01,Northbridge FC,Apex Premier League,2024/25,FWD,32,Portugal,18,17,1467,18,6,58,33,6.97,5.29,466,556,23,65,41,10,29,12,6,6,51,5,2,38,20,0,0,0,0,0,0,8.4
+16,Bastian Novak,T01,Northbridge FC,Apex Premier League,2024/25,FWD,30,Germany,16,15,1296,9,0,39,23,6.28,0.55,436,524,35,47,28,8,27,11,8,4,32,1,7,52,22,0,0,0,0,0,0,7.5
+18,Victor Kovac 2,T01,Northbridge FC,Apex Premier League,2024/25,FWD,30,Netherlands,11,6,556,1,0,14,5,1.56,0.14,112,152,6,11,8,9,11,1,1,3,17,1,1,13,7,0,0,0,0,1,0,6.0
+97,Ivan Nakamura,T01,Northbridge FC,Apex Premier League,2024/25,DEF,21,Japan,11,3,458,0,0,1,1,0.06,0.23,268,315,3,21,12,29,3,11,9,5,27,5,20,11,9,0,0,1,0,1,0,6.4
+151,Diego Reyes,T01,Northbridge FC,Apex Premier League,2024/25,DEF,31,Italy,11,6,596,0,0,1,0,0.07,0.25,307,374,3,25,15,33,5,22,12,14,36,9,19,22,12,0,0,2,0,1,0,6.7
+162,Diego Sharma,T01,Northbridge FC,Apex Premier League,2024/25,FWD,29,Italy,13,10,918,2,1,26,7,4.39,1.27,279,344,10,32,20,13,20,7,5,4,20,2,6,20,7,0,0,0,0,0,0,6.6
+19,Jonas Reyes,T02,Riverside United,Apex Premier League,2024/25,GK,28,Netherlands,18,18,1620,0,0,0,0,0.0,0.0,442,569,2,31,21,183,1,1,1,1,31,1,8,8,5,130,159,3,29,2,0,8.0
+21,Nikhil Khan,T02,Riverside United,Apex Premier League,2024/25,DEF,31,Spain,16,14,1173,1,2,6,2,0.41,2.78,794,856,11,85,50,56,19,31,17,21,71,20,45,40,23,0,0,2,0,10,0,7.4
+22,Jonas Khan,T02,Riverside United,Apex Premier League,2024/25,DEF,28,Spain,18,15,1296,0,0,9,2,0.63,0.56,790,952,8,67,46,73,21,20,14,18,87,11,41,45,26,0,0,2,0,0,0,6.4
+23,Aarav Silva,T02,Riverside United,Apex Premier League,2024/25,DEF,26,Argentina,16,13,1148,0,1,9,5,0.82,1.5,765,888,14,92,74,66,21,26,19,21,62,10,28,36,21,0,0,2,0,6,0,6.8
+24,Leon Fischer,T02,Riverside United,Apex Premier League,2024/25,DEF,32,Morocco,18,18,1540,2,0,8,2,0.62,0.66,932,1091,9,74,48,73,23,37,22,31,81,14,65,47,29,0,0,3,0,4,0,7.2
+25,Dante Garcia,T02,Riverside United,Apex Premier League,2024/25,DEF,24,Belgium,9,7,588,0,0,3,1,0.21,0.3,310,387,1,33,19,24,12,15,10,15,34,5,22,22,9,0,0,1,0,1,0,6.5
+27,Henrik Kovac,T02,Riverside United,Apex Premier League,2024/25,MID,26,Portugal,12,11,906,2,2,17,9,1.93,1.8,715,804,29,90,57,31,23,21,11,13,61,5,11,19,8,0,0,0,0,3,0,7.1
+28,Ethan Okafor,T02,Riverside United,Apex Premier League,2024/25,MID,20,Argentina,17,17,1307,2,2,27,8,3.13,2.18,923,1064,39,115,77,53,36,30,19,13,98,5,12,16,8,0,0,0,0,6,0,6.8
+29,Victor Vargas,T02,Riverside United,Apex Premier League,2024/25,MID,26,Japan,16,16,1320,7,7,32,21,3.82,5.39,935,1089,28,111,58,59,36,22,11,19,90,5,20,38,14,0,0,0,0,6,0,7.5
+30,Kieran Moreau,T02,Riverside United,Apex Premier League,2024/25,MID,22,Morocco,17,15,1304,7,7,35,18,3.87,6.39,863,1000,45,129,93,40,36,33,20,14,82,5,14,33,13,0,0,0,0,2,0,7.8
+31,Felix Reyes,T02,Riverside United,Apex Premier League,2024/25,MID,25,France,8,3,359,0,0,7,2,0.76,0.09,244,278,4,14,10,13,7,9,3,4,26,1,4,6,5,0,0,0,0,2,0,6.1
+32,Marco Mendes,T02,Riverside United,Apex Premier League,2024/25,MID,25,Nigeria,8,5,524,0,1,3,0,0.22,1.3,313,383,6,23,17,23,10,11,8,6,45,0,2,10,5,0,0,0,0,0,0,6.1
+33,Hugo Rossi,T02,Riverside United,Apex Premier League,2024/25,FWD,34,Argentina,17,17,1339,5,1,46,26,7.93,1.89,410,469,23,51,33,24,27,3,2,5,40,2,2,41,19,0,0,0,0,1,0,7.2
+34,Felix Sharma,T02,Riverside United,Apex Premier League,2024/25,FWD,23,Portugal,16,16,1363,12,4,65,29,9.38,4.23,434,541,37,83,50,18,28,11,4,6,39,2,3,39,17,0,0,0,0,2,0,8.0
+35,Omar Lindqvist,T02,Riverside United,Apex Premier League,2024/25,FWD,30,Germany,9,3,375,0,0,8,5,1.22,0.19,97,120,1,3,2,2,4,3,3,2,8,0,3,12,6,0,0,0,0,0,0,5.8
+36,Theo Santos,T02,Riverside United,Apex Premier League,2024/25,FWD,21,Spain,9,4,423,0,0,15,9,2.62,0.11,98,135,5,17,12,9,14,5,1,1,11,0,0,5,2,0,0,0,0,0,0,5.8
+113,Yuki Diallo,T02,Riverside United,Apex Premier League,2024/25,DEF,32,France,18,17,1398,1,2,14,7,0.92,2.34,967,1107,8,87,62,65,20,32,22,22,84,14,49,46,30,0,0,3,0,5,1,7.2
+4,Nikhil Reyes,T03,Redmont FC,Apex Premier League,2024/25,DEF,25,Netherlands,18,18,1526,0,0,22,8,1.75,0.79,837,1037,8,103,68,85,25,30,19,30,88,15,49,66,42,0,0,3,0,5,0,6.7
+37,Kai Reyes,T03,Redmont FC,Apex Premier League,2024/25,GK,23,Japan,15,15,1350,0,0,0,0,0.0,0.0,357,481,2,23,15,132,0,0,0,3,34,1,9,2,1,152,192,3,40,0,0,7.7
+39,Mateo Lindqvist,T03,Redmont FC,Apex Premier League,2024/25,DEF,30,Netherlands,17,15,1224,0,0,11,3,0.68,0.68,730,831,13,62,42,62,18,25,17,21,60,17,52,46,28,0,0,2,0,3,0,6.9
+40,Ethan Mendes,T03,Redmont FC,Apex Premier League,2024/25,DEF,28,France,16,15,1200,0,1,9,2,0.85,1.73,740,862,9,79,46,71,18,30,15,18,61,9,35,36,26,0,0,2,0,3,0,6.7
+41,Aarav Muller,T03,Redmont FC,Apex Premier League,2024/25,DEF,26,India,17,16,1362,0,0,16,2,1.02,0.46,785,938,13,86,54,74,19,32,20,24,72,16,46,47,27,0,0,3,0,3,0,6.8
+42,Julian Andersen,T03,Redmont FC,Apex Premier League,2024/25,DEF,24,France,16,15,1350,0,0,13,2,0.83,0.42,861,972,11,87,59,72,25,37,26,16,83,10,37,53,34,0,0,2,0,2,0,6.8
+43,Marco Muller,T03,Redmont FC,Apex Premier League,2024/25,DEF,28,France,9,4,471,0,0,3,0,0.19,0.11,236,269,2,21,15,17,6,8,7,6,28,5,16,18,10,0,0,1,0,0,0,6.4
+44,Leon Nakamura,T03,Redmont FC,Apex Premier League,2024/25,DEF,28,Morocco,11,5,588,0,0,6,2,0.5,0.19,325,376,0,11,8,30,10,8,4,7,31,10,22,18,8,0,0,1,0,0,0,6.2
+45,Aarav Ferrari,T03,Redmont FC,Apex Premier League,2024/25,MID,20,Brazil,15,14,1217,1,2,25,7,1.95,1.8,808,927,22,94,63,51,28,24,11,17,83,2,8,19,9,0,0,0,0,3,0,6.5
+46,Ivan Andersen,T03,Redmont FC,Apex Premier League,2024/25,MID,31,Netherlands,18,17,1405,2,1,34,17,3.21,1.67,1019,1177,39,128,104,54,30,28,13,28,89,7,18,30,16,0,0,0,0,0,0,6.7
+47,Leon Andersen,T03,Redmont FC,Apex Premier League,2024/25,MID,27,Japan,15,12,1029,1,1,19,8,1.68,1.82,714,836,33,102,69,39,20,24,18,14,67,2,12,18,12,0,0,0,0,1,0,6.8
+48,Elias Ferrari,T03,Redmont FC,Apex Premier League,2024/25,MID,27,Italy,17,15,1232,2,0,35,17,3.74,0.74,860,982,31,105,83,58,32,26,17,22,70,7,11,26,12,0,0,0,0,2,0,6.7
+49,Yuki Patel,T03,Redmont FC,Apex Premier League,2024/25,MID,27,Italy,14,8,828,2,1,9,5,0.66,1.44,484,596,8,38,31,42,21,14,8,12,48,6,6,15,5,0,0,0,0,1,0,6.3
+50,Leon Silva,T03,Redmont FC,Apex Premier League,2024/25,MID,32,Argentina,11,2,439,3,0,4,3,0.43,0.18,300,355,5,20,14,14,4,9,6,11,24,1,4,5,2,0,0,0,0,1,0,7.1
+51,Jonas Rossi,T03,Redmont FC,Apex Premier League,2024/25,FWD,28,Brazil,17,14,1195,1,0,32,13,5.55,0.29,297,398,12,34,21,17,27,10,6,4,28,1,4,35,12,0,0,0,0,5,0,6.3
+52,Rohan Kovac,T03,Redmont FC,Apex Premier League,2024/25,FWD,24,Spain,17,16,1431,6,1,67,26,8.55,1.67,431,534,29,51,24,17,21,11,6,6,35,1,9,37,25,0,0,0,0,1,0,7.2
+54,Aarav Nakamura,T03,Redmont FC,Apex Premier League,2024/25,FWD,23,Morocco,10,7,632,0,1,12,4,1.99,1.41,159,204,8,12,7,11,15,1,1,4,22,3,2,12,2,0,0,0,0,1,0,6.2
+118,Soren Lindqvist,T03,Redmont FC,Apex Premier League,2024/25,MID,31,Croatia,18,17,1438,4,4,39,21,4.06,3.49,1063,1216,44,148,89,58,31,38,32,28,83,5,13,25,12,0,0,0,0,6,0,7.4
+150,Samuel Muller,T03,Redmont FC,Apex Premier League,2024/25,DEF,22,India,16,16,1248,0,1,9,4,0.88,1.78,751,844,11,54,32,67,23,22,17,26,71,13,52,53,33,0,0,2,0,5,0,7.2
+190,Marco Almeida,T03,Redmont FC,Apex Premier League,2024/25,MID,27,Argentina,17,17,1343,4,5,31,11,3.22,4.34,903,1039,55,99,62,55,33,31,20,18,98,3,11,32,20,0,0,0,0,1,1,7.4
+279,Ivan Fischer,T03,Redmont FC,Apex Premier League,2024/25,MID,21,Morocco,17,17,1491,1,3,29,15,2.76,3.71,1083,1252,45,143,100,57,29,35,24,18,108,5,16,25,8,0,0,0,0,3,0,6.8
+316,Lucas Diallo,T03,Redmont FC,Apex Premier League,2024/25,MID,33,Spain,18,17,1434,3,0,28,11,3.5,0.84,1010,1117,34,113,82,52,39,38,28,15,101,10,16,37,22,0,0,0,0,3,0,6.8
+55,Elias Khan,T04,Lakeshore Wanderers,Apex Premier League,2024/25,GK,25,Italy,13,13,1170,0,0,0,0,0.0,0.0,260,356,1,23,17,121,0,1,1,1,29,1,4,4,3,31,44,2,13,0,0,7.0
+56,Arjun Bianchi,T04,Lakeshore Wanderers,Apex Premier League,2024/25,GK,24,Morocco,11,10,927,0,0,0,0,0.0,0.0,208,282,0,16,13,93,0,0,0,4,13,2,1,6,4,28,40,2,12,0,0,6.9
+57,Rohan Novak,T04,Lakeshore Wanderers,Apex Premier League,2024/25,DEF,27,Nigeria,16,16,1396,1,0,13,2,0.93,0.64,757,910,11,72,44,76,25,49,38,20,89,12,39,49,24,0,0,4,0,2,0,7.1
+58,Henrik Diallo,T04,Lakeshore Wanderers,Apex Premier League,2024/25,DEF,22,France,16,16,1365,1,1,8,4,0.78,1.69,755,885,6,73,49,62,18,48,32,28,78,9,59,54,33,0,0,4,0,3,0,7.5
+59,Leon Reyes,T04,Lakeshore Wanderers,Apex Premier League,2024/25,DEF,34,Morocco,16,13,1215,1,0,6,4,0.53,0.65,752,828,8,69,41,63,22,37,24,25,54,11,66,36,13,0,0,4,0,5,0,7.7
+60,Noah Vargas,T04,Lakeshore Wanderers,Apex Premier League,2024/25,DEF,33,Belgium,17,16,1440,2,0,14,6,1.12,0.88,877,957,8,73,45,92,28,40,24,23,87,12,46,64,38,0,0,4,0,3,0,7.4
+63,Theo Vargas,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,23,Argentina,17,16,1373,1,2,30,9,2.39,2.54,951,997,24,95,65,55,29,37,23,21,80,6,9,27,14,0,0,0,0,5,0,6.8
+64,Yuki Dubois,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,21,England,17,16,1321,2,7,38,16,4.31,7.27,903,1038,29,122,83,50,29,38,27,26,85,7,11,27,10,0,0,0,0,5,0,7.2
+65,Bastian Okafor,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,22,India,16,15,1168,1,2,38,20,4.99,3.06,841,961,45,132,89,47,22,25,19,9,67,7,11,21,12,0,0,0,0,3,0,6.9
+66,Soren Petrov,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,22,England,18,18,1524,5,3,28,14,2.97,3.26,908,1117,33,120,84,78,44,33,19,21,98,10,18,28,15,0,0,0,0,5,0,6.7
+67,Henrik Lindqvist,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,34,Brazil,9,6,545,0,0,15,7,1.82,0.27,335,389,6,34,21,27,13,8,6,9,33,2,9,12,7,0,0,0,0,0,0,6.2
+68,Arjun Okafor,T04,Lakeshore Wanderers,Apex Premier League,2024/25,MID,20,Morocco,7,3,329,0,3,7,2,0.84,3.75,195,230,8,30,21,13,5,4,2,1,28,4,1,3,2,0,0,0,0,0,0,6.9
+69,Leon Rossi,T04,Lakeshore Wanderers,Apex Premier League,2024/25,FWD,30,England,15,15,1186,8,1,23,17,3.83,1.71,325,400,12,30,25,14,34,8,7,3,36,2,6,36,14,0,0,0,0,1,0,7.2
+70,Leon Moreau,T04,Lakeshore Wanderers,Apex Premier League,2024/25,FWD,30,Croatia,15,14,1126,3,3,50,25,6.77,3.14,278,355,21,38,19,12,18,10,5,3,30,2,8,27,14,0,0,0,0,1,0,6.9
+71,Ivan Tanaka,T04,Lakeshore Wanderers,Apex Premier League,2024/25,FWD,32,Belgium,12,7,713,1,0,21,13,2.75,0.39,176,227,11,24,16,8,17,3,2,4,16,1,0,7,1,0,0,0,0,1,0,6.3
+72,Noah Vargas 2,T04,Lakeshore Wanderers,Apex Premier League,2024/25,FWD,21,Belgium,13,8,802,1,1,24,6,3.58,0.92,200,242,7,19,11,13,19,12,7,7,15,1,3,19,7,0,0,0,0,2,0,6.4
+148,Tariq Garcia,T04,Lakeshore Wanderers,Apex Premier League,2024/25,DEF,29,Spain,17,16,1267,1,1,15,8,1.28,1.52,751,872,9,80,53,68,20,31,20,25,73,8,54,57,39,0,0,4,0,4,0,7.3
+288,Ivan Vargas,T04,Lakeshore Wanderers,Apex Premier League,2024/25,FWD,20,Portugal,15,9,906,4,1,32,16,4.32,1.49,229,288,14,38,29,9,23,10,2,2,26,1,4,21,13,0,0,0,0,0,0,6.8
+290,Aarav Fischer,T04,Lakeshore Wanderers,Apex Premier League,2024/25,GK,24,Nigeria,5,5,450,0,0,0,0,0.0,0.0,111,141,0,9,6,32,1,1,1,0,11,3,4,1,1,11,15,1,4,1,0,7.1
+17,Dante Tanaka,T05,Sunhill Athletic,Apex Premier League,2024/25,FWD,20,Belgium,9,6,550,3,0,18,12,2.28,0.33,134,189,12,12,10,8,10,2,1,2,13,0,1,19,10,0,0,0,0,1,0,6.6
+73,Henrik Novak,T05,Sunhill Athletic,Apex Premier League,2024/25,GK,27,Spain,17,17,1530,0,0,0,0,0.0,0.0,396,516,0,35,31,146,0,2,2,0,35,1,12,8,5,58,72,3,14,0,0,7.9
+74,Ethan Diallo,T05,Sunhill Athletic,Apex Premier League,2024/25,GK,24,Netherlands,11,10,928,0,0,0,0,0.0,0.0,184,267,1,9,7,96,0,2,2,2,16,1,9,2,1,24,40,0,16,1,0,5.9
+75,Felix Silva,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,28,Italy,16,15,1229,0,0,9,4,0.77,0.68,779,891,8,73,50,62,17,40,27,26,60,10,46,35,22,0,0,2,0,5,0,7.2
+76,Nikhil Muller,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,22,Japan,15,15,1316,0,1,11,3,1.05,1.23,818,931,13,90,63,61,15,30,17,22,79,10,48,44,27,0,0,2,0,4,0,7.0
+77,Mateo Weber,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,28,France,17,17,1363,2,0,11,4,0.9,0.41,831,963,8,83,60,80,17,39,30,20,81,10,59,50,28,0,0,3,0,2,0,7.3
+78,Theo Bianchi,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,27,Portugal,14,12,1082,1,0,8,1,0.8,0.42,652,765,7,57,39,52,17,22,14,17,59,14,40,39,24,0,0,2,0,2,0,6.8
+79,Nikhil Silva,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,21,Nigeria,10,5,563,0,0,1,1,0.06,0.3,306,381,3,22,15,30,12,15,7,8,37,7,16,18,10,0,0,1,0,3,0,6.0
+80,Omar Bianchi,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,23,Portugal,11,7,637,0,0,3,1,0.22,0.15,337,410,4,17,12,45,11,9,7,7,33,7,16,24,15,0,0,1,0,1,0,5.9
+82,Leon Fischer 2,T05,Sunhill Athletic,Apex Premier League,2024/25,MID,25,Spain,17,16,1382,2,6,46,19,6.05,6.8,965,1184,42,156,104,54,33,35,23,20,90,10,11,24,12,0,0,0,0,5,0,7.0
+83,Kai Kovac,T05,Sunhill Athletic,Apex Premier League,2024/25,MID,33,Morocco,16,13,1215,2,4,19,9,1.47,4.4,887,966,28,92,54,38,34,19,11,20,72,4,10,23,8,0,0,0,0,1,0,7.0
+84,Tariq Dubois,T05,Sunhill Athletic,Apex Premier League,2024/25,MID,23,Brazil,17,17,1438,4,1,30,13,3.02,1.59,902,1096,31,100,88,46,48,36,25,15,100,2,13,40,25,0,0,0,0,3,0,6.6
+85,Nikhil Bianchi,T05,Sunhill Athletic,Apex Premier League,2024/25,MID,21,Morocco,13,9,807,0,2,11,5,1.15,2.28,478,567,10,36,27,28,15,16,9,14,72,1,4,19,7,0,0,0,0,1,0,6.3
+87,Ethan Novak,T05,Sunhill Athletic,Apex Premier League,2024/25,FWD,22,Croatia,17,15,1300,5,4,56,24,10.74,5.56,393,474,21,55,36,12,21,12,8,3,28,5,4,37,17,0,0,0,0,0,0,7.3
+88,Diego Okafor,T05,Sunhill Athletic,Apex Premier League,2024/25,FWD,24,France,16,16,1324,7,1,57,25,8.12,1.17,388,496,20,68,41,16,22,11,9,1,29,2,3,33,9,0,0,0,0,3,0,7.1
+89,Arjun Rossi 2,T05,Sunhill Athletic,Apex Premier League,2024/25,FWD,20,Italy,14,9,854,3,2,11,8,1.31,1.98,242,314,9,31,20,10,20,11,8,1,24,1,1,21,6,0,0,0,0,3,0,6.7
+90,Julian Okafor,T05,Sunhill Athletic,Apex Premier League,2024/25,FWD,20,Belgium,10,6,547,3,0,12,6,1.59,0.2,148,182,5,10,7,4,9,1,1,2,8,0,4,19,10,0,0,0,0,1,0,6.6
+111,Yuki Mendes,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,21,Nigeria,18,16,1470,0,2,12,3,1.06,2.0,959,1132,15,99,61,76,26,36,20,29,78,14,48,51,27,0,0,3,0,3,0,7.0
+132,Henrik Reyes,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,26,Brazil,18,18,1489,0,1,14,4,1.21,1.27,951,1050,16,97,60,82,29,28,20,29,98,17,54,56,30,0,0,3,0,6,0,7.3
+166,Kai Nakamura,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,27,Belgium,16,15,1240,1,0,9,2,0.77,0.6,785,893,14,66,44,64,11,32,21,24,74,16,42,38,21,0,0,2,0,4,0,7.1
+186,Nikhil Almeida 2,T05,Sunhill Athletic,Apex Premier League,2024/25,DEF,29,Belgium,17,17,1345,1,0,8,5,0.67,0.81,785,943,10,77,50,64,32,38,21,21,72,14,43,53,35,0,0,2,0,5,0,6.7
+86,Felix Ferrari,T06,Crestwood Town,Apex Premier League,2024/25,MID,22,Argentina,14,9,873,2,2,11,6,1.1,2.45,531,610,19,55,40,38,16,21,15,18,57,7,10,26,16,0,0,0,0,0,0,7.0
+91,Tariq Sharma,T06,Crestwood Town,Apex Premier League,2024/25,GK,25,Belgium,18,17,1554,0,0,0,0,0.0,0.0,402,513,2,29,21,174,0,2,0,1,25,1,10,8,7,80,111,1,31,2,1,7.3
+92,Henrik Moreau,T06,Crestwood Town,Apex Premier League,2024/25,GK,33,India,7,7,630,0,0,0,0,0.0,0.0,145,186,0,9,6,72,0,1,1,1,9,0,3,2,1,2,3,2,1,1,0,6.9
+93,Jonas Garcia,T06,Crestwood Town,Apex Premier League,2024/25,DEF,22,Netherlands,17,17,1361,0,0,17,8,1.78,0.38,829,935,9,94,61,66,22,31,18,23,68,17,45,49,37,0,0,3,0,5,0,7.0
+94,Rafael Dubois,T06,Crestwood Town,Apex Premier League,2024/25,DEF,28,Nigeria,17,15,1212,0,1,13,6,0.81,1.48,702,871,13,71,55,60,12,33,20,37,72,13,48,47,34,0,0,2,0,3,0,7.1
+95,Leon Garcia,T06,Crestwood Town,Apex Premier League,2024/25,DEF,25,England,17,16,1374,1,0,11,4,1.0,0.51,739,852,15,77,48,64,18,27,16,26,74,21,50,39,28,0,0,3,0,4,0,7.0
+96,Bastian Muller,T06,Crestwood Town,Apex Premier League,2024/25,DEF,32,Spain,18,18,1368,0,1,14,5,1.05,1.39,751,878,8,70,43,74,21,52,34,30,83,15,40,42,27,0,0,3,0,5,0,7.3
+98,Dante Nakamura,T06,Crestwood Town,Apex Premier League,2024/25,DEF,34,Germany,13,10,902,0,0,3,1,0.17,0.33,503,559,3,28,18,30,11,28,16,12,57,10,28,20,16,0,0,2,0,3,0,6.8
+99,Diego Lindqvist,T06,Crestwood Town,Apex Premier League,2024/25,MID,29,Nigeria,16,15,1198,3,3,18,8,1.75,2.78,806,870,24,93,65,41,25,22,11,15,76,5,11,22,11,0,0,0,0,1,0,7.0
+100,Theo Rossi,T06,Crestwood Town,Apex Premier League,2024/25,MID,28,Belgium,17,17,1384,3,2,25,11,2.78,2.29,793,926,36,105,74,56,47,38,22,18,95,8,11,26,10,0,0,0,0,4,0,6.8
+101,Henrik Petrov,T06,Crestwood Town,Apex Premier League,2024/25,MID,26,Belgium,17,17,1347,4,1,25,14,2.45,1.43,821,994,34,106,85,49,26,34,25,21,86,13,16,23,12,0,0,0,0,4,0,6.8
+102,Marco Mendes 2,T06,Crestwood Town,Apex Premier League,2024/25,MID,23,Germany,18,16,1323,2,1,23,10,1.85,1.81,801,922,22,91,60,43,32,34,18,19,99,6,12,22,9,0,0,0,0,4,0,6.5
+103,Arjun Andersen,T06,Crestwood Town,Apex Premier League,2024/25,MID,26,France,11,5,538,0,0,16,6,1.47,0.26,325,370,7,34,24,17,6,23,13,7,41,2,4,13,6,0,0,0,0,2,0,6.3
+105,Arjun Costa,T06,Crestwood Town,Apex Premier League,2024/25,FWD,30,France,14,10,995,5,0,36,21,4.56,0.58,252,321,20,38,22,9,22,5,2,1,25,4,3,21,10,0,0,0,0,7,0,6.9
+106,Victor Diallo,T06,Crestwood Town,Apex Premier League,2024/25,FWD,33,Japan,17,16,1339,2,4,76,43,12.53,5.29,338,431,27,60,40,15,25,13,11,11,28,2,5,38,19,0,0,0,0,1,0,7.0
+107,Victor Patel,T06,Crestwood Town,Apex Premier League,2024/25,FWD,28,Portugal,12,7,654,3,1,29,13,3.72,1.4,167,218,11,21,14,9,17,8,6,3,20,0,4,15,8,0,0,0,0,1,0,6.7
+108,Felix Kovac,T06,Crestwood Town,Apex Premier League,2024/25,FWD,32,Germany,11,10,791,3,2,14,12,2.5,2.09,186,241,10,21,14,11,18,7,6,3,25,0,6,19,6,0,0,0,0,2,0,6.7
+284,Rohan Costa,T06,Crestwood Town,Apex Premier League,2024/25,MID,27,Portugal,11,7,714,0,2,19,10,1.6,2.78,458,503,13,43,24,31,26,16,7,5,40,7,6,12,3,0,0,0,0,1,0,6.5
+62,Hugo Kovac,T07,Stonegate City,Apex Premier League,2024/25,DEF,25,Portugal,10,5,512,1,0,4,3,0.29,0.2,234,285,1,14,9,23,6,11,7,11,42,3,29,26,15,0,0,2,0,1,0,6.9
+104,Hugo Costa,T07,Stonegate City,Apex Premier League,2024/25,MID,25,Netherlands,15,7,695,2,0,8,5,0.64,0.41,376,421,8,28,21,27,22,10,3,15,51,5,5,22,12,0,0,0,0,1,0,6.5
+109,Theo Mendes,T07,Stonegate City,Apex Premier League,2024/25,GK,24,Spain,15,15,1350,0,0,0,0,0.0,0.0,276,385,0,27,18,139,0,2,2,3,31,0,10,8,7,67,86,4,19,1,0,7.6
+110,Lucas Tanaka,T07,Stonegate City,Apex Premier League,2024/25,GK,30,Italy,7,7,630,0,0,0,0,0.0,0.0,132,184,0,9,7,72,0,2,2,2,11,0,1,2,2,26,35,2,9,1,0,7.1
+112,Diego Muller,T07,Stonegate City,Apex Premier League,2024/25,DEF,34,Netherlands,17,16,1234,0,0,10,3,0.82,0.47,658,750,10,67,46,73,22,37,22,21,56,9,54,43,26,0,0,5,0,4,0,7.3
+114,Arjun Lindqvist,T07,Stonegate City,Apex Premier League,2024/25,DEF,31,Morocco,15,15,1194,1,0,7,2,0.42,0.47,576,678,7,53,36,78,14,24,18,24,60,13,55,30,15,0,0,4,0,4,0,7.2
+115,Noah Santos,T07,Stonegate City,Apex Premier League,2024/25,DEF,28,Japan,9,6,574,1,0,2,2,0.16,0.27,242,292,0,21,13,29,10,16,9,10,31,4,28,19,9,0,0,2,0,1,0,6.9
+116,Tariq Mendes,T07,Stonegate City,Apex Premier League,2024/25,DEF,22,France,16,8,756,1,0,4,3,0.3,0.42,336,416,1,35,23,46,7,15,8,14,47,8,26,24,15,0,0,3,0,0,0,6.5
+119,Omar Ferrari,T07,Stonegate City,Apex Premier League,2024/25,MID,33,France,18,17,1532,1,2,30,8,3.61,1.88,872,1049,30,129,92,55,37,35,24,32,100,11,18,35,16,0,0,0,0,3,0,6.5
+120,Victor Rossi,T07,Stonegate City,Apex Premier League,2024/25,MID,21,Japan,16,13,1176,1,5,19,10,1.95,4.74,665,797,27,82,58,42,26,32,23,20,83,6,10,22,10,0,0,0,0,3,1,6.9
+121,Soren Fischer,T07,Stonegate City,Apex Premier League,2024/25,MID,31,Croatia,11,6,651,1,2,14,5,1.67,2.65,395,437,9,43,31,22,10,15,6,9,40,1,11,9,4,0,0,0,0,0,0,6.8
+122,Soren Patel 2,T07,Stonegate City,Apex Premier League,2024/25,MID,33,India,11,5,496,1,1,8,4,0.95,1.23,257,306,6,29,22,21,6,11,9,13,26,4,6,6,4,0,0,0,0,1,0,6.8
+123,Rohan Santos,T07,Stonegate City,Apex Premier League,2024/25,FWD,25,India,17,16,1266,5,6,54,26,8.34,6.77,278,351,31,43,25,18,17,11,8,6,28,2,0,34,17,0,0,0,0,4,0,7.5
+124,Ethan Okafor 2,T07,Stonegate City,Apex Premier League,2024/25,FWD,22,Morocco,18,17,1463,11,2,50,30,7.63,2.29,350,446,32,54,35,9,29,16,8,7,34,3,5,36,17,0,0,0,0,2,0,7.6
+125,Jonas Reyes 2,T07,Stonegate City,Apex Premier League,2024/25,FWD,25,India,12,7,729,2,0,28,13,4.69,0.35,153,192,12,24,18,11,10,8,3,7,19,1,1,13,7,0,0,0,0,2,0,6.5
+140,Dante Ferrari 2,T07,Stonegate City,Apex Premier League,2024/25,MID,32,Morocco,10,6,588,0,2,5,2,0.53,2.52,278,338,7,27,19,28,12,12,8,7,28,6,9,14,7,0,0,0,0,0,0,6.3
+128,Mateo Vargas,T08,Valley Albion,Apex Premier League,2024/25,GK,34,Belgium,7,7,630,0,0,0,0,0.0,0.0,132,171,1,4,3,76,0,0,0,1,14,0,1,1,0,79,106,3,27,0,0,7.5
+129,Leon Almeida,T08,Valley Albion,Apex Premier League,2024/25,DEF,29,Croatia,16,13,1158,0,1,4,1,0.32,1.83,522,653,6,49,31,58,16,33,18,27,51,19,47,38,20,0,0,2,0,3,0,6.8
+130,Felix Ferrari 2,T08,Valley Albion,Apex Premier League,2024/25,DEF,30,England,16,16,1297,0,0,9,2,0.6,0.75,634,770,9,60,45,71,21,34,24,32,68,13,60,45,37,0,0,2,0,4,0,7.1
+131,Noah Reyes,T08,Valley Albion,Apex Premier League,2024/25,DEF,32,Japan,17,16,1267,1,0,10,4,0.9,0.55,567,683,1,55,36,60,24,29,12,29,73,16,43,54,28,0,0,2,0,6,0,6.7
+133,Tariq Nakamura,T08,Valley Albion,Apex Premier League,2024/25,DEF,31,India,11,7,693,0,0,5,3,0.3,0.16,280,326,2,16,11,40,14,13,10,14,39,7,27,25,14,0,0,1,0,1,0,6.6
+135,Victor Almeida 2,T08,Valley Albion,Apex Premier League,2024/25,MID,21,England,16,16,1379,1,2,24,11,1.94,2.52,828,950,22,96,74,44,24,37,22,26,100,10,12,30,14,0,0,0,0,4,0,6.6
+137,Omar Dubois,T08,Valley Albion,Apex Premier League,2024/25,MID,22,Portugal,16,15,1308,2,4,27,8,2.17,4.34,823,895,35,77,50,61,29,34,20,21,58,9,18,32,22,0,0,0,0,1,0,7.2
+138,Dante Tanaka 2,T08,Valley Albion,Apex Premier League,2024/25,MID,33,England,17,16,1276,4,1,32,14,4.08,1.18,787,852,35,115,85,64,37,40,28,25,72,6,19,17,6,0,0,0,0,2,0,7.4
+139,Kieran Garcia,T08,Valley Albion,Apex Premier League,2024/25,MID,20,England,13,8,748,2,0,15,6,1.36,0.39,449,504,13,43,30,36,23,15,9,14,50,2,9,7,4,0,0,0,0,2,0,6.7
+141,Leon Almeida 2,T08,Valley Albion,Apex Premier League,2024/25,FWD,20,Germany,15,14,1194,3,3,63,31,7.7,3.5,307,389,15,47,28,11,23,16,7,12,28,2,6,26,9,0,0,0,0,0,0,6.8
+142,Henrik Nakamura,T08,Valley Albion,Apex Premier League,2024/25,FWD,31,Spain,15,14,1204,5,3,56,24,8.49,3.8,316,378,26,47,30,9,24,8,6,5,34,1,5,30,13,0,0,0,0,3,0,7.3
+143,Dante Almeida,T08,Valley Albion,Apex Premier League,2024/25,FWD,20,Portugal,13,5,605,1,0,15,10,1.74,0.17,134,164,5,14,11,7,11,5,4,1,12,1,1,18,8,0,0,0,0,0,0,6.2
+144,Kai Rossi,T08,Valley Albion,Apex Premier League,2024/25,FWD,27,Japan,12,5,540,2,0,23,10,3.7,0.24,126,170,5,19,12,8,13,5,4,3,19,1,1,13,6,0,0,0,0,0,0,6.2
+184,Julian Novak,T08,Valley Albion,Apex Premier League,2024/25,DEF,27,France,18,18,1390,1,2,16,4,1.48,2.24,713,825,9,99,56,69,21,46,27,23,83,14,51,50,28,0,0,3,0,3,0,7.3
+53,Soren Vargas,T09,Harbor City,Apex Premier League,2024/25,FWD,31,Morocco,11,5,504,2,1,5,3,0.91,1.0,133,170,7,12,9,6,8,1,1,1,12,0,2,12,9,0,0,0,0,0,0,6.6
+145,Jonas Mendes,T09,Harbor City,Apex Premier League,2024/25,GK,32,Spain,17,17,1530,0,0,0,0,0.0,0.0,352,478,1,33,20,147,3,1,1,3,32,1,15,10,9,37,51,1,14,0,0,7.2
+146,Dante Vargas,T09,Harbor City,Apex Premier League,2024/25,GK,22,England,10,9,836,0,0,0,0,0.0,0.0,158,232,0,10,5,93,0,0,0,1,20,1,5,5,4,25,35,1,10,0,0,6.7
+147,Noah Sharma 2,T09,Harbor City,Apex Premier League,2024/25,DEF,34,Netherlands,18,16,1475,0,0,5,1,0.47,0.51,772,887,10,68,40,82,28,47,21,30,96,11,61,53,34,0,0,2,0,7,0,7.1
+149,Rafael Petrov,T09,Harbor City,Apex Premier League,2024/25,DEF,30,Portugal,16,15,1336,0,0,15,7,1.25,0.47,777,875,9,63,44,65,22,30,17,30,76,16,53,46,32,0,0,2,0,6,0,7.1
+152,Bastian Ferrari,T09,Harbor City,Apex Premier League,2024/25,DEF,22,Portugal,10,7,629,0,1,3,2,0.19,1.41,312,346,9,27,16,32,12,22,15,9,28,10,27,23,14,0,0,1,0,0,0,7.1
+153,Jonas Novak,T09,Harbor City,Apex Premier League,2024/25,MID,28,Portugal,17,15,1194,1,3,23,8,1.91,3.31,768,892,29,111,88,47,35,36,18,22,65,1,18,25,14,0,0,0,0,2,0,6.8
+154,Omar Kovac,T09,Harbor City,Apex Premier League,2024/25,MID,34,Portugal,18,16,1360,4,2,35,11,3.08,3.07,864,937,30,114,95,50,32,42,24,23,90,11,20,33,13,0,0,0,0,2,1,7.2
+157,Noah Novak,T09,Harbor City,Apex Premier League,2024/25,MID,26,Nigeria,10,4,493,2,0,9,6,0.71,0.26,295,334,9,29,22,24,14,13,6,10,29,2,1,10,8,0,0,0,0,2,0,6.8
+158,Ivan Mendes,T09,Harbor City,Apex Premier League,2024/25,MID,26,Morocco,12,8,777,0,0,9,1,0.97,0.48,430,491,7,28,19,35,17,19,12,5,55,2,7,21,10,0,0,0,0,2,0,6.0
+159,Nikhil Dubois,T09,Harbor City,Apex Premier League,2024/25,FWD,28,Morocco,17,16,1266,5,2,60,31,9.53,3.12,325,383,19,48,33,15,27,20,13,2,35,3,7,35,12,0,0,0,0,0,0,7.1
+161,Elias Dubois,T09,Harbor City,Apex Premier League,2024/25,FWD,28,Spain,10,5,511,1,1,14,5,1.94,0.87,115,147,9,16,11,5,12,3,2,6,11,2,2,13,7,0,0,0,0,0,0,6.4
+175,Ivan Novak,T09,Harbor City,Apex Premier League,2024/25,MID,30,India,12,5,521,0,0,7,3,0.66,0.27,294,331,9,21,14,19,14,10,7,7,25,3,6,7,5,0,0,0,0,0,0,6.3
+227,Bastian Diallo,T09,Harbor City,Apex Premier League,2024/25,MID,31,Morocco,16,16,1247,1,2,12,3,1.17,1.99,699,838,21,80,54,49,30,28,15,18,80,8,13,29,10,0,0,0,0,3,0,6.4
+127,Aarav Andersen,T10,Ironvale Rovers,Apex Premier League,2024/25,GK,25,France,15,15,1350,0,0,0,0,0.0,0.0,285,391,1,32,22,142,0,0,0,1,33,1,10,8,7,40,53,2,13,0,0,7.4
+163,Aarav Novak,T10,Ironvale Rovers,Apex Premier League,2024/25,GK,31,Germany,13,13,1170,0,0,0,0,0.0,0.0,219,306,2,25,15,124,0,1,0,1,17,0,8,9,8,28,35,1,7,2,0,7.4
+164,Julian Reyes,T10,Ironvale Rovers,Apex Premier League,2024/25,GK,29,Netherlands,6,5,478,0,0,0,0,0.0,0.0,98,137,0,12,7,47,0,0,0,3,7,0,1,1,1,12,15,0,3,1,0,7.1
+165,Yuki Moreau,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,31,Belgium,16,15,1348,1,1,11,7,0.7,1.77,681,801,8,72,40,83,23,28,17,29,73,19,67,55,26,0,0,2,0,6,0,7.2
+167,Leon Bianchi,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,24,Germany,17,14,1130,0,0,8,2,0.69,0.32,555,671,2,47,27,57,15,22,14,21,71,18,52,36,19,0,0,2,0,2,0,6.7
+168,Samuel Andersen,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,21,England,14,12,1047,0,1,8,2,0.69,1.41,552,652,9,69,45,54,16,23,15,24,58,7,39,38,17,0,0,2,0,2,0,6.9
+169,Bastian Almeida,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,20,Belgium,12,8,732,0,0,4,2,0.36,0.39,330,416,1,26,18,32,8,16,12,18,44,3,38,30,12,0,0,1,0,2,0,6.7
+170,Jonas Patel,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,22,Netherlands,12,4,558,0,0,5,2,0.33,0.26,289,346,4,19,13,24,10,14,8,13,36,5,23,27,14,0,0,1,0,1,0,6.5
+171,Lucas Vargas,T10,Ironvale Rovers,Apex Premier League,2024/25,MID,20,Croatia,17,17,1480,1,0,22,6,2.27,0.73,795,920,30,62,42,67,29,44,27,23,70,12,23,34,16,0,0,0,0,5,0,6.5
+172,Soren Almeida,T10,Ironvale Rovers,Apex Premier League,2024/25,MID,25,Portugal,16,15,1276,4,1,38,17,3.31,1.15,791,917,26,96,65,52,28,27,20,30,76,13,14,29,11,0,0,0,0,1,0,6.9
+173,Omar Ferrari 2,T10,Ironvale Rovers,Apex Premier League,2024/25,MID,21,Japan,17,17,1294,0,0,11,7,1.11,0.32,587,709,13,55,44,54,29,30,16,20,76,11,9,34,18,0,0,0,0,5,0,5.9
+174,Tariq Diallo,T10,Ironvale Rovers,Apex Premier League,2024/25,MID,34,Spain,14,13,1153,2,6,22,8,2.07,6.42,691,813,25,80,45,42,22,25,12,23,80,6,18,20,12,0,0,0,0,2,0,7.1
+176,Theo Costa,T10,Ironvale Rovers,Apex Premier League,2024/25,MID,29,Croatia,14,10,905,1,0,14,7,1.08,0.32,448,517,10,44,35,45,20,21,13,10,49,2,11,16,7,0,0,0,0,3,0,6.3
+177,Marco Tanaka,T10,Ironvale Rovers,Apex Premier League,2024/25,FWD,27,India,15,13,1113,6,1,47,22,6.92,1.54,275,356,19,45,32,16,18,13,8,4,31,2,3,31,13,0,0,0,0,1,0,7.0
+178,Soren Okafor,T10,Ironvale Rovers,Apex Premier League,2024/25,FWD,32,Portugal,18,17,1502,6,4,72,42,9.59,4.67,394,481,36,49,32,22,33,8,6,3,41,3,3,43,20,0,0,0,0,0,0,7.5
+179,Yuki Khan,T10,Ironvale Rovers,Apex Premier League,2024/25,FWD,32,Germany,5,2,262,1,1,10,7,1.57,0.84,62,77,4,4,3,7,8,6,5,1,6,1,0,8,6,0,0,0,0,0,0,6.7
+180,Rohan Rossi,T10,Ironvale Rovers,Apex Premier League,2024/25,FWD,26,Netherlands,13,5,682,0,1,13,7,1.67,1.49,165,202,7,12,8,10,11,8,5,2,18,1,4,21,9,0,0,0,0,1,0,6.2
+293,Hugo Costa 2,T10,Ironvale Rovers,Apex Premier League,2024/25,DEF,25,Argentina,17,15,1183,0,1,11,4,0.85,1.21,602,700,12,55,35,53,23,28,19,30,61,18,51,48,30,0,0,2,0,3,0,7.2
+38,Dante Ferrari,T11,Vanguard Sporting,Continental Division,2024/25,GK,22,Italy,9,8,752,0,0,0,0,0.0,0.0,152,205,0,8,5,88,0,0,0,0,6,0,7,6,5,30,44,0,14,0,0,6.5
+81,Theo Ferrari,T11,Vanguard Sporting,Continental Division,2024/25,MID,33,Croatia,13,12,1057,2,4,21,10,2.2,3.31,869,941,45,114,78,40,14,27,19,12,58,6,9,21,8,0,0,0,0,2,0,7.6
+155,Arjun Moreau,T11,Vanguard Sporting,Continental Division,2024/25,MID,26,Japan,13,13,1151,3,4,37,15,3.61,4.66,936,1049,49,162,109,48,26,18,12,9,69,6,10,25,9,0,0,0,0,3,0,7.3
+181,Ethan Muller,T11,Vanguard Sporting,Continental Division,2024/25,GK,31,Belgium,13,13,1170,0,0,0,0,0.0,0.0,319,436,1,16,9,133,0,0,0,0,15,0,6,9,8,30,43,1,13,0,0,6.9
+185,Soren Andersen,T11,Vanguard Sporting,Continental Division,2024/25,DEF,21,England,12,12,1026,0,1,7,4,0.67,1.73,531,677,3,43,28,54,7,17,11,19,63,11,43,41,25,0,0,1,0,4,0,6.4
+187,Ivan Kovac,T11,Vanguard Sporting,Continental Division,2024/25,DEF,31,India,9,4,454,0,0,2,0,0.13,0.17,229,284,2,16,9,25,5,6,4,11,29,2,13,18,10,0,0,0,0,0,0,6.0
+188,Soren Costa,T11,Vanguard Sporting,Continental Division,2024/25,DEF,28,India,10,4,469,0,0,2,0,0.19,0.23,272,334,2,14,9,20,6,7,5,5,22,9,13,16,9,0,0,0,0,1,0,5.7
+189,Kieran Almeida,T11,Vanguard Sporting,Continental Division,2024/25,MID,27,Brazil,14,14,1068,2,0,15,7,1.3,0.55,877,967,20,111,80,45,28,20,18,16,75,5,12,23,9,0,0,0,0,4,0,6.7
+191,Ethan Ferrari,T11,Vanguard Sporting,Continental Division,2024/25,MID,32,Spain,13,13,1073,2,4,19,10,2.26,4.96,713,828,26,68,58,39,28,22,12,8,71,2,14,19,11,0,0,0,0,2,0,6.9
+192,Diego Andersen,T11,Vanguard Sporting,Continental Division,2024/25,MID,27,Belgium,12,11,919,2,2,21,11,1.71,1.68,621,728,16,74,50,42,17,16,10,16,55,3,7,19,6,0,0,0,0,2,0,6.7
+193,Mateo Fischer,T11,Vanguard Sporting,Continental Division,2024/25,MID,33,Morocco,8,4,381,0,1,5,0,0.53,1.09,271,308,11,30,20,11,11,9,5,3,29,1,5,10,6,0,0,0,0,0,0,6.7
+194,Samuel Okafor,T11,Vanguard Sporting,Continental Division,2024/25,MID,25,England,8,6,515,0,0,8,3,0.69,0.18,363,434,11,41,31,21,8,13,9,9,42,3,8,9,2,0,0,0,0,3,1,6.4
+195,Omar Silva,T11,Vanguard Sporting,Continental Division,2024/25,FWD,33,Nigeria,13,12,961,3,1,41,16,8.07,1.31,310,371,19,40,27,9,14,9,3,2,33,2,2,31,16,0,0,0,0,3,0,6.9
+196,Ivan Novak 2,T11,Vanguard Sporting,Continental Division,2024/25,FWD,28,France,13,11,1013,10,4,34,21,4.17,4.79,285,373,18,45,32,9,35,4,2,2,29,1,5,19,9,0,0,0,0,1,0,7.8
+198,Soren Weber,T11,Vanguard Sporting,Continental Division,2024/25,FWD,29,Belgium,9,6,578,4,1,20,12,2.44,1.36,171,224,4,25,21,7,8,7,5,1,21,0,2,8,4,0,0,0,0,0,0,6.8
+11,Kieran Vargas,T12,Westport Rangers,Continental Division,2024/25,MID,34,Argentina,12,10,888,4,2,16,7,1.66,2.23,681,781,22,87,59,29,26,20,11,10,55,4,7,21,12,0,0,0,0,5,0,7.1
+20,Omar Rossi,T12,Westport Rangers,Continental Division,2024/25,GK,30,Portugal,6,5,473,0,0,0,0,0.0,0.0,113,165,0,15,8,64,1,0,0,0,7,0,4,3,2,22,29,3,7,0,0,7.3
+156,Kai Rossi 2,T12,Westport Rangers,Continental Division,2024/25,MID,22,Morocco,13,12,1046,1,0,32,9,3.51,0.45,861,950,20,118,98,50,23,24,13,17,56,4,7,26,10,0,0,0,0,0,0,6.5
+183,Omar Nakamura,T12,Westport Rangers,Continental Division,2024/25,DEF,20,Morocco,13,11,1025,2,0,12,4,0.83,0.25,614,766,8,53,39,53,8,23,9,8,66,5,37,36,18,0,0,6,0,3,0,6.7
+197,Ivan Santos,T12,Westport Rangers,Continental Division,2024/25,FWD,30,France,8,4,386,0,1,6,2,0.71,1.39,103,130,5,5,3,6,7,2,2,2,13,1,0,6,4,0,0,0,0,1,0,6.2
+199,Henrik Lindqvist 2,T12,Westport Rangers,Continental Division,2024/25,GK,33,Nigeria,13,13,1170,0,0,0,0,0.0,0.0,256,361,2,13,7,120,0,0,0,2,34,0,6,6,6,28,37,3,9,0,0,7.3
+200,Leon Diallo,T12,Westport Rangers,Continental Division,2024/25,GK,31,Nigeria,7,6,558,0,0,0,0,0.0,0.0,130,183,0,7,4,60,0,0,0,1,9,0,7,4,4,14,19,1,5,0,0,6.9
+201,Noah Rossi,T12,Westport Rangers,Continental Division,2024/25,DEF,30,Netherlands,14,14,1064,0,0,11,6,0.65,0.24,640,798,4,52,33,45,23,23,17,16,68,9,42,38,23,0,0,6,0,2,0,6.9
+202,Rohan Khan,T12,Westport Rangers,Continental Division,2024/25,DEF,29,Morocco,13,13,1018,0,0,10,2,0.94,0.68,636,781,12,71,43,61,15,19,12,9,72,11,42,33,24,0,0,6,0,2,0,6.8
+203,Kai Weber,T12,Westport Rangers,Continental Division,2024/25,DEF,24,France,11,10,794,0,0,10,6,0.75,0.23,488,610,7,55,36,33,8,22,11,17,44,6,27,19,9,0,0,4,0,0,0,6.7
+204,Henrik Vargas,T12,Westport Rangers,Continental Division,2024/25,DEF,25,Nigeria,13,12,972,1,0,3,3,0.18,0.55,564,676,2,40,27,48,11,23,14,16,62,8,30,41,21,0,0,5,0,5,0,6.9
+205,Leon Garcia 2,T12,Westport Rangers,Continental Division,2024/25,DEF,31,Netherlands,6,5,450,0,0,3,1,0.21,0.23,255,313,2,20,11,22,6,12,6,4,22,5,13,16,11,0,0,2,0,2,0,6.2
+206,Bastian Weber,T12,Westport Rangers,Continental Division,2024/25,DEF,26,Belgium,10,8,741,0,1,4,1,0.24,1.63,442,514,5,19,15,47,11,20,11,19,44,5,31,26,16,0,0,4,0,0,0,7.4
+207,Omar Fischer,T12,Westport Rangers,Continental Division,2024/25,MID,31,Spain,13,13,1064,1,4,32,11,3.1,5.59,859,997,32,115,89,52,17,13,10,17,61,3,8,17,9,0,0,0,0,6,0,6.9
+208,Rafael Khan,T12,Westport Rangers,Continental Division,2024/25,MID,32,Italy,12,10,898,0,1,20,9,1.59,1.31,711,762,23,86,59,26,21,22,15,9,67,2,9,18,12,0,0,0,0,1,0,6.7
+209,Arjun Almeida,T12,Westport Rangers,Continental Division,2024/25,MID,20,Germany,11,11,896,1,0,18,9,2.07,0.28,614,716,16,67,49,32,23,15,9,8,52,5,7,18,8,0,0,0,0,4,0,6.2
+210,Yuki Garcia,T12,Westport Rangers,Continental Division,2024/25,MID,21,Argentina,12,12,1063,1,3,28,10,2.43,3.64,769,914,22,85,54,35,24,24,18,12,61,3,10,20,11,0,0,0,0,0,0,6.6
+211,Theo Sharma,T12,Westport Rangers,Continental Division,2024/25,MID,31,Nigeria,7,2,278,0,0,2,1,0.21,0.18,177,207,4,11,9,12,9,8,6,3,20,2,1,4,0,0,0,0,0,1,0,6.2
+212,Theo Vargas 2,T12,Westport Rangers,Continental Division,2024/25,MID,32,Argentina,9,7,618,0,0,10,3,1.04,0.19,443,486,14,39,32,24,12,9,6,10,49,5,8,17,6,0,0,0,0,0,0,6.5
+213,Kieran Dubois,T12,Westport Rangers,Continental Division,2024/25,FWD,29,Spain,13,13,1025,6,2,35,19,5.65,2.52,314,377,13,33,19,11,12,8,8,6,17,1,2,33,18,0,0,0,0,1,0,7.2
+214,Arjun Silva,T12,Westport Rangers,Continental Division,2024/25,FWD,27,Morocco,13,11,970,3,0,30,14,4.89,0.25,307,409,20,39,27,14,22,4,2,4,34,0,4,20,8,0,0,0,0,0,0,6.6
+215,Tariq Silva,T12,Westport Rangers,Continental Division,2024/25,FWD,26,India,8,4,430,0,1,10,4,1.77,1.13,117,150,4,13,8,4,6,5,5,4,14,1,1,16,9,0,0,0,0,0,0,6.1
+216,Aarav Kovac,T12,Westport Rangers,Continental Division,2024/25,FWD,23,Germany,10,5,473,2,0,8,4,1.06,0.31,124,160,6,13,9,6,11,3,2,1,19,0,0,9,5,0,0,0,0,2,0,6.4
+8,Soren Patel,T13,Kestrel Athletic,Continental Division,2024/25,DEF,34,Spain,8,4,470,1,1,3,2,0.21,1.17,237,279,2,19,11,27,8,15,11,8,32,5,14,11,7,0,0,2,0,2,0,7.1
+61,Kai Moreau,T13,Kestrel Athletic,Continental Division,2024/25,DEF,24,Netherlands,8,4,406,1,0,2,1,0.15,0.12,220,262,1,15,9,21,7,10,8,8,24,2,17,14,10,0,0,2,0,1,0,7.0
+217,Tariq Patel,T13,Kestrel Athletic,Continental Division,2024/25,GK,32,India,14,14,1260,0,0,0,0,0.0,0.0,327,414,1,21,13,141,0,1,0,2,27,1,6,7,6,24,32,2,8,0,0,7.5
+218,Soren Ferrari,T13,Kestrel Athletic,Continental Division,2024/25,GK,25,Portugal,5,5,450,0,0,0,0,0.0,0.0,88,126,0,7,4,43,0,0,0,0,10,0,1,1,1,12,18,0,6,1,0,6.2
+219,Jonas Petrov,T13,Kestrel Athletic,Continental Division,2024/25,DEF,22,Belgium,13,12,943,0,0,6,0,0.61,0.59,534,637,7,62,38,46,15,30,19,18,49,11,33,31,17,0,0,4,0,1,0,7.0
+220,Marco Patel,T13,Kestrel Athletic,Continental Division,2024/25,DEF,30,Portugal,13,12,1043,0,2,12,3,0.88,2.01,651,719,14,62,48,52,13,29,15,23,55,11,36,31,24,0,0,5,0,6,0,7.6
+221,Jonas Weber,T13,Kestrel Athletic,Continental Division,2024/25,DEF,24,Nigeria,11,7,615,0,2,3,2,0.2,2.07,360,417,3,31,19,34,10,13,9,5,40,10,25,29,16,0,0,3,0,2,0,6.9
+222,Jonas Rossi 2,T13,Kestrel Athletic,Continental Division,2024/25,DEF,28,Spain,13,11,1019,0,3,12,2,1.06,4.34,584,670,6,40,26,49,19,35,19,16,59,9,39,33,19,0,0,5,0,0,0,7.5
+223,Lucas Costa,T13,Kestrel Athletic,Continental Division,2024/25,DEF,33,Netherlands,9,7,601,1,1,3,1,0.28,1.16,340,406,3,26,16,31,5,14,7,15,37,9,21,23,14,0,0,3,0,2,1,7.1
+224,Hugo Rossi 2,T13,Kestrel Athletic,Continental Division,2024/25,DEF,25,Spain,10,4,479,0,0,2,1,0.14,0.15,235,271,0,16,9,31,14,15,6,7,22,9,19,16,8,0,0,2,0,2,0,6.5
+225,Hugo Tanaka,T13,Kestrel Athletic,Continental Division,2024/25,MID,20,Italy,13,11,1030,1,2,19,8,1.79,2.04,665,766,17,87,62,41,23,25,17,15,58,2,10,19,9,0,0,0,0,3,0,6.6
+228,Henrik Santos,T13,Kestrel Athletic,Continental Division,2024/25,MID,33,Argentina,13,11,918,0,3,6,4,0.5,2.33,570,679,18,66,53,40,23,23,14,14,70,7,6,21,10,0,0,0,0,2,0,6.5
+229,Jonas Patel 2,T13,Kestrel Athletic,Continental Division,2024/25,MID,33,Croatia,10,7,596,1,0,7,4,0.64,0.25,385,431,12,32,26,20,13,10,5,8,43,2,7,11,6,0,0,0,0,0,0,6.5
+231,Mateo Novak,T13,Kestrel Athletic,Continental Division,2024/25,FWD,23,Belgium,14,14,1178,11,3,57,32,11.29,4.38,364,444,37,45,28,15,24,17,11,3,33,2,2,33,14,0,0,0,0,2,0,8.0
+232,Julian Okafor 2,T13,Kestrel Athletic,Continental Division,2024/25,FWD,33,Argentina,14,14,1142,6,1,63,30,8.41,1.47,307,385,23,46,31,14,22,9,5,2,27,1,4,24,7,0,0,0,0,2,0,7.1
+233,Lucas Khan,T13,Kestrel Athletic,Continental Division,2024/25,FWD,31,Germany,9,7,611,3,0,17,8,2.18,0.16,148,189,6,19,12,8,6,3,1,4,20,3,2,17,9,0,0,0,0,0,0,6.5
+234,Rohan Reyes,T13,Kestrel Athletic,Continental Division,2024/25,FWD,27,Belgium,8,4,383,1,1,17,8,2.62,1.03,123,145,2,13,8,5,7,3,3,0,4,2,0,6,1,0,0,0,0,1,0,6.4
+307,Kai Almeida,T13,Kestrel Athletic,Continental Division,2024/25,GK,28,Argentina,12,12,1080,0,0,0,0,0.0,0.0,248,341,1,17,12,98,0,0,0,2,26,0,12,6,4,23,30,4,7,1,0,7.5
+126,Julian Khan,T14,Highland Stars,Continental Division,2024/25,FWD,34,Morocco,8,5,516,1,1,11,6,1.89,1.21,145,178,1,12,8,6,9,7,7,1,14,1,1,15,7,0,0,0,0,0,0,6.2
+235,Diego Kovac,T14,Highland Stars,Continental Division,2024/25,GK,32,Germany,12,12,1080,0,0,0,0,0.0,0.0,240,317,0,17,13,108,0,1,1,1,17,0,7,5,3,28,40,4,12,0,0,7.2
+236,Leon Bianchi 2,T14,Highland Stars,Continental Division,2024/25,GK,22,Netherlands,4,4,360,0,0,0,0,0.0,0.0,75,105,0,8,5,30,0,1,0,0,13,0,2,5,3,31,42,0,11,0,0,6.6
+237,Ethan Muller 2,T14,Highland Stars,Continental Division,2024/25,DEF,29,Portugal,13,11,978,0,1,8,2,0.63,1.6,530,635,8,56,42,54,18,18,13,19,54,10,36,48,30,0,0,3,0,4,0,6.9
+238,Victor Moreau,T14,Highland Stars,Continental Division,2024/25,DEF,26,Morocco,14,13,1068,1,0,15,5,1.37,0.65,608,714,16,69,49,56,20,22,15,18,49,5,43,33,20,0,0,3,0,3,1,6.9
+239,Yuki Diallo 2,T14,Highland Stars,Continental Division,2024/25,DEF,21,India,11,11,929,1,0,9,4,0.63,0.32,510,596,1,48,30,49,18,26,18,20,54,5,27,35,23,0,0,3,0,5,0,7.1
+240,Lucas Dubois,T14,Highland Stars,Continental Division,2024/25,DEF,20,Italy,12,11,911,1,1,11,4,0.88,1.27,455,576,4,52,39,58,22,17,10,22,56,10,33,33,20,0,0,3,0,2,0,6.8
+241,Omar Moreau,T14,Highland Stars,Continental Division,2024/25,DEF,24,India,10,3,368,0,0,3,2,0.19,0.11,189,221,1,17,12,17,4,8,4,8,18,6,16,11,10,0,0,1,0,2,0,6.5
+242,Nikhil Rossi,T14,Highland Stars,Continental Division,2024/25,DEF,25,Nigeria,8,4,383,0,0,2,2,0.18,0.21,177,220,4,10,8,20,8,4,2,7,21,4,15,9,6,0,0,1,0,2,0,6.0
+243,Bastian Sharma,T14,Highland Stars,Continental Division,2024/25,MID,23,Portugal,14,12,997,2,5,19,6,1.6,4.73,703,759,30,78,56,43,22,32,24,14,76,3,13,20,7,0,0,0,0,3,0,7.6
+244,Felix Fischer,T14,Highland Stars,Continental Division,2024/25,MID,26,Germany,11,11,956,1,2,22,10,1.84,2.7,658,744,29,83,64,37,23,14,8,9,66,9,12,24,11,0,0,0,0,1,0,6.8
+245,Leon Rossi 2,T14,Highland Stars,Continental Division,2024/25,MID,32,Portugal,12,12,923,2,2,14,4,1.23,1.93,567,669,19,86,63,41,29,26,15,15,64,6,9,15,11,0,0,0,0,1,0,6.8
+246,Kai Moreau 2,T14,Highland Stars,Continental Division,2024/25,MID,27,Brazil,13,13,1074,2,1,16,5,1.82,1.65,653,758,13,69,47,32,28,24,14,20,69,7,9,18,8,0,0,0,0,1,0,6.5
+247,Ivan Reyes,T14,Highland Stars,Continental Division,2024/25,MID,31,Italy,10,6,596,0,0,3,2,0.34,0.25,348,416,6,24,16,21,10,14,9,5,40,4,4,10,3,0,0,0,0,1,0,5.9
+248,Tariq Santos,T14,Highland Stars,Continental Division,2024/25,MID,24,Germany,7,3,364,1,0,1,1,0.09,0.11,227,275,6,11,8,12,4,12,8,0,16,3,6,12,6,0,0,0,0,1,0,6.4
+249,Kieran Andersen,T14,Highland Stars,Continental Division,2024/25,FWD,30,Belgium,12,12,946,3,1,57,27,7.71,1.46,257,325,25,46,28,18,12,7,2,6,37,1,4,18,4,0,0,0,0,1,0,6.9
+250,Theo Patel,T14,Highland Stars,Continental Division,2024/25,FWD,33,Germany,13,13,1093,7,3,41,23,5.56,4.57,273,356,22,33,21,12,14,8,7,3,25,2,5,29,12,0,0,0,0,2,0,7.3
+251,Felix Reyes 2,T14,Highland Stars,Continental Division,2024/25,FWD,30,Belgium,7,2,296,1,0,3,2,0.51,0.15,78,96,0,12,9,5,8,2,2,2,7,1,1,8,2,0,0,0,0,0,0,6.1
+292,Diego Diallo,T14,Highland Stars,Continental Division,2024/25,DEF,27,Netherlands,14,14,1209,1,0,10,5,0.64,0.29,670,779,10,70,42,64,16,34,23,26,74,11,56,48,28,0,0,4,0,2,0,7.5
+253,Noah Silva,T15,Oakridge FC,Continental Division,2024/25,GK,22,Croatia,14,14,1260,0,0,0,0,0.0,0.0,320,418,1,25,16,137,0,0,0,2,23,1,11,3,1,54,68,1,14,2,0,7.6
+254,Elias Rossi,T15,Oakridge FC,Continental Division,2024/25,GK,29,Japan,6,4,416,0,0,0,0,0.0,0.0,90,119,0,10,6,42,0,1,1,0,9,1,5,4,3,8,12,1,4,0,0,6.6
+255,Noah Khan,T15,Oakridge FC,Continental Division,2024/25,DEF,28,Germany,14,14,1120,0,1,4,0,0.36,1.66,607,690,2,52,33,58,14,38,27,40,63,7,54,42,22,0,0,2,0,2,0,7.8
+256,Felix Silva 2,T15,Oakridge FC,Continental Division,2024/25,DEF,32,Brazil,13,11,925,0,1,8,3,0.54,1.16,513,601,4,68,54,58,22,22,13,24,52,6,37,29,19,0,0,1,0,4,0,6.9
+257,Arjun Okafor 2,T15,Oakridge FC,Continental Division,2024/25,DEF,31,Croatia,12,12,942,0,0,12,2,1.08,0.61,460,546,5,48,32,52,9,20,11,16,53,8,32,37,23,0,0,1,0,3,0,6.4
+258,Leon Santos,T15,Oakridge FC,Continental Division,2024/25,DEF,33,Germany,12,9,784,0,0,1,0,0.1,0.26,399,499,4,36,24,47,10,25,19,15,47,5,35,33,16,0,0,1,0,2,0,6.7
+259,Henrik Ferrari,T15,Oakridge FC,Continental Division,2024/25,DEF,34,Croatia,7,4,389,0,0,2,0,0.13,0.21,189,244,2,19,14,24,5,5,4,6,17,8,9,12,7,0,0,1,0,1,0,5.8
+260,Theo Bianchi 2,T15,Oakridge FC,Continental Division,2024/25,DEF,24,France,9,2,317,0,0,6,1,0.57,0.15,159,193,0,16,11,26,2,8,4,8,22,8,11,11,6,0,0,1,0,2,0,6.4
+261,Kai Ferrari,T15,Oakridge FC,Continental Division,2024/25,MID,23,Brazil,14,12,1004,2,1,24,10,2.75,1.79,653,765,25,101,71,40,17,21,14,14,71,4,5,15,8,0,0,0,0,1,0,6.7
+262,Rohan Novak 2,T15,Oakridge FC,Continental Division,2024/25,MID,21,Belgium,13,12,1027,2,1,30,12,2.8,1.22,676,746,31,75,52,30,26,25,16,19,65,5,6,24,12,0,0,0,0,4,0,7.0
+263,Theo Patel 2,T15,Oakridge FC,Continental Division,2024/25,MID,20,Argentina,13,11,947,2,1,18,7,2.02,1.72,536,587,10,69,48,37,25,23,13,13,68,5,13,18,6,0,0,0,0,2,0,6.7
+264,Rohan Vargas,T15,Oakridge FC,Continental Division,2024/25,MID,30,Belgium,10,9,760,1,3,23,10,2.01,3.45,513,565,29,93,69,32,24,13,6,21,36,3,10,17,14,0,0,0,0,1,0,7.5
+265,Dante Novak,T15,Oakridge FC,Continental Division,2024/25,MID,33,Spain,9,5,508,0,0,13,3,1.07,0.16,313,344,9,35,26,26,7,13,8,4,24,5,6,4,2,0,0,0,0,1,0,6.4
+266,Omar Rossi 2,T15,Oakridge FC,Continental Division,2024/25,MID,22,India,12,8,701,0,0,2,1,0.18,0.17,388,461,7,24,16,32,8,19,10,12,42,3,10,12,6,0,0,0,0,1,0,6.1
+268,Omar Silva 2,T15,Oakridge FC,Continental Division,2024/25,FWD,20,Croatia,11,11,906,3,2,56,27,11.0,3.05,242,286,21,50,32,11,19,9,6,2,25,2,6,19,9,0,0,0,0,1,0,7.1
+269,Diego Ferrari,T15,Oakridge FC,Continental Division,2024/25,FWD,21,Argentina,10,8,745,3,1,20,11,3.32,1.54,169,211,10,22,13,10,21,3,1,4,18,3,10,26,10,0,0,0,0,0,0,6.7
+270,Noah Petrov,T15,Oakridge FC,Continental Division,2024/25,FWD,28,Portugal,7,5,431,2,0,8,3,1.13,0.27,86,115,2,6,4,6,5,7,3,3,17,1,0,11,3,0,0,0,0,0,0,6.2
+117,Mateo Ferrari,T16,Bayside United,Continental Division,2024/25,MID,26,Netherlands,13,10,811,1,0,18,7,1.69,0.27,510,583,14,61,39,33,20,24,11,15,59,3,10,10,3,0,0,0,0,1,0,6.5
+134,Samuel Weber,T16,Bayside United,Continental Division,2024/25,DEF,33,England,8,8,707,0,0,2,1,0.19,0.42,352,423,1,19,13,37,11,21,14,10,38,8,32,31,15,0,0,2,0,3,0,6.8
+267,Lucas Okafor,T16,Bayside United,Continental Division,2024/25,FWD,27,India,12,12,969,0,0,36,14,5.55,0.62,218,281,10,20,13,9,23,7,2,9,25,1,5,28,10,0,0,0,0,2,0,6.1
+271,Julian Santos,T16,Bayside United,Continental Division,2024/25,GK,20,Japan,13,13,1170,0,0,0,0,0.0,0.0,227,315,1,24,17,114,0,2,2,1,21,0,11,6,5,16,24,2,8,0,1,6.7
+272,Kai Novak,T16,Bayside United,Continental Division,2024/25,GK,29,Argentina,8,7,653,0,0,0,0,0.0,0.0,124,186,1,4,3,69,0,0,0,1,15,0,5,3,3,23,32,2,9,0,0,6.8
+273,Julian Silva,T16,Bayside United,Continental Division,2024/25,DEF,28,England,13,11,1006,0,0,12,5,1.24,0.3,552,606,11,66,44,41,13,21,10,14,50,13,40,38,20,0,0,3,0,2,0,6.9
+274,Nikhil Petrov,T16,Bayside United,Continental Division,2024/25,DEF,23,Belgium,13,11,998,0,1,10,2,0.92,1.67,475,579,11,34,18,59,10,24,13,19,61,6,40,37,24,0,0,3,0,1,1,6.8
+275,Julian Khan 2,T16,Bayside United,Continental Division,2024/25,DEF,25,Netherlands,14,14,1201,0,0,14,6,1.22,0.69,594,694,6,56,38,59,17,33,20,20,67,18,44,47,29,0,0,4,0,5,0,7.0
+276,Tariq Vargas,T16,Bayside United,Continental Division,2024/25,DEF,28,India,12,12,957,0,2,7,4,0.71,2.58,525,616,2,44,31,39,10,22,14,24,49,9,44,33,18,0,0,3,0,3,0,7.3
+277,Soren Weber 2,T16,Bayside United,Continental Division,2024/25,DEF,26,France,8,4,376,1,0,4,2,0.24,0.15,206,239,1,13,9,24,7,10,4,9,24,3,15,8,5,0,0,1,0,0,0,6.8
+278,Yuki Silva,T16,Bayside United,Continental Division,2024/25,DEF,31,England,9,5,466,0,0,0,0,0.0,0.14,228,268,3,17,12,28,6,12,10,14,24,7,26,15,6,0,0,1,0,0,0,7.1
+280,Rohan Fischer,T16,Bayside United,Continental Division,2024/25,MID,30,France,12,12,938,0,0,19,7,2.47,0.34,601,662,24,64,39,43,24,19,9,18,55,5,10,16,6,0,0,0,0,3,0,6.6
+281,Hugo Diallo,T16,Bayside United,Continental Division,2024/25,MID,22,Germany,13,12,969,1,1,32,15,3.57,0.89,713,771,37,99,62,35,31,22,12,16,58,4,9,16,8,0,0,0,0,4,0,7.1
+282,Kieran Petrov,T16,Bayside United,Continental Division,2024/25,MID,33,Morocco,14,10,921,1,1,22,7,1.95,1.43,485,583,24,71,47,34,25,18,13,7,72,4,9,14,10,0,0,0,0,3,0,6.4
+283,Hugo Andersen,T16,Bayside United,Continental Division,2024/25,MID,31,Croatia,10,9,743,0,1,10,6,0.96,1.32,410,493,11,40,31,39,18,22,9,13,47,7,10,11,8,0,0,0,0,0,0,6.3
+285,Rohan Vargas 2,T16,Bayside United,Continental Division,2024/25,FWD,31,Italy,14,13,1107,6,2,53,28,9.12,2.27,294,366,22,58,40,13,21,6,6,7,29,4,5,27,12,0,0,0,0,2,0,7.2
+286,Arjun Muller,T16,Bayside United,Continental Division,2024/25,FWD,33,India,13,13,1143,0,0,42,23,5.05,0.68,282,368,9,47,36,9,21,16,9,2,20,2,2,24,12,0,0,0,0,1,0,6.2
+287,Nikhil Bianchi 2,T16,Bayside United,Continental Division,2024/25,FWD,21,Netherlands,9,6,542,1,0,20,9,3.05,0.16,129,163,9,18,12,8,6,4,3,1,22,0,1,14,6,0,0,0,0,2,0,6.3
+294,Ethan Okafor 3,T16,Bayside United,Continental Division,2024/25,DEF,30,Brazil,14,13,1058,0,0,4,0,0.27,0.7,512,615,2,34,23,54,18,30,15,27,78,14,43,30,18,0,0,3,0,4,0,7.0
+182,Felix Andersen,T17,Cobalt Rovers,Continental Division,2024/25,GK,22,Croatia,3,3,270,0,0,0,0,0.0,0.0,53,66,0,3,2,23,0,0,0,0,9,0,3,1,0,8,12,0,4,1,0,6.5
+252,Aarav Garcia,T17,Cobalt Rovers,Continental Division,2024/25,FWD,22,Brazil,11,8,695,3,1,26,12,3.71,1.19,147,195,4,21,14,3,18,6,3,6,19,1,3,27,13,0,0,0,0,1,0,6.5
+289,Henrik Costa,T17,Cobalt Rovers,Continental Division,2024/25,GK,30,Belgium,11,10,931,0,0,0,0,0.0,0.0,196,260,1,19,10,105,0,2,2,2,22,0,7,4,2,23,35,2,12,1,0,6.7
+291,Diego Ferrari 2,T17,Cobalt Rovers,Continental Division,2024/25,DEF,26,Argentina,12,11,953,0,0,7,3,0.51,0.61,474,548,6,37,26,66,17,18,11,25,51,15,39,35,23,0,0,2,0,3,0,7.0
+295,Mateo Diallo,T17,Cobalt Rovers,Continental Division,2024/25,DEF,23,Japan,11,6,600,0,0,2,1,0.16,0.14,282,336,3,7,4,25,10,18,13,9,32,6,27,20,7,0,0,1,0,2,0,6.6
+296,Felix Lindqvist,T17,Cobalt Rovers,Continental Division,2024/25,DEF,33,Italy,11,5,519,0,0,2,0,0.16,0.29,230,262,2,12,9,25,6,17,12,11,36,11,31,27,11,0,0,1,0,1,0,7.1
+297,Felix Tanaka,T17,Cobalt Rovers,Continental Division,2024/25,MID,22,Morocco,13,12,1086,1,1,25,6,2.17,1.04,592,711,25,92,66,48,27,24,14,21,86,5,11,20,13,0,0,0,0,2,0,6.5
+298,Lucas Andersen,T17,Cobalt Rovers,Continental Division,2024/25,MID,23,Portugal,12,11,908,0,1,19,6,1.96,1.27,549,616,17,63,40,37,18,21,13,20,71,1,8,21,13,0,0,0,0,2,0,6.6
+299,Mateo Andersen,T17,Cobalt Rovers,Continental Division,2024/25,MID,34,Spain,14,11,1028,5,2,26,16,2.18,2.55,639,715,34,76,54,39,22,27,20,19,68,4,12,23,11,0,0,0,0,2,0,7.6
+300,Marco Andersen,T17,Cobalt Rovers,Continental Division,2024/25,MID,21,Croatia,14,12,1115,2,0,25,11,3.21,0.48,685,752,28,88,51,48,16,34,22,25,69,7,15,18,7,0,0,0,0,3,0,7.0
+301,Elias Novak,T17,Cobalt Rovers,Continental Division,2024/25,MID,31,Brazil,10,5,523,0,1,9,4,0.95,1.12,328,351,7,23,18,22,11,12,10,16,53,2,8,11,4,0,0,0,0,1,0,7.0
+302,Victor Nakamura,T17,Cobalt Rovers,Continental Division,2024/25,MID,34,Spain,11,8,719,0,0,9,2,1.02,0.16,373,426,9,27,19,34,16,19,7,11,50,4,9,16,7,0,0,0,0,1,0,6.2
+303,Hugo Diallo 2,T17,Cobalt Rovers,Continental Division,2024/25,FWD,21,Italy,13,12,987,1,2,39,22,5.46,2.64,224,296,14,32,22,13,22,11,8,6,24,3,4,21,12,0,0,0,0,1,0,6.5
+304,Yuki Novak,T17,Cobalt Rovers,Continental Division,2024/25,FWD,28,Germany,14,10,910,0,0,18,9,2.84,0.55,159,215,12,25,15,8,14,13,5,5,22,3,2,25,13,0,0,0,0,2,0,6.1
+305,Dante Almeida 2,T17,Cobalt Rovers,Continental Division,2024/25,FWD,29,India,8,4,418,0,0,9,1,1.26,0.23,93,117,3,8,4,2,4,5,4,1,7,0,1,6,4,0,0,0,0,5,0,5.8
+306,Tariq Okafor,T17,Cobalt Rovers,Continental Division,2024/25,FWD,23,Spain,8,4,387,1,1,10,7,1.5,1.15,95,116,2,9,5,8,6,6,3,2,8,3,1,7,1,0,0,0,0,0,0,6.4
+26,Arjun Kovac,T18,Millbrook Town,Continental Division,2024/25,DEF,28,Spain,8,3,306,0,0,0,0,0.0,0.12,147,171,1,8,5,22,3,8,6,8,16,4,12,6,3,0,0,1,0,0,0,6.8
+136,Aarav Muller 2,T18,Millbrook Town,Continental Division,2024/25,MID,33,Japan,13,11,954,0,1,30,10,2.41,1.92,595,641,21,62,38,39,27,24,15,12,56,5,10,19,10,0,0,0,0,2,0,6.7
+160,Kieran Garcia 2,T18,Millbrook Town,Continental Division,2024/25,FWD,26,Brazil,14,13,1084,2,3,64,27,12.25,2.99,256,312,23,44,33,15,23,5,2,4,19,2,3,23,13,0,0,0,0,2,0,7.0
+226,Yuki Mendes 2,T18,Millbrook Town,Continental Division,2024/25,MID,25,Croatia,13,13,1100,1,2,24,9,2.22,2.86,572,660,29,79,57,37,30,23,14,21,73,6,16,19,8,0,0,0,0,2,0,6.8
+230,Henrik Vargas 2,T18,Millbrook Town,Continental Division,2024/25,MID,28,Germany,9,7,619,0,0,6,4,0.54,0.18,295,351,6,25,17,19,15,14,5,12,45,5,7,10,5,0,0,0,0,4,0,6.0
+308,Theo Novak,T18,Millbrook Town,Continental Division,2024/25,GK,25,Belgium,8,8,720,0,0,0,0,0.0,0.0,135,177,0,6,4,85,0,1,0,0,17,1,10,7,5,44,62,4,18,1,0,7.4
+309,Kai Lindqvist,T18,Millbrook Town,Continental Division,2024/25,DEF,31,England,12,11,929,0,0,9,2,0.93,0.34,444,521,7,46,25,57,15,39,24,14,50,22,52,21,16,0,0,3,0,3,0,7.3
+310,Aarav Diallo,T18,Millbrook Town,Continental Division,2024/25,DEF,21,Portugal,13,10,858,0,1,9,2,0.6,1.73,389,480,3,49,36,45,7,22,13,24,49,3,50,23,14,0,0,3,0,0,0,7.2
+311,Soren Muller,T18,Millbrook Town,Continental Division,2024/25,DEF,23,Argentina,14,14,1232,1,1,8,4,0.57,1.24,509,649,2,41,27,62,18,36,18,26,81,12,68,48,30,0,0,4,0,1,1,7.2
+312,Aarav Tanaka,T18,Millbrook Town,Continental Division,2024/25,DEF,26,Nigeria,14,12,1006,0,0,9,0,0.73,0.23,484,568,14,37,23,51,20,31,20,31,60,8,43,35,27,0,0,3,0,4,0,7.4
+313,Julian Dubois,T18,Millbrook Town,Continental Division,2024/25,DEF,30,Croatia,9,5,493,0,1,4,2,0.38,1.48,265,292,4,22,15,26,9,13,7,13,35,7,22,11,7,0,0,2,0,1,0,7.3
+314,Diego Petrov,T18,Millbrook Town,Continental Division,2024/25,DEF,25,India,9,5,506,1,0,5,4,0.47,0.27,226,260,4,12,8,30,12,18,12,7,38,3,31,14,7,0,0,2,0,0,1,7.3
+315,Soren Dubois,T18,Millbrook Town,Continental Division,2024/25,MID,23,Brazil,13,12,1012,3,2,21,12,2.01,2.87,648,705,23,72,57,37,25,22,14,20,65,5,14,21,13,0,0,0,0,3,0,7.2
+317,Ethan Moreau,T18,Millbrook Town,Continental Division,2024/25,MID,27,Brazil,12,12,1063,3,0,26,13,2.51,0.64,622,713,27,67,47,37,23,24,16,13,73,7,12,19,7,0,0,0,0,2,0,6.8
+318,Samuel Khan,T18,Millbrook Town,Continental Division,2024/25,MID,26,Belgium,10,8,674,1,2,13,8,1.12,1.71,371,422,12,54,36,21,12,15,9,15,42,0,9,9,5,0,0,0,0,1,0,6.9
+319,Hugo Rossi 3,T18,Millbrook Town,Continental Division,2024/25,MID,34,France,11,7,630,0,1,9,3,0.81,1.24,371,429,9,29,19,23,19,10,5,10,32,4,6,7,5,0,0,0,0,2,0,6.3
+320,Nikhil Diallo,T18,Millbrook Town,Continental Division,2024/25,MID,22,France,10,7,636,0,0,10,3,0.92,0.18,365,420,9,29,22,34,15,20,12,15,51,4,5,19,12,0,0,0,0,2,0,6.4
+321,Yuki Tanaka,T18,Millbrook Town,Continental Division,2024/25,FWD,23,France,13,13,1030,4,1,49,24,6.44,1.3,232,292,19,41,24,12,18,18,13,4,26,7,5,25,11,0,0,0,0,0,0,6.9
+322,Samuel Rossi,T18,Millbrook Town,Continental Division,2024/25,FWD,33,France,12,12,1059,4,0,46,19,9.04,0.66,254,326,19,29,20,16,17,12,8,4,26,2,8,36,22,0,0,0,0,0,0,6.8
+323,Kieran Mendes,T18,Millbrook Town,Continental Division,2024/25,FWD,26,Spain,6,2,253,1,0,2,1,0.24,0.11,60,73,2,7,4,4,9,3,3,0,8,1,3,9,2,0,0,0,0,0,0,6.3
+324,Tariq Moreau,T18,Millbrook Town,Continental Division,2024/25,FWD,22,Nigeria,11,6,606,1,0,10,7,1.22,0.26,143,183,3,10,6,8,10,6,4,6,10,3,2,16,7,0,0,0,0,1,0,6.1
